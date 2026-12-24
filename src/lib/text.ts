@@ -1,23 +1,19 @@
-import type { Facility, FacilityKey, Mode, SegmentKey, Shown, Status } from './types'
+import type { Facility, FacilityKey, Mode, SegmentKey, Status } from './types'
 
 export const STATUS_WORD: Record<Status, string> = { ok: '기록 있음', blocked: '막힘', unknown: '모름' }
-export const SHOWN_WORD: Record<Shown, string> = { ...STATUS_WORD, mine: '내가 확인함' }
-// "serpapi/google-ai-overview" -> "Google AI Overview"
-export const modelName = (id: string) =>
-  id.split('/').at(-1)!.split('-').map((w) => (/^(ai|gpt)$/.test(w) ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1))).join(' ')
 export const MODE_WORD: Record<Mode, string> = { stroller: '유아차', wheelchair: '휠체어' }
 
 export const FACILITY_WORD: Record<Facility['state'], string> = { yes: '있음', no: '없음', unclear: '확인 필요', none: '기록 없음' }
-export const FACILITIES: Record<Mode, { key: FacilityKey; label: string; ask: string }[]> = {
-  stroller: [{ key: 'diaper', label: '기저귀교환대', ask: '기저귀교환대가 있나요? 어디에 있나요?' }, { key: 'nursing', label: '수유실', ask: '수유실이 있나요? 어디에 있나요?' }],
-  wheelchair: [{ key: 'parking', label: '장애인 주차구역', ask: '장애인 주차구역이 있나요?' }, { key: 'restroom', label: '장애인 화장실', ask: '장애인 화장실이 있나요?' }],
+export const FACILITIES: Record<Mode, { key: FacilityKey; label: string }[]> = {
+  stroller: [{ key: 'diaper', label: '기저귀교환대' }, { key: 'nursing', label: '수유실' }],
+  wheelchair: [{ key: 'parking', label: '장애인 주차구역' }, { key: 'restroom', label: '장애인 화장실' }],
 }
 
 export const genrankPlace = (slug: string) => `https://www.genrank.com/ko-kr/e/${encodeURIComponent(slug)}`
 export const genrankQuestion = (slug: string) => `https://www.genrank.com/ko-kr/q/${encodeURIComponent(slug)}`
 export const TOUR_SOURCE = 'https://www.data.go.kr/data/15101897/openapi.do'
 
-export const ASK: Record<SegmentKey, Record<'blocked' | 'unknown', string>> = {
+const ASK: Record<SegmentKey, Record<'blocked' | 'unknown', string>> = {
   parking: {
     blocked: '장애인 주차장이 없다고 적혀 있던데, 입구 가까이 차를 댈 수 있는 곳이 있나요?',
     unknown: '입구 가까이 차를 대고 내릴 수 있는 자리가 있나요? 거기서 입구까지 턱은 없나요?',

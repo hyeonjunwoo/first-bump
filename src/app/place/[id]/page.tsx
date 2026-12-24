@@ -5,7 +5,7 @@ import { Mark } from '@/components/Mark'
 import { Sources } from '@/components/Sources'
 import { WheelRoad } from '@/components/WheelRoad'
 import { alternatives, getPlace, getQuestion, places, stopsOf, tally, week } from '@/lib/data'
-import { FACILITIES, FACILITY_WORD, STATUS_WORD, TOUR_SOURCE, dateWords, genrankPlace, genrankQuestion, modelName } from '@/lib/text'
+import { FACILITIES, FACILITY_WORD, STATUS_WORD, TOUR_SOURCE, dateWords, genrankPlace } from '@/lib/text'
 
 export const dynamicParams = false
 export const generateStaticParams = () => places.map((p) => ({ id: p.id }))
@@ -31,9 +31,6 @@ export default async function PlacePage({ params }: Props) {
       <h1>{p.title}</h1>
       <p className="lead">{p.address}</p>
       <WheelRoad
-        id={p.id}
-        title={p.title}
-        others={others.map((o) => ({ id: o.id, title: o.title }))}
         facilities={p.facilities}
         segments={stopsOf(p).map((s) => ({ ...s, ...p.segments[s.key] }))}
         answers={p.answers}
@@ -76,7 +73,7 @@ export default async function PlacePage({ params }: Props) {
                 <dd>
                   <p>{g.text || '적힌 내용이 없습니다. 시설이 없는 것인지, 조사하지 않은 것인지 알 수 없습니다.'}</p>
                   <p>이곳을 추천한 AI 답변 {p.answers}편 중 이 구간을 말한 답변 {g.mentions}편</p>
-                  {g.quote && <blockquote>{g.quote.text}<footer>{modelName(g.quote.model)}의 답변. <a href={genrankQuestion(g.quote.question)}>출처: GenRank.com</a>, 측정 주 {dateWords(week)}</footer></blockquote>}
+                  {g.quote && <blockquote>{g.quote.text}<footer>{g.quote.model.split('/')[1]}의 답변</footer></blockquote>}
                 </dd>
               </div>
             )
