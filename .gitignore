@@ -12,3 +12,6 @@ data/matches.json
 data/overlap.json
 data/ambiguous.json
 data/term-sentences.json
+
+.vercel
+.env*
