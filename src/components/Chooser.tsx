@@ -24,11 +24,9 @@ export function ModePicker({ mode, onChange }: { mode: Mode; onChange: (m: Mode)
   )
 }
 
-export function Chooser({ rows }: { rows: Row[] }) {
-  const [mode, setMode] = useState<Mode>('stroller')
+export function Chooser({ rows, mode }: { rows: Row[]; mode: Mode }) {
   const [word, setWord] = useState('')
-  useEffect(() => { if (sessionStorage.getItem('mode') === 'wheelchair') setMode('wheelchair') }, [])
-  const pick = (m: Mode) => { setMode(m); sessionStorage.setItem('mode', m) }
+  useEffect(() => { sessionStorage.setItem('mode', mode) }, [mode])
   const groups = useMemo(() => {
     const g = new Map<string, Row[]>()
     for (const r of rows) g.set(r.sido, [...(g.get(r.sido) ?? []), r])
@@ -46,9 +44,7 @@ export function Chooser({ rows }: { rows: Row[] }) {
     </ul>
   )
   return (
-    <section aria-labelledby="choose">
-      <ModePicker mode={mode} onChange={pick} />
-      <h2 id="choose">어디로 가나요?</h2>
+    <section aria-label="여행지 고르기">
       <label className="search">
         <span>여행지나 지역 이름</span>
         <input type="search" value={word} onChange={(e) => setWord(e.target.value)} autoComplete="off" enterKeyHint="search" />

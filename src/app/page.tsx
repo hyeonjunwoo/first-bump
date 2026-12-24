@@ -1,14 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Chooser } from '@/components/Chooser'
 import { Sources } from '@/components/Sources'
-import { dateWords } from '@/lib/text'
-import { facts, places, questions, tally } from '@/lib/data'
+import { VehicleIcon } from '@/components/Vehicle'
+import { MODE_WORD, dateWords } from '@/lib/text'
+import { facts, questions } from '@/lib/data'
 
 export const metadata: Metadata = { alternates: { canonical: '/' } }
 
 export default function Home() {
-  const rows = places.map((p) => ({ id: p.id, title: p.title, sido: p.sido, ...tally(p) }))
   const total = facts.answers.toLocaleString('en-US')
   const restroom = facts.terms.find((t) => t.key === 'restroom')!
   const period = `측정 주 ${dateWords(facts.weeks[0])}부터 ${dateWords(facts.weeks.at(-1)!)}까지 ${facts.weeks.length}주`
@@ -18,7 +17,12 @@ export default function Home() {
       <p className="found"><strong>여행지를 추천한 AI 답변 {total}편 중 “장애인 화장실”을 말한 답변은 {restroom.answers}편이었습니다.</strong></p>
       <p className="small"><a href="https://www.genrank.com/ko-kr">출처: GenRank.com</a>, {period}. <a href="#said">어떻게 셌나요</a></p>
       <p className="lead">나서기 전에 바퀴를 밀어 주차장부터 화장실까지, 남아 있는 기록과 비어 있는 기록을 확인하세요.</p>
-      <Chooser rows={rows} />
+      <section aria-labelledby="choose">
+        <h2 id="choose">무엇을 밀고 가나요?</h2>
+        <div className="modes">
+          {(['stroller', 'wheelchair'] as const).map((m) => <Link key={m} href={`/places/${m}`}><VehicleIcon mode={m} />{MODE_WORD[m]}</Link>)}
+        </div>
+      </section>
       <section aria-labelledby="said">
         <h2 id="said">AI 답변이 말한 것과 말하지 않은 것</h2>
         <p>여행지 관련 질문 {facts.questions}개에 AI가 장소를 하나 이상 추천한 답변 {total}편에서, 아래 낱말이 나온 답변을 셌습니다.</p>

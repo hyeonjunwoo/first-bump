@@ -1,4 +1,5 @@
 'use client'
+import Link from 'next/link'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Mode, Place, Segment, SegmentKey, Shown } from '@/lib/types'
 import { ASK, FACILITIES, FACILITY_WORD, MODE_WORD, SHOWN_WORD, TOUR_SOURCE, askSentence, dateWords, genrankQuestion, modelName } from '@/lib/text'
@@ -256,6 +257,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
       </div>
 
       <ModePicker mode={mode} onChange={pick} />
+      <p><Link className="button" href={`/places/${mode}`}>다른 여행지 고르기</Link></p>
       <p className="small">
         구간 기록은 대부분 휠체어를 기준으로 적혀 있습니다.{' '}
         {note ? `${MODE_WORD[mode]} 대여 기록: ${note}` : `${MODE_WORD[mode]} 대여에 관한 기록은 없습니다.`}

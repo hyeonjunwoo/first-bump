@@ -63,7 +63,12 @@ await Promise.all([
     await page.getByRole('heading', { level: 1, name: 'AI가 추천한 그곳, 바퀴로 끝까지 갈 수 있을까요?' }).waitFor()
     await page.waitForTimeout(1000)
     await shot(page, '1-home')
-    await page.getByRole('radio', { name: '휠체어' }).tap()
+    assert.equal(await page.getByRole('searchbox').count(), 0)
+    await page.getByRole('link', { name: '휠체어', exact: true }).tap()
+    await page.waitForURL(/\/places\/wheelchair$/)
+    await page.getByRole('heading', { level: 1, name: '휠체어로 어디에 가나요?' }).waitFor()
+    await page.waitForTimeout(500)
+    await shot(page, '1-places')
     await page.getByRole('searchbox').fill('없는여행지')
     await page.getByText("'없는여행지'에 맞는 곳이 없습니다").waitFor()
     await shot(page, '2-empty')
@@ -72,6 +77,11 @@ await Promise.all([
     await page.waitForURL(/\/place\//)
     await page.locator('.scene[aria-label^="휠체어"]').waitFor()
     assert.ok(await page.getByRole('radio', { name: '휠체어' }).isChecked())
+    await page.getByRole('link', { name: '다른 여행지 고르기' }).tap()
+    await page.waitForURL(/\/places\/wheelchair$/)
+    await page.getByRole('link', { name: '유아차, 휠체어 다시 고르기' }).tap()
+    await page.getByRole('link', { name: '유아차', exact: true }).tap()
+    await page.waitForURL(/\/places\/stroller$/)
   }),
   check('finger: stops at 모름 and cannot be pushed past', async (page, context) => {
     await page.goto(`${base}/place/${unknown.id}?by=stroller`)
@@ -193,18 +203,18 @@ await Promise.all([
     await page.getByText(/더 새로운 측정은 없습니다|새로 측정되었습니다/).waitFor({ timeout: 15000 })
   }),
   check('layout: no sideways scroll, text 16px or more, touch targets', async (page) => {
-    for (const p of ['/', `/place/${blocked.id}`, `/place/${unknown.id}`, `/question/${site.questions[0].slug}`, '/place/0']) {
+    for (const p of ['/', '/places/stroller', `/place/${blocked.id}`, `/place/${unknown.id}`, `/question/${site.questions[0].slug}`, '/place/0']) {
       await page.goto(base + p)
       const r = await page.evaluate(() => {
         const small = [...document.querySelectorAll('body *')].filter((e) => e.childNodes.length && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 16 && !e.closest('script,style')).map((e) => e.tagName + e.textContent.slice(0, 20))
-        const low = [...document.querySelectorAll('button,.button,.modes label,.rows a,summary')].filter((e) => { const b = e.getBoundingClientRect(); return b.height && b.height < 44 }).map((e) => e.textContent.slice(0, 20))
+        const low = [...document.querySelectorAll('button,.button,.modes label,.modes a,.chosen a,.rows a,summary')].filter((e) => { const b = e.getBoundingClientRect(); return b.height && b.height < 44 }).map((e) => e.textContent.slice(0, 20))
         return { over: document.documentElement.scrollWidth - innerWidth, small, low }
       })
       assert.deepEqual(r, { over: 0, small: [], low: [] }, p)
     }
   }),
   check('first HTML, metadata, share images (scripts off)', async (page, context) => {
-    for (const p of ['/', `/place/${unknown.id}`, `/question/${site.questions[0].slug}`]) {
+    for (const p of ['/', '/places/stroller', '/places/wheelchair', `/place/${unknown.id}`, `/question/${site.questions[0].slug}`]) {
       const res = await context.request.get(base + p)
       const html = await res.text()
       assert.equal(res.status(), 200)
@@ -212,7 +222,7 @@ await Promise.all([
       for (const m of [/<title>[^<]+<\/title>/, /<meta name="description" content="[^"]+"/, /<meta property="og:image" content="[^"]+"/, /출처: GenRank\.com/, /한국관광공사/, /방문 전 전화로 확인하세요/, /측정 주/]) assert.match(html, m, p)
       const image = await context.request.get(base + new URL(html.match(/<meta property="og:image" content="([^"]+)"/)[1].replaceAll('&amp;', '&')).pathname)
       assert.equal(image.headers()['content-type'], 'image/png')
-      if (shots) fs.writeFileSync(path.join(shots, `og-${p.split('/')[1] || 'home'}.png`), await image.body())
+      if (shots) fs.writeFileSync(path.join(shots, `og-${p.startsWith('/places/') ? p.slice(1).replace('/', '-') : p.split('/')[1] || 'home'}.png`), await image.body())
     }
     await page.goto(`${base}/place/${unknown.id}`)
     assert.match(await page.locator('.records').innerText(), new RegExp(unknown.segments.parking.text.slice(0, 10)))
