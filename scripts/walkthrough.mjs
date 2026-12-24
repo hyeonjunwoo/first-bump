@@ -123,6 +123,14 @@ await Promise.all([
     assert.match(await card(page), /전화로 물을 것[\s\S]*다른 추천지/)
     await page.waitForTimeout(1000)
     await shot(page, '8-done')
+    const more = page.locator('.card details')
+    assert.equal(await more.getAttribute('open'), null) // folded until asked for
+    assert.equal(await more.locator('.rows, p').first().isVisible(), false)
+    await more.locator('summary').click()
+    assert.equal(await more.locator('.rows, p').first().isVisible(), true)
+    await more.scrollIntoViewIfNeeded()
+    await shot(page, '8-done-open')
+    await page.getByRole('slider').focus()
     await page.keyboard.press('ArrowLeft'); assert.equal(await at(page), '3')
     await page.keyboard.press('Home'); assert.equal(await at(page), '0')
   }),

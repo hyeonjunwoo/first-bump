@@ -215,10 +215,12 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
           <h3>전화로 물을 것</h3>
           <ul>{(toAsk.length ? toAsk : ['적힌 기록이 오늘도 그대로인가요? 공사 중이거나 닫힌 곳은 없나요?']).map((q) => <li key={q}>{q}</li>)}</ul>
           {call}
-          <h3>막힌 기록이 없는 다른 추천지</h3>
+          <details>
+            <summary>막힌 기록이 없는 다른 추천지</summary>
           {others.length
             ? <ul className="rows">{others.slice(0, 3).map((o) => <li key={o.id}><a href={`/place/${o.id}?by=${mode}`}><span>{o.title}</span></a></li>)}</ul>
             : <p>저장된 자료에서 찾지 못했습니다.</p>}
+          </details>
           <p className="small">추천지는 <a href={genrank}>출처: GenRank.com</a>, 측정 주 {dateWords(week)}. 기록은 <a href={TOUR_SOURCE}>한국관광공사</a>. 방문 전 전화로 확인하세요.</p>
         </section>
       )}
