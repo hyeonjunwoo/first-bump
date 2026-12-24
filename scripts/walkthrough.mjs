@@ -63,6 +63,13 @@ await Promise.all([
     await page.getByRole('heading', { level: 1, name: 'AI가 추천한 그곳, 바퀴로 끝까지 갈 수 있을까요?' }).waitFor()
     await page.waitForTimeout(1000)
     await shot(page, '1-home')
+    const said = page.locator('.folds details').first()
+    assert.equal(await page.locator('.folds details[open]').count(), 0) // folded until asked for
+    assert.equal(await page.locator('.found').isVisible(), false)
+    await said.locator('summary').tap()
+    assert.equal(await page.locator('.found').isVisible(), true)
+    await shot(page, '1-home-open', true)
+    await said.locator('summary').tap()
     assert.equal(await page.getByRole('searchbox').count(), 0)
     await page.getByRole('link', { name: '휠체어', exact: true }).tap()
     await page.waitForURL(/\/places\/wheelchair$/)

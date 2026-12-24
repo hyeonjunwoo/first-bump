@@ -21,8 +21,9 @@ export default function Home() {
           {(['stroller', 'wheelchair'] as const).map((m) => <Link key={m} href={`/places/${m}`}><VehicleIcon mode={m} />{MODE_WORD[m]}</Link>)}
         </div>
       </section>
-      <section aria-labelledby="said">
-        <h2 id="said">AI 답변이 말한 것과 말하지 않은 것</h2>
+      <div className="folds">
+      <details>
+        <summary><h2>AI 답변이 말한 것과 말하지 않은 것</h2></summary>
         <p className="found"><strong>여행지를 추천한 AI 답변 {total}편 중 “장애인 화장실”을 말한 답변은 {restroom.answers}편이었습니다.</strong></p>
         <p className="small"><a href="https://www.genrank.com/ko-kr">출처: GenRank.com</a>, {period}</p>
         <p>여행지 관련 질문 {facts.questions}개에 AI가 장소를 하나 이상 추천한 답변 {total}편에서, 아래 낱말이 나온 답변을 셌습니다.</p>
@@ -30,13 +31,14 @@ export default function Home() {
           {facts.terms.map((t) => <div key={t.key}><dt>{t.label}</dt><dd className="state">{t.answers}편</dd></div>)}
         </dl>
         <p>한 답변에 여러 번 나와도 한 편입니다. “산 중턱”이나 “계단식 논”처럼 뜻이 다른 말은 뺐습니다. 계단과 경사는 등산로와 해변을 설명한 말이 대부분이며, 갈 수 있다는 뜻으로 센 것이 아닙니다. 질문이 이 시설들을 따로 묻지는 않았습니다.</p>
-      </section>
-      <section aria-labelledby="questions">
-        <h2 id="questions">AI에게 이렇게 물었습니다</h2>
+      </details>
+      <details>
+        <summary><h2>AI에게 이렇게 물었습니다</h2></summary>
         <ul className="rows">
           {questions.map((q) => <li key={q.slug}><Link prefetch={false} href={`/question/${q.slug}`}><span>{q.text}</span></Link></li>)}
         </ul>
-      </section>
+      </details>
+      </div>
       <Sources href="https://www.genrank.com/ko-kr" />
     </>
   )
