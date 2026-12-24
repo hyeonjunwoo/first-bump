@@ -33,7 +33,6 @@ export default async function PlacePage({ params }: Props) {
       <WheelRoad
         id={p.id}
         title={p.title}
-        road={p.road}
         others={others.map((o) => ({ id: o.id, title: o.title }))}
         facilities={p.facilities}
         segments={stopsOf(p).map((s) => ({ ...s, ...p.segments[s.key] }))}
@@ -99,16 +98,6 @@ export default async function PlacePage({ params }: Props) {
           기록은 <a href={TOUR_SOURCE}>출처: 한국관광공사</a>, 답변 수는 <a href={genrank}>출처: GenRank.com</a>, 측정 주 {dateWords(week)}. 방문 전 전화로 확인하세요.
         </p>
       </section>
-
-      {p.road.length > 0 && (
-        <section aria-labelledby="words">
-          <h2 id="words">길이 된 AI 문장</h2>
-          <p>답변에서 그대로 옮긴 짧은 발췌입니다. 사실인지 확인한 내용은 아닙니다.</p>
-          {p.road.map((r) => (
-            <blockquote key={r.text}>{r.text}<footer>{modelName(r.model)}의 답변. <a href={genrankQuestion(r.question)}>출처: GenRank.com</a>, 측정 주 {dateWords(week)}</footer></blockquote>
-          ))}
-        </section>
-      )}
 
       <section aria-labelledby="asked">
         <h2 id="asked">이곳이 답변에 나온 질문</h2>

@@ -147,13 +147,11 @@ await Promise.all([
     await page.getByRole('button', { name: '확인 표시 지우기' }).tap()
     assert.match(await panel(page), /모름[\s\S]*알 수 없습니다/)
   }),
-  check('road is made of stored answer sentences with their source', async (page) => {
-    const p = noLift
-    await page.goto(`${base}/place/${p.id}`)
-    const drawn = await page.locator('.world text[textLength]').allTextContents()
-    assert.ok(drawn.length >= 1)
-    for (const d of drawn) assert.ok([...p.road, ...Object.values(p.segments).map((s) => s.quote).filter(Boolean)].some((r) => r.text.startsWith(d.replace(/…$/, ''))), d)
-    assert.match(await panel(page), /의 답변[\s\S]*출처: GenRank\.com[\s\S]*측정 주/)
+  check('road carries no sentence; a public record is a bridge', async (page) => {
+    await page.goto(`${base}/place/${noLift.id}`)
+    const words = await page.locator('.world text').allTextContents()
+    for (const w of words) assert.ok(w.length <= 12, w)
+    assert.ok(words.includes('공공데이터 기록'))
     await page.getByRole('button', { name: '앞으로 밀기' }).tap()
     await page.waitForTimeout(1000)
     await shot(page, '14-bridge')

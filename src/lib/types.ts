@@ -1,7 +1,6 @@
 export type SegmentKey = 'parking' | 'entrance' | 'elevator' | 'restroom'
 export type Status = 'ok' | 'blocked' | 'unknown'
 export type Shown = Status | 'mine' // 'mine': unknown in the data, confirmed by the user on this device
-export type RoadText = { text: string; model: string; question: string }
 export type Mode = 'stroller' | 'wheelchair'
 export type Segment = {
   status: Status
@@ -21,7 +20,6 @@ export type Place = {
   answers: number
   questions: string[]
   segments: Record<SegmentKey, Segment>
-  road: RoadText[]
   facilities: Record<FacilityKey, Facility>
   stroller: string
   wheelchair: string

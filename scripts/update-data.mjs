@@ -6,7 +6,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { classify, facilities, passageOf, segmentQuote, SEGMENTS, firstPhone } from './rules.mjs'
-import { TERMS, countTerms, excerpts, plain } from './answers.mjs'
+import { TERMS, countTerms } from './answers.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
 const raw = path.join(root, 'data', 'raw')
@@ -181,7 +181,7 @@ for (const slug of lines('questions.txt')) {
       p.questions.add(slug)
       q.places.add(id)
       const others = r.entities.filter((e) => !h.names.has(e.name)).map((e) => e.name)
-      p.answers.push({ model: r.model_id, question: slug, passage: passageOf(r.response_text, [...h.names, strip(h.t.title)], others), names: [...h.names, strip(h.t.title)], full: r.response_text })
+      p.answers.push({ model: r.model_id, question: slug, passage: passageOf(r.response_text, [...h.names, strip(h.t.title)], others) })
     }
   }
   questions.push(q)
@@ -204,17 +204,11 @@ for (const [id, p] of places) {
       .filter((x) => x.text)
     segments[s.key] = { ...classify(s.key, d[s.field] ?? ''), mentions: quotes.length, quote: quotes[0] ?? null }
   }
-  const road = excerpts(p.answers, [...new Set(p.answers.flatMap((a) => a.names))], SEGMENTS.length)
-  for (const r of road) {
-    // nothing may be on the road that no answer said
-    const said = p.answers.some((a) => a.model === r.model && a.question === r.question && a.full.split(/\r?\n/).some((l) => l.split('|').some((c) => plain(c).includes(r.text.replace(/…$/, '')) || c.split(/(?<=[.!?])\s+/).some((s) => plain(s).includes(r.text.replace(/…$/, ''))))))
-    if (!said) throw new Error(`답변에 없는 문장입니다: ${p.t.title}: ${r.text}`)
-  }
   const clean = (v) => (v ?? '').replace(/<br\s*\/?>/g, ' ').replace(/_무장애 편의시설/g, '').replace(/\s+/g, ' ').trim()
   out.push({
     id, title: p.t.title.replace(/\s*\[[^\]]*\]/g, '').trim(), address: p.t.addr1, sido: p.t.addr1.split(/\s+/)[0],
     phone: firstPhone(contact), genrankSlug: [...p.slugs].sort((a, b) => b[1] - a[1])[0][0],
-    answers: p.answers.length, questions: [...p.questions], segments, road,
+    answers: p.answers.length, questions: [...p.questions], segments,
     facilities: facilities(d), stroller: clean(d.stroller), wheelchair: clean(d.wheelchair),
   })
 }
@@ -251,7 +245,6 @@ save(factsFile, JSON.stringify(facts, null, 1))
 save(readme, page.replace(/<!-- fact -->[\s\S]*?<!-- \/fact -->/, () => `<!-- fact -->\n**${line}**\n<!-- /fact -->`))
 console.log(line, facts.weeks.map((w) => w.week).join(', '))
 for (const t of TERMS) console.log(' ', t.label, sum((w) => w.counts[t.key]))
-console.log('길에 놓을 문장이 없는 곳:', out.filter((p) => !p.road.length).length)
 console.log(`답변 ${answersTotal}편, 이름이 같은 곳 ${places.size}곳(기록 확인 ${checked}), 3개 이상 기록 ${out.length}곳, 질문 ${site.questions.length}개`)
 console.log('전화번호 없음:', out.filter((p) => !p.phone).length)
 for (const k of ['diaper', 'nursing', 'parking', 'restroom']) {

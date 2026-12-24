@@ -1,6 +1,6 @@
 'use client'
-import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
-import type { Mode, Place, RoadText, Segment, SegmentKey, Shown } from '@/lib/types'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import type { Mode, Place, Segment, SegmentKey, Shown } from '@/lib/types'
 import { ASK, FACILITIES, FACILITY_WORD, MODE_WORD, SHOWN_WORD, TOUR_SOURCE, askSentence, dateWords, genrankQuestion, modelName } from '@/lib/text'
 import { ModePicker } from './Chooser'
 import { Mark } from './Mark'
@@ -8,7 +8,7 @@ import { FRONT, VIEW, vehicle } from './Vehicle'
 
 type Stop = Segment & { key: SegmentKey; label: string }
 type Props = {
-  id: string; title: string; road: RoadText[]; others: { id: string; title: string }[]
+  id: string; title: string; others: { id: string; title: string }[]
   facilities: Place['facilities']; segments: Stop[]; answers: number; phone: string; week: string; genrank: string
   strollerNote: string; wheelchairNote: string
 }
@@ -16,53 +16,27 @@ type Checked = Partial<Record<SegmentKey, string>> // section -> the day the use
 
 const GROUND = 210
 const STEP = 24 // drawn height of 막힘; a symbol, not a measured height
-const LETTER = 26
 const INK = '#3D3420'
 const BRIDGE = 200
-const SPEED = 1.5 // px of road for each px the finger moves
+const ROAD = 80 // plain road between two sections
 
-const cut = (t: string, max: number) => {
-  if (t.length <= max) return t
-  const at = t.lastIndexOf(' ', max)
-  return t.slice(0, at > max / 2 ? at : max).replace(/[\s,·:(…]+$/, '') + '…'
-}
-// The letters are the road surface, so their width has to be known before drawing.
-const widthOf = (t: string) => Math.round([...t].reduce((w, c) => w + (/[ㄱ-힣]/.test(c) ? 0.87 : /\s/.test(c) ? 0.25 : /[A-Z0-9]/.test(c) ? 0.65 : 0.5), 0) * LETTER)
+type Zone = { stop: Stop; shown: Shown; from: number; width: number; mid: number; at: number }
 
-type Text = { from: number; width: number; words: string; model: string }
-type Zone = { stop: Stop; shown: Shown; from: number; width: number; mid: number; at: number; words?: Text }
-
-function layout(segments: Stop[], shown: Shown[], road: RoadText[], front: number) {
-  const texts: Text[] = []
-  const zones: Zone[] = []
-  let x = road.length ? -70 : 0 // the first letters lie under the wheels already
-  const say = (r: { text: string; model: string }) => {
-    const words = cut(r.text, 28)
-    const t = { from: x, width: widthOf(words), words, model: modelName(r.model) }
-    texts.push(t)
-    x += t.width + 16
-  }
-  segments.forEach((stop, i) => {
-    if (road[i]) say(road[i])
-    else x += i ? 56 : 120
+function layout(segments: Stop[], shown: Shown[], front: number) {
+  let x = ROAD
+  const zones: Zone[] = segments.map((stop, i) => {
     const s = shown[i]
-    if (s === 'ok' && stop.quote) {
-      const from = x
-      say(stop.quote)
-      const width = x - from
-      zones.push({ stop, shown: s, from, width, mid: from + width / 2, at: from + width / 2 })
-    } else {
-      const width = s === 'blocked' ? 70 : BRIDGE
-      const mid = x + width / 2
-      // the vehicle stands on a bridge, but waits in front of a step or a gap
-      zones.push({ stop, shown: s, from: x, width, mid, at: s === 'ok' || s === 'mine' ? mid : x - front })
-      x += width + 16
-    }
+    const from = x
+    const width = s === 'blocked' ? 70 : BRIDGE
+    const mid = from + width / 2
+    x += width + ROAD
+    // the vehicle stands on a bridge, but waits in front of a step or a gap
+    return { stop, shown: s, from, width, mid, at: s === 'ok' || s === 'mine' ? mid : from - front }
   })
-  return { texts, zones, end: x }
+  return { zones, end: x }
 }
 
-export function WheelRoad({ id, title, road, others, facilities, segments, answers, phone, week, genrank, strollerNote, wheelchairNote }: Props) {
+export function WheelRoad({ id, title, others, facilities, segments, answers, phone, week, genrank, strollerNote, wheelchairNote }: Props) {
   const last = segments.length
   const [mode, setMode] = useState<Mode>('stroller')
   const [pos, setPos] = useState(0) // 0 is the start, 1..last are the stops
@@ -107,7 +81,7 @@ export function WheelRoad({ id, title, road, others, facilities, segments, answe
   const front = FRONT[mode]
   const shownKey = shown.join()
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const { texts, zones, end } = useMemo(() => layout(segments, shown, road, front), [segments, shownKey, road, front])
+  const { zones, end } = useMemo(() => layout(segments, shown, front), [segments, shownKey, front])
   const points = [0, ...zones.map((z) => z.at)]
   const xAt = (p: number) => { const i = Math.min(last - 1, Math.floor(p)); return points[i] + (p - i) * (points[i + 1] - points[i]) }
   const posAt = (x: number) => {
@@ -148,7 +122,7 @@ export function WheelRoad({ id, title, road, others, facilities, segments, answe
   }
 
   const x = xAt(pos)
-  const move = dragging ? 'none' : 'transform 0.9s ease-out'
+  const move = dragging ? 'none' : 'transform 0.6s ease-out'
   const note = mode === 'stroller' ? strollerNote : wheelchairNote
   const call = phone
     ? <a className="button" href={`tel:${phone.replace(/-/g, '')}`}>{phone} 전화 걸기</a>
@@ -157,7 +131,7 @@ export function WheelRoad({ id, title, road, others, facilities, segments, answe
     ...segments.flatMap((s, i) => (shown[i] === 'blocked' || shown[i] === 'unknown' ? [ASK[s.key][shown[i]]] : [])),
     ...(mode === 'stroller' ? FACILITIES.stroller.filter((f) => facilities[f.key].state !== 'yes').map((f) => f.ask) : []),
   ]
-  const say = (r: RoadText) => (
+  const say = (r: NonNullable<Segment['quote']>) => (
     <blockquote>
       {r.text}
       <footer>{modelName(r.model)}의 답변. <a href={genrankQuestion(r.question)}>출처: GenRank.com</a>, 측정 주 {dateWords(week)}</footer>
@@ -177,18 +151,13 @@ export function WheelRoad({ id, title, road, others, facilities, segments, answe
         aria-valuemin={0} aria-valuemax={last} aria-valuenow={here} aria-valuetext={stop ? `${stop.label}, ${SHOWN_WORD[state]}` : '출발 전'}
         onKeyDown={onKey}
         onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); drag.current = { x: e.clientX, y: e.clientY, at: x }; setDragging(true) }}
-        onPointerMove={(e) => { if (drag.current) setPos(clamp(posAt(drag.current.at + (e.clientX - drag.current.x) * SPEED))) }}
+        onPointerMove={(e) => { if (drag.current) setPos(clamp(posAt(drag.current.at + e.clientX - drag.current.x))) }}
         onPointerUp={release} onPointerCancel={release}
       >
         <svg className="world" width={end + 1600} height="290" aria-hidden="true" style={{ transform: `translateX(${-x - 800}px)`, transition: move }}>
           <g transform="translate(800 0)" fill={INK} fontWeight="700" fontSize="16">
             <rect x={-800} y={GROUND} width={end + 1600} height="80" fill="#FFF6D6" />
-            {texts.map((t) => (
-              <Fragment key={t.from}>
-                <text x={t.from} y={GROUND + LETTER * 0.8} fontSize={LETTER} fontWeight="800" textLength={t.width} lengthAdjust="spacing">{t.words}</text>
-                <text x={t.from} y={GROUND + 52} fontWeight="400">{t.model}의 답변</text>
-              </Fragment>
-            ))}
+            <path d={`M-800 ${GROUND + 1.5}H${end + 800}`} stroke={INK} strokeWidth="3" />
             {zones.map((z) => {
               const spoken = z.shown === 'ok' && z.stop.quote
               const right = z.from + z.width
@@ -196,6 +165,7 @@ export function WheelRoad({ id, title, road, others, facilities, segments, answe
                 <g key={z.stop.key} textAnchor="middle">
                   <text x={z.mid} y="36" fontSize="18">{z.stop.label}</text>
                   <path d={`M${z.mid} 46V58`} stroke={INK} strokeWidth="2" />
+                  {spoken && <text x={z.mid} y={GROUND + 42}>AI 답변에 나온 구간</text>}
                   {!spoken && z.shown !== 'blocked' && <rect x={z.from} y={GROUND - 2} width={z.width} height="82" fill="#FFFFFF" />}
                   {!spoken && z.shown === 'ok' && (
                     <>
@@ -263,14 +233,7 @@ export function WheelRoad({ id, title, road, others, facilities, segments, answe
       )}
 
       <div className="panel" aria-live="polite">
-        {!stop && (
-          <>
-            <p>바퀴를 오른쪽으로 밀어 보세요. 버튼이나 화살표 키로도 움직입니다.</p>
-            {road[0]
-              ? <><p>길은 AI가 이곳을 두고 쓴 문장입니다. 답변이 말하지 않은 구간에서 끊깁니다.</p>{say(road[0])}</>
-              : <p>AI 답변에는 이곳의 이름만 나오고 설명한 문장이 없어, 길에 놓을 글이 없습니다.</p>}
-          </>
-        )}
+        {!stop && <p>바퀴를 오른쪽으로 밀어 보세요. 버튼이나 화살표 키로도 움직입니다.</p>}
         {stop && (
           <>
             <h2>{stop.label} <Mark status={state} /></h2>
