@@ -147,14 +147,21 @@ await Promise.all([
     await page.getByRole('button', { name: '확인 표시 지우기' }).tap()
     assert.match(await panel(page), /모름[\s\S]*알 수 없습니다/)
   }),
-  check('road carries no sentence; a public record is a bridge', async (page) => {
-    await page.goto(`${base}/place/${noLift.id}`)
-    const words = await page.locator('.world text').allTextContents()
-    for (const w of words) assert.ok(w.length <= 12, w)
-    assert.equal(await page.locator('.world .bridge').count(), st(noLift).filter((s, i) => s === 'ok' && !noLift.segments[stops(noLift)[i]].quote).length)
-    await page.getByRole('button', { name: '앞으로 밀기' }).tap()
-    await page.waitForTimeout(1000)
+  check('노란 다리: only where the user confirmed, also over 막힘', async (page) => {
+    const bridges = () => page.locator('.world .bridge').count()
+    const go = page.getByRole('button', { name: '앞으로 밀기' })
+    await page.goto(`${base}/place/${allOk.id}`)
+    assert.equal(await bridges(), 0)
+    await page.goto(`${base}/place/${blocked.id}?by=wheelchair`)
+    assert.equal(await bridges(), 0)
+    await go.tap(); await go.tap()
+    await page.getByRole('button', { name: '내가 확인함으로 잇기' }).tap()
+    assert.equal(await bridges(), 1)
+    assert.match(await panel(page), /막힘으로 볼 기록이 있고/)
+    await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(1000)
     await shot(page, '14-bridge')
+    for (let i = 0; i < 4 && (await go.count()); i++) await go.tap()
+    if (await page.locator('.card').count()) assert.match(await card(page), /내가 확인함 \(기록은 막힘\)/)
   }),
   check('facilities follow the mode; no elevator record is not a stop', async (page) => {
     await page.goto(`${base}/place/${noLift.id}?by=stroller`)

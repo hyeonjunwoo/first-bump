@@ -75,8 +75,8 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
     return () => el?.removeEventListener('touchmove', hold)
   }, [])
 
-  // Only an unknown section can be confirmed by the user; a record of 막힘 stays 막힘.
-  const shown: Shown[] = segments.map((s) => (s.status === 'unknown' && checked[s.key] ? 'mine' : s.status))
+  // The user may confirm a blocked or unknown section; the record itself is still shown next to it.
+  const shown: Shown[] = segments.map((s) => (s.status !== 'ok' && checked[s.key] ? 'mine' : s.status))
   const passable = (i: number) => shown[i] === 'ok' || shown[i] === 'mine'
   const front = FRONT[mode]
   const shownKey = shown.join()
@@ -159,20 +159,15 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
             <rect x={-800} y={GROUND} width={end + 1600} height="80" fill="#FFF6D6" />
             <path d={`M-800 ${GROUND + 1.5}H${end + 800}`} stroke={INK} strokeWidth="3" />
             {zones.map((z) => {
-              const spoken = z.shown === 'ok' && z.stop.quote
               const right = z.from + z.width
               return (
                 <g key={z.stop.key} textAnchor="middle">
                   <text x={z.mid} y="36" fontSize="18">{z.stop.label}</text>
                   <path d={`M${z.mid} 46V58`} stroke={INK} strokeWidth="2" />
-                  {!spoken && z.shown !== 'blocked' && <rect x={z.from} y={GROUND - 2} width={z.width} height="82" fill="#FFFFFF" />}
-                  {!spoken && z.shown === 'ok' && (
-                    <rect className="bridge" x={z.from - 10} y={GROUND + 1.5} width={z.width + 20} height="14" rx="3" fill="#FFE08A" stroke={INK} strokeWidth="3" />
-                  )}
+                  {(z.shown === 'unknown' || z.shown === 'mine') && <rect x={z.from} y={GROUND - 2} width={z.width} height="82" fill="#FFFFFF" />}
                   {z.shown === 'mine' && (
                     <>
-                      <rect x={z.from - 10} y={GROUND + 1.5} width={z.width + 20} height="14" rx="3" fill="#FFFFFF" stroke={INK} strokeWidth="3" />
-                      <path d={Array.from({ length: 8 }, (_, i) => `M${z.from + 10 + i * 20} ${GROUND + 2}V${GROUND + 15}`).join('')} stroke={INK} strokeWidth="2" />
+                      <rect className="bridge" x={z.from - 10} y={GROUND + 1.5} width={z.width + 20} height="14" rx="3" fill="#FFE08A" stroke={INK} strokeWidth="3" />
                       <text x={z.mid} y={GROUND + 42}>내가 확인함</text>
                     </>
                   )}
@@ -213,7 +208,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
           <p><strong>{title}</strong>, {MODE_WORD[mode]}</p>
           <p>{last === 4 ? '네' : '세'} 구간을 모두 봤습니다. 기록이 있어도 끝까지 갈 수 있다는 보장은 아니며, 구간 사이의 길은 이 자료에 없습니다.</p>
           <dl className="facts">
-            {segments.map((s, i) => <div key={s.key}><dt>{s.label}</dt><dd><Mark status={shown[i]} /></dd></div>)}
+            {segments.map((s, i) => <div key={s.key}><dt>{s.label}</dt><dd><Mark status={shown[i]} />{shown[i] === 'mine' && ` (기록은 ${SHOWN_WORD[s.status]})`}</dd></div>)}
             {FACILITIES[mode].map((f) => <div key={f.key}><dt>{f.label}</dt><dd className="state">{FACILITY_WORD[facilities[f.key].state]}</dd></div>)}
           </dl>
           <h3>전화로 물을 것</h3>
@@ -228,7 +223,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
       )}
 
       <div className="panel" aria-live="polite">
-        {!stop && <p>바퀴를 오른쪽으로 밀어 보세요. 버튼이나 화살표 키로도 움직입니다. 노란 다리는 AI 답변에는 없지만 이용할 수 있다는 공공데이터 기록이 있는 구간입니다.</p>}
+        {!stop && <p>바퀴를 오른쪽으로 밀어 보세요. 버튼이나 화살표 키로도 움직입니다. 막힘이나 모름에서 멈추면, 전화로 확인한 뒤 노란 다리를 놓아 이을 수 있습니다.</p>}
         {stop && (
           <>
             <h2>{stop.label} <Mark status={state} /></h2>
@@ -239,7 +234,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
             </p>
             {state === 'mine' && (
               <>
-                <p>{dateWords(checked[stop.key]!)}에 내가 확인했다고 표시했습니다. 공공데이터 기록이 아니며 이 기기에만 저장됩니다.</p>
+                <p>{dateWords(checked[stop.key]!)}에 내가 확인했다고 표시했습니다. 공공데이터에는 {stop.status === 'blocked' ? '막힘으로 볼 기록이 있고' : '확실한 기록이 없고'}, 이 표시는 이 기기에만 저장됩니다.</p>
                 <p><button type="button" onClick={() => confirm(stop.key, false)}>확인 표시 지우기</button></p>
               </>
             )}
@@ -251,9 +246,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
                 <h3>전화로 이렇게 물어보세요</h3>
                 <p>{askSentence(stop.key, state, mode)}</p>
                 {call}
-                {state === 'unknown' && (
-                  <p>갈 수 있다는 답을 들었다면 끊긴 길을 이을 수 있습니다. <button type="button" onClick={() => confirm(stop.key, true)}>내가 확인함으로 잇기</button></p>
-                )}
+                <p>{state === 'blocked' ? '돌아서 갈 수 있다는 답을 들었다면' : '갈 수 있다는 답을 들었다면'} 노란 다리를 놓을 수 있습니다. <button type="button" onClick={() => confirm(stop.key, true)}>내가 확인함으로 잇기</button></p>
                 <p><a href="#others">막힌 기록이 없는 다른 추천지 보기</a></p>
               </div>
             )}
