@@ -1,0 +1,53 @@
+{
+ "questions": 43,
+ "weeks": [
+  {
+   "week": "2026-12-20",
+   "answers": 256,
+   "counts": {
+    "step": 0,
+    "stairs": 7,
+    "slope": 24,
+    "elevator": 0,
+    "nursing": 2,
+    "restroom": 0
+   }
+  },
+  {
+   "week": "2026-12-13",
+   "answers": 255,
+   "counts": {
+    "step": 0,
+    "stairs": 7,
+    "slope": 21,
+    "elevator": 0,
+    "nursing": 1,
+    "restroom": 0
+   }
+  },
+  {
+   "week": "2026-12-06",
+   "answers": 252,
+   "counts": {
+    "step": 1,
+    "stairs": 6,
+    "slope": 17,
+    "elevator": 1,
+    "nursing": 1,
+    "restroom": 0
+   }
+  },
+  {
+   "week": "2026-11-29",
+   "answers": 339,
+   "counts": {
+    "step": 0,
+    "stairs": 14,
+    "slope": 32,
+    "elevator": 0,
+    "nursing": 1,
+    "restroom": 0
+   }
+  }
+ ]
+}

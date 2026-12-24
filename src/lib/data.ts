@@ -1,5 +1,6 @@
 import 'server-only'
 import site from '../../data/site.json'
+import counted from '../../data/facts.json'
 import type { Place, Question, SegmentKey } from './types'
 
 // data/site.json is written by scripts/update-data.mjs from stored API responses. Nothing here is typed in by hand.
@@ -8,6 +9,16 @@ export const tourCheckedAt: string = site.tourCheckedAt
 export const places = site.places as Place[]
 export const questions = site.questions as Question[]
 const byId = new Map(places.map((p) => [p.id, p]))
+
+// How many answers naming a place use each access word, over the stored weeks (up to four).
+type Term = 'step' | 'stairs' | 'slope' | 'elevator' | 'nursing' | 'restroom'
+const LABEL: [Term, string][] = [['step', '턱(단차 포함)'], ['stairs', '계단'], ['slope', '경사'], ['elevator', '엘리베이터'], ['nursing', '수유실'], ['restroom', '장애인 화장실']]
+export const facts = {
+  questions: counted.questions,
+  weeks: counted.weeks.map((w) => w.week).sort(),
+  answers: counted.weeks.reduce((n, w) => n + w.answers, 0),
+  terms: LABEL.map(([key, label]) => ({ key, label, answers: counted.weeks.reduce((n, w) => n + w.counts[key], 0) })),
+}
 export const getPlace = (id: string) => byId.get(id)
 export const getQuestion = (slug: string) => questions.find((q) => q.slug === slug)
 

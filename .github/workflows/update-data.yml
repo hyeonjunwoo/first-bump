@@ -1,0 +1,74 @@
+# Asks GenRank for a new measured week and commits the rebuilt data only when every check passes.
+# Needs two repository secrets: GENRANK_API_KEY and TOUR_API_KEY. The push starts a new Vercel deployment.
+name: Update data
+
+on:
+  schedule:
+    - cron: '0 21 * * 0' # Monday 06:00 in Korea; a measured week starts on Sunday
+    - cron: '0 21 * * 2' # Wednesday 06:00, in case the week was not finished on Monday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      # Tourism records already received are not requested again; a new month starts a fresh copy.
+      - id: month
+        run: echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: data/raw/tour
+          key: tour-${{ steps.month.outputs.month }}-${{ github.run_id }}
+          restore-keys: tour-${{ steps.month.outputs.month }}-
+
+      - name: Update data
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
+        run: npm run update-data
+
+      - name: See whether anything changed
+        id: diff
+        run: |
+          if git diff --quiet -- data/site.json data/facts.json README.md; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new measured week."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Test
+        if: steps.diff.outputs.changed == 'true'
+        run: npm test
+      - name: Build
+        if: steps.diff.outputs.changed == 'true'
+        run: npm run build
+      - name: Check that no key is in the output
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
+        run: npm run check-keys
+
+      - name: Commit
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/site.json data/facts.json README.md
+          git commit -m "Update data to the week of $(node -p "require('./data/site.json').week")"
+          git push

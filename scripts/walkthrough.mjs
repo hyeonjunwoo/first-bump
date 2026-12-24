@@ -43,6 +43,7 @@ async function check(name, run, options = {}) {
 }
 const shot = (page, name, fullPage = false) => shots && page.screenshot({ path: path.join(shots, name + '.png'), fullPage })
 const panel = (page) => page.locator('.panel').innerText()
+const card = (page) => page.locator('.card').innerText()
 const at = (page) => page.getByRole('slider').getAttribute('aria-valuenow')
 
 async function swipe(page, context, dx) {
@@ -60,7 +61,7 @@ await Promise.all([
   check('home: choose, search, open a place', async (page) => {
     await page.goto(base)
     await page.getByRole('heading', { level: 1, name: 'AI가 추천한 그곳, 바퀴로 끝까지 갈 수 있을까요?' }).waitFor()
-    await page.waitForTimeout(600)
+    await page.waitForTimeout(1000)
     await shot(page, '1-home')
     await page.getByRole('radio', { name: '휠체어' }).tap()
     await page.getByRole('searchbox').fill('없는여행지')
@@ -83,10 +84,10 @@ await Promise.all([
     assert.match(t, new RegExp(`답변 ${unknown.answers}편 중 이 구간을 말한 답변 ${unknown.segments[haltKey].mentions}편`))
     assert.match(t, /출처: GenRank\.com/); assert.match(t, /측정 주/); assert.match(t, /방문 전 전화로 확인하세요/)
     assert.equal(await page.locator('.panel a[href^="tel:"]').getAttribute('href'), 'tel:' + unknown.phone.replace(/-/g, ''))
-    await page.waitForTimeout(500)
+    await page.waitForTimeout(1000)
     await shot(page, '4-unknown')
     await page.getByRole('button', { name: '다음 구간 기록만 보기' }).tap()
-    await page.waitForTimeout(600)
+    await page.waitForTimeout(1000)
     assert.match(await panel(page), /기록만 보고 있습니다/)
     await shot(page, '5-reading')
     await swipe(page, context, -260)
@@ -96,7 +97,7 @@ await Promise.all([
     await page.goto(`${base}/place/${blocked.id}?by=wheelchair`)
     const go = page.getByRole('button', { name: '앞으로 밀기' })
     await go.tap(); await go.tap()
-    await page.waitForTimeout(600)
+    await page.waitForTimeout(1000)
     assert.equal(await at(page), '2')
     assert.match(await panel(page), /막힘[\s\S]*여기서 막혔습니다/)
     await shot(page, '6-blocked')
@@ -108,8 +109,9 @@ await Promise.all([
     await page.getByRole('slider').focus()
     for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight')
     assert.equal(await at(page), '4')
-    assert.match(await panel(page), /네 구간을 모두 봤습니다/)
-    await page.waitForTimeout(500)
+    assert.match(await card(page), /네 구간을 모두 봤습니다/)
+    assert.match(await card(page), /전화로 물을 것[\s\S]*다른 추천지/)
+    await page.waitForTimeout(1000)
     await shot(page, '8-done')
     await page.keyboard.press('ArrowLeft'); assert.equal(await at(page), '3')
     await page.keyboard.press('Home'); assert.equal(await at(page), '0')
@@ -123,11 +125,44 @@ await Promise.all([
     await page.keyboard.press('Enter')
     assert.equal(await at(page), String(halt + 1))
   }),
+  check('내가 확인함: joins the gap, stays on this device, can be undone', async (page) => {
+    const url = `${base}/place/${unknown.id}?by=stroller`
+    const go = page.getByRole('button', { name: '앞으로 밀기' })
+    const reach = async () => { await page.goto(url); for (let i = 0; i < halt; i++) await go.tap() }
+    await reach()
+    assert.equal(await go.count(), 0)
+    await page.getByRole('button', { name: '내가 확인함으로 잇기' }).tap()
+    assert.match(await panel(page), /내가 확인함[\s\S]*이 기기에만 저장/)
+    await page.waitForTimeout(1000)
+    await page.evaluate(() => scrollTo(0, 0))
+    await shot(page, '13-mine')
+    await reach()
+    assert.match(await panel(page), /내가 확인함/)
+    while (await go.count()) await go.tap()
+    assert.match(await card(page), /내가 확인함/)
+    await page.getByRole('radio', { name: '휠체어' }).tap() // a stroller check says nothing about a wheelchair
+    for (let i = 0; i < halt; i++) await go.tap()
+    assert.match(await panel(page), /모름/)
+    await reach()
+    await page.getByRole('button', { name: '확인 표시 지우기' }).tap()
+    assert.match(await panel(page), /모름[\s\S]*알 수 없습니다/)
+  }),
+  check('road is made of stored answer sentences with their source', async (page) => {
+    const p = noLift
+    await page.goto(`${base}/place/${p.id}`)
+    const drawn = await page.locator('.world text[textLength]').allTextContents()
+    assert.ok(drawn.length >= 1)
+    for (const d of drawn) assert.ok([...p.road, ...Object.values(p.segments).map((s) => s.quote).filter(Boolean)].some((r) => r.text.startsWith(d.replace(/…$/, ''))), d)
+    assert.match(await panel(page), /의 답변[\s\S]*출처: GenRank\.com[\s\S]*측정 주/)
+    await page.getByRole('button', { name: '앞으로 밀기' }).tap()
+    await page.waitForTimeout(1000)
+    await shot(page, '14-bridge')
+  }),
   check('facilities follow the mode; no elevator record is not a stop', async (page) => {
     await page.goto(`${base}/place/${noLift.id}?by=stroller`)
     assert.match(await facts(page), /기저귀교환대[\s\S]*수유실/)
     assert.doesNotMatch(await facts(page), /장애인/)
-    await page.waitForTimeout(500)
+    await page.waitForTimeout(1000)
     await shot(page, '10-stroller-facts')
     await page.getByRole('radio', { name: '휠체어' }).tap()
     assert.match(await facts(page), /장애인 주차구역[\s\S]*장애인 화장실/)
@@ -137,7 +172,7 @@ await Promise.all([
     await page.getByRole('slider').focus()
     for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight')
     assert.equal(await at(page), '3')
-    assert.match(await panel(page), /세 구간을 모두 봤습니다/)
+    assert.match(await card(page), /세 구간을 모두 봤습니다/)
     await page.locator('#records').scrollIntoViewIfNeeded()
     await shot(page, '12-full', true)
   }),

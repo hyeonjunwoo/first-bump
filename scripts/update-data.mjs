@@ -6,10 +6,12 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { classify, facilities, passageOf, segmentQuote, SEGMENTS, firstPhone } from './rules.mjs'
+import { TERMS, countTerms, excerpts, plain } from './answers.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
 const raw = path.join(root, 'data', 'raw')
 const siteFile = path.join(root, 'data', 'site.json')
+const factsFile = path.join(root, 'data', 'facts.json')
 const args = new Set(process.argv.slice(2))
 const offline = args.has('--build-only')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -155,11 +157,13 @@ const match = makeMatcher(sights)
 
 const places = new Map()
 const questions = []
+const responses = []
 let answersTotal = 0
 for (const slug of lines('questions.txt')) {
   const j = await genrank(`questions/${slug}/results?language=ko&week=${week}`, `answers/${week}/${slug}`)
   const answers = j.responses.filter((r) => r.status === 'ok' && r.response_text)
   answersTotal += answers.length
+  responses.push(...j.responses)
   const q = { slug, text: j.question.text, answers: answers.length, places: new Set() }
   for (const r of answers) {
     const here = new Map()
@@ -177,7 +181,7 @@ for (const slug of lines('questions.txt')) {
       p.questions.add(slug)
       q.places.add(id)
       const others = r.entities.filter((e) => !h.names.has(e.name)).map((e) => e.name)
-      p.answers.push({ model: r.model_id, question: slug, passage: passageOf(r.response_text, [...h.names, strip(h.t.title)], others) })
+      p.answers.push({ model: r.model_id, question: slug, passage: passageOf(r.response_text, [...h.names, strip(h.t.title)], others), names: [...h.names, strip(h.t.title)], full: r.response_text })
     }
   }
   questions.push(q)
@@ -200,11 +204,17 @@ for (const [id, p] of places) {
       .filter((x) => x.text)
     segments[s.key] = { ...classify(s.key, d[s.field] ?? ''), mentions: quotes.length, quote: quotes[0] ?? null }
   }
+  const road = excerpts(p.answers, [...new Set(p.answers.flatMap((a) => a.names))], SEGMENTS.length)
+  for (const r of road) {
+    // nothing may be on the road that no answer said
+    const said = p.answers.some((a) => a.model === r.model && a.question === r.question && a.full.split(/\r?\n/).some((l) => l.split('|').some((c) => plain(c).includes(r.text.replace(/…$/, '')) || c.split(/(?<=[.!?])\s+/).some((s) => plain(s).includes(r.text.replace(/…$/, ''))))))
+    if (!said) throw new Error(`답변에 없는 문장입니다: ${p.t.title}: ${r.text}`)
+  }
   const clean = (v) => (v ?? '').replace(/<br\s*\/?>/g, ' ').replace(/_무장애 편의시설/g, '').replace(/\s+/g, ' ').trim()
   out.push({
     id, title: p.t.title.replace(/\s*\[[^\]]*\]/g, '').trim(), address: p.t.addr1, sido: p.t.addr1.split(/\s+/)[0],
     phone: firstPhone(contact), genrankSlug: [...p.slugs].sort((a, b) => b[1] - a[1])[0][0],
-    answers: p.answers.length, questions: [...p.questions], segments,
+    answers: p.answers.length, questions: [...p.questions], segments, road,
     facilities: facilities(d), stroller: clean(d.stroller), wheelchair: clean(d.wheelchair),
   })
 }
@@ -219,7 +229,29 @@ const site = {
   places: out,
 }
 if (!out.length) throw new Error('여행지가 0곳입니다. 저장 자료를 바꾸지 않았습니다.')
+if (stored && out.length < stored.places.length / 2) throw new Error(`여행지가 ${stored.places.length}곳에서 ${out.length}곳으로 크게 줄었습니다. 저장 자료를 바꾸지 않았습니다.`)
+
+// Counts of the last four measured weeks. Older weeks are kept from the file, or counted from stored responses.
+const weeks = new Map((fs.existsSync(factsFile) ? readJson(factsFile).weeks : []).map((w) => [w.week, w]))
+const answersDir = path.join(raw, 'genrank', 'answers')
+for (const w of fs.readdirSync(answersDir).filter((d) => /^\d{4}-\d\d-\d\d$/.test(d) && d < week)) {
+  const files = lines('questions.txt').map((s) => path.join(answersDir, w, s + '.json'))
+  if (files.every((f) => fs.existsSync(f))) weeks.set(w, { week: w, ...countTerms(files.flatMap((f) => readJson(f).responses)) })
+}
+weeks.set(week, { week, ...countTerms(responses) })
+const facts = { questions: lines('questions.txt').length, weeks: [...weeks.values()].sort((a, b) => (a.week < b.week ? 1 : -1)).slice(0, 4) }
+const sum = (f) => facts.weeks.reduce((n, w) => n + f(w), 0)
+const readme = path.join(root, 'README.md')
+const line = `여행지를 추천한 AI 답변 ${sum((w) => w.answers).toLocaleString('en-US')}편 중 "장애인 화장실"을 말한 답변은 ${sum((w) => w.counts.restroom)}편이었습니다.`
+const page = fs.readFileSync(readme, 'utf8')
+if (!/<!-- fact -->[\s\S]*?<!-- \/fact -->/.test(page)) throw new Error('README.md에 fact 자리가 없습니다.')
+
 save(siteFile, JSON.stringify(site, null, 1))
+save(factsFile, JSON.stringify(facts, null, 1))
+save(readme, page.replace(/<!-- fact -->[\s\S]*?<!-- \/fact -->/, () => `<!-- fact -->\n**${line}**\n<!-- /fact -->`))
+console.log(line, facts.weeks.map((w) => w.week).join(', '))
+for (const t of TERMS) console.log(' ', t.label, sum((w) => w.counts[t.key]))
+console.log('길에 놓을 문장이 없는 곳:', out.filter((p) => !p.road.length).length)
 console.log(`답변 ${answersTotal}편, 이름이 같은 곳 ${places.size}곳(기록 확인 ${checked}), 3개 이상 기록 ${out.length}곳, 질문 ${site.questions.length}개`)
 console.log('전화번호 없음:', out.filter((p) => !p.phone).length)
 for (const k of ['diaper', 'nursing', 'parking', 'restroom']) {

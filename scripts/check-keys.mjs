@@ -4,8 +4,12 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const root = path.resolve(import.meta.dirname, '..')
-const keys = fs.readFileSync(path.join(root, '.env.local'), 'utf8').split(/\r?\n/)
-  .map((l) => l.match(/^\s*(\w+)\s*=\s*(.+?)\s*$/)).filter(Boolean).map((m) => m[2].replace(/^["']|["']$/g, ''))
+const local = path.join(root, '.env.local') // on GitHub Actions the keys come from the environment instead
+const keys = [...new Set([
+  ...(fs.existsSync(local) ? fs.readFileSync(local, 'utf8').split(/\r?\n/) : [])
+    .map((l) => l.match(/^\s*(\w+)\s*=\s*(.+?)\s*$/)).filter(Boolean).map((m) => m[2].replace(/^["']|["']$/g, '')),
+  process.env.GENRANK_API_KEY, process.env.TOUR_API_KEY,
+].filter(Boolean))]
 const files = (dir, skip = []) => fs.readdirSync(dir, { withFileTypes: true })
   .flatMap((e) => (skip.includes(e.name) ? [] : e.isDirectory() ? files(path.join(dir, e.name), skip) : [path.join(dir, e.name)]))
 const holds = (f, words) => { const t = fs.readFileSync(f); return words.some((w) => t.includes(w)) }

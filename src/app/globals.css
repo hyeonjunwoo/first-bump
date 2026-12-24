@@ -34,7 +34,8 @@ summary .small { font-weight: 400; }
 .rows a { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 16px; padding: 12px 0; text-decoration: none; }
 .rows a > span:first-child { text-decoration: underline; }
 
-.scene { position: relative; height: 280px; margin: 0 calc(50% - 50vw); overflow: hidden; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.found { font-size: 19px; line-height: 1.55; margin: 0 0 6px; }
+.scene { position: relative; height: 290px; margin: 0 calc(50% - 50vw); overflow: hidden; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
 .scene:active { cursor: grabbing; }
 .scene:focus-visible { outline-offset: -4px; }
 .world { position: absolute; left: 50%; top: 0; }
@@ -55,6 +56,12 @@ button:disabled { cursor: default; border-style: dotted; }
 .ask { background: var(--road); border-radius: 8px; padding: 18px; margin: 16px 0; }
 .ask > :last-child { margin-bottom: 0; }
 .ask .button + p { margin-top: 14px; }
+
+.card { border: 2px solid var(--ink); border-radius: 8px; padding: 20px 18px; margin: 0 0 32px; }
+.card ul:not(.rows) { margin: 0 0 16px; padding-left: 20px; }
+.card .rows { margin-bottom: 16px; }
+.card h3 { margin-top: 20px; }
+.card .mark { margin-left: 0; font-weight: 700; }
 
 .records { margin: 0 0 16px; }
 .records > div { padding: 16px 0; border-top: 1px solid var(--ink); }
