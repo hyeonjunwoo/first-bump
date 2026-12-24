@@ -1,5 +1,6 @@
 export type SegmentKey = 'parking' | 'entrance' | 'elevator' | 'restroom'
 export type Status = 'ok' | 'blocked' | 'unknown'
+export type Shown = Status | 'mine' // 'mine': unknown in the data, confirmed by the user on this device
 export type Mode = 'stroller' | 'wheelchair'
 export type Segment = {
   status: Status
