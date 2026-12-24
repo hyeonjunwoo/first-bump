@@ -1,0 +1,14 @@
+.env.local
+.env*.local
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# raw API responses and the working files made from them
+data/raw
+data/matches.json
+data/overlap.json
+data/ambiguous.json
+data/term-sentences.json

@@ -1,0 +1,184 @@
+// Uses the built site at 390px the way a person would. Needs `npm run build` and `npm start` first.
+//   node scripts/walkthrough.mjs [http://localhost:3000] [folder for screenshots]
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import path from 'node:path'
+import { chromium } from 'playwright-core'
+
+const base = process.argv[2] ?? 'http://localhost:3000'
+const shots = process.argv[3]
+if (shots) fs.mkdirSync(shots, { recursive: true })
+const site = JSON.parse(fs.readFileSync(new URL('../data/site.json', import.meta.url), 'utf8'))
+const keys = ['parking', 'entrance', 'elevator', 'restroom']
+const stops = (p) => keys.filter((k) => k !== 'elevator' || p.segments[k].status !== 'unknown') // as the site does
+const st = (p) => stops(p).map((k) => p.segments[k].status)
+const LABEL = { parking: '주차장', entrance: '입구', elevator: '엘리베이터', restroom: '화장실' }
+const allOk = site.places.find((p) => st(p).length === 4 && st(p).every((s) => s === 'ok'))
+const blocked = site.places.find((p) => st(p)[0] === 'ok' && st(p)[1] === 'blocked')
+const noLift = site.places.find((p) => p.title === '경복궁')
+const unknown = site.places.find((p) => { const s = st(p); const i = s.findIndex((x) => x !== 'ok'); return p.phone && s[i] === 'unknown' && i < s.length - 1 })
+const halt = st(unknown).indexOf('unknown') + 1
+const haltKey = stops(unknown)[halt - 1]
+const facts = (page) => page.locator('.facts').innerText()
+
+const browser = await chromium.launch({ channel: 'msedge' })
+let failed = 0
+async function check(name, run, options = {}) {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2, locale: 'ko-KR', ...options })
+  const page = await context.newPage()
+  page.setDefaultTimeout(8000)
+  const errors = []
+  page.on('pageerror', (e) => errors.push(e.message))
+  page.on('console', (m) => { if (m.type() === 'error' && !/404|Failed to load resource/.test(m.text())) errors.push(m.text()) })
+  try {
+    await run(page, context)
+    assert.deepEqual(errors, [])
+    console.log('ok   ' + name)
+  } catch (e) {
+    failed++
+    console.log('FAIL ' + name + '\n     ' + String(e.message).split('\n').slice(0, 6).join('\n     '))
+    if (shots) await page.screenshot({ path: path.join(shots, `fail-${failed}.png`) }).catch(() => {})
+  }
+  await context.close()
+}
+const shot = (page, name, fullPage = false) => shots && page.screenshot({ path: path.join(shots, name + '.png'), fullPage })
+const panel = (page) => page.locator('.panel').innerText()
+const at = (page) => page.getByRole('slider').getAttribute('aria-valuenow')
+
+async function swipe(page, context, dx) {
+  const box = await page.getByRole('slider').boundingBox()
+  const cdp = await context.newCDPSession(page)
+  const y = box.y + box.height * 0.6
+  const x0 = dx > 0 ? 60 : 330
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: x0, y }] })
+  for (let i = 1; i <= 8; i++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x0 + (dx * i) / 8, y }] })
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  await page.waitForTimeout(80)
+}
+
+await Promise.all([
+  check('home: choose, search, open a place', async (page) => {
+    await page.goto(base)
+    await page.getByRole('heading', { level: 1, name: 'AI가 추천한 그곳, 바퀴로 끝까지 갈 수 있을까요?' }).waitFor()
+    await page.waitForTimeout(600)
+    await shot(page, '1-home')
+    await page.getByRole('radio', { name: '휠체어' }).tap()
+    await page.getByRole('searchbox').fill('없는여행지')
+    await page.getByText("'없는여행지'에 맞는 곳이 없습니다").waitFor()
+    await shot(page, '2-empty')
+    await page.getByRole('searchbox').fill(unknown.title)
+    await page.getByRole('link', { name: new RegExp('^' + unknown.title) }).first().tap()
+    await page.waitForURL(/\/place\//)
+    await page.locator('.scene[aria-label^="휠체어"]').waitFor()
+    assert.ok(await page.getByRole('radio', { name: '휠체어' }).isChecked())
+  }),
+  check('finger: stops at 모름 and cannot be pushed past', async (page, context) => {
+    await page.goto(`${base}/place/${unknown.id}?by=stroller`)
+    await page.waitForTimeout(400)
+    await shot(page, '3-start')
+    for (let i = 0; i < 8; i++) await swipe(page, context, 260)
+    assert.equal(await at(page), String(halt))
+    const t = await panel(page)
+    assert.ok(t.includes(LABEL[haltKey])); assert.match(t, /모름/); assert.match(t, /알 수 없습니다/)
+    assert.match(t, new RegExp(`답변 ${unknown.answers}편 중 이 구간을 말한 답변 ${unknown.segments[haltKey].mentions}편`))
+    assert.match(t, /출처: GenRank\.com/); assert.match(t, /측정 주/); assert.match(t, /방문 전 전화로 확인하세요/)
+    assert.equal(await page.locator('.panel a[href^="tel:"]').getAttribute('href'), 'tel:' + unknown.phone.replace(/-/g, ''))
+    await page.waitForTimeout(500)
+    await shot(page, '4-unknown')
+    await page.getByRole('button', { name: '다음 구간 기록만 보기' }).tap()
+    await page.waitForTimeout(600)
+    assert.match(await panel(page), /기록만 보고 있습니다/)
+    await shot(page, '5-reading')
+    await swipe(page, context, -260)
+    assert.ok(Number(await at(page)) <= halt)
+  }),
+  check('buttons: stops at 막힘', async (page) => {
+    await page.goto(`${base}/place/${blocked.id}?by=wheelchair`)
+    const go = page.getByRole('button', { name: '앞으로 밀기' })
+    await go.tap(); await go.tap()
+    await page.waitForTimeout(600)
+    assert.equal(await at(page), '2')
+    assert.match(await panel(page), /막힘[\s\S]*여기서 막혔습니다/)
+    await shot(page, '6-blocked')
+    await shot(page, '7-blocked-full', true)
+    assert.equal(await go.count(), 0)
+  }),
+  check('keyboard: a fully recorded place, end to end', async (page) => {
+    await page.goto(`${base}/place/${allOk.id}`)
+    await page.getByRole('slider').focus()
+    for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight')
+    assert.equal(await at(page), '4')
+    assert.match(await panel(page), /네 구간을 모두 봤습니다/)
+    await page.waitForTimeout(500)
+    await shot(page, '8-done')
+    await page.keyboard.press('ArrowLeft'); assert.equal(await at(page), '3')
+    await page.keyboard.press('Home'); assert.equal(await at(page), '0')
+  }),
+  check('keyboard: 모름 is not passed by the arrow key', async (page) => {
+    await page.goto(`${base}/place/${unknown.id}`)
+    await page.getByRole('slider').focus()
+    for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight')
+    assert.equal(await at(page), String(halt))
+    await page.keyboard.press('Tab'); await page.keyboard.press('Tab')
+    await page.keyboard.press('Enter')
+    assert.equal(await at(page), String(halt + 1))
+  }),
+  check('facilities follow the mode; no elevator record is not a stop', async (page) => {
+    await page.goto(`${base}/place/${noLift.id}?by=stroller`)
+    assert.match(await facts(page), /기저귀교환대[\s\S]*수유실/)
+    assert.doesNotMatch(await facts(page), /장애인/)
+    await page.waitForTimeout(500)
+    await shot(page, '10-stroller-facts')
+    await page.getByRole('radio', { name: '휠체어' }).tap()
+    assert.match(await facts(page), /장애인 주차구역[\s\S]*장애인 화장실/)
+    assert.doesNotMatch(await facts(page), /수유실/)
+    await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(300)
+    await shot(page, '11-wheelchair-facts')
+    await page.getByRole('slider').focus()
+    for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight')
+    assert.equal(await at(page), '3')
+    assert.match(await panel(page), /세 구간을 모두 봤습니다/)
+    await page.locator('#records').scrollIntoViewIfNeeded()
+    await shot(page, '12-full', true)
+  }),
+  check('API error and slow answer are shown', async (page) => {
+    await page.route('**/api/status', async (r) => { await new Promise((f) => setTimeout(f, 4500)); await r.fulfill({ status: 500, body: '' }) })
+    await page.goto(`${base}/question/${site.questions[0].slug}`)
+    await page.getByText('응답이 늦어지고 있습니다').waitFor()
+    await page.getByText('확인하지 못했습니다').waitFor()
+    await shot(page, '9-question', true)
+  }),
+  check('live week check answers', async (page) => {
+    await page.goto(base)
+    await page.getByText(/더 새로운 측정은 없습니다|새로 측정되었습니다/).waitFor({ timeout: 15000 })
+  }),
+  check('layout: no sideways scroll, text 16px or more, touch targets', async (page) => {
+    for (const p of ['/', `/place/${blocked.id}`, `/place/${unknown.id}`, `/question/${site.questions[0].slug}`, '/place/0']) {
+      await page.goto(base + p)
+      const r = await page.evaluate(() => {
+        const small = [...document.querySelectorAll('body *')].filter((e) => e.childNodes.length && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 16 && !e.closest('script,style')).map((e) => e.tagName + e.textContent.slice(0, 20))
+        const low = [...document.querySelectorAll('button,.button,.modes label,.rows a,summary')].filter((e) => { const b = e.getBoundingClientRect(); return b.height && b.height < 44 }).map((e) => e.textContent.slice(0, 20))
+        return { over: document.documentElement.scrollWidth - innerWidth, small, low }
+      })
+      assert.deepEqual(r, { over: 0, small: [], low: [] }, p)
+    }
+  }),
+  check('first HTML, metadata, share images (scripts off)', async (page, context) => {
+    for (const p of ['/', `/place/${unknown.id}`, `/question/${site.questions[0].slug}`]) {
+      const res = await context.request.get(base + p)
+      const html = await res.text()
+      assert.equal(res.status(), 200)
+      assert.doesNotMatch(html, /noindex/); assert.equal(res.headers()['x-robots-tag'], undefined)
+      for (const m of [/<title>[^<]+<\/title>/, /<meta name="description" content="[^"]+"/, /<meta property="og:image" content="[^"]+"/, /출처: GenRank\.com/, /한국관광공사/, /방문 전 전화로 확인하세요/, /측정 주/]) assert.match(html, m, p)
+      const image = await context.request.get(base + new URL(html.match(/<meta property="og:image" content="([^"]+)"/)[1].replaceAll('&amp;', '&')).pathname)
+      assert.equal(image.headers()['content-type'], 'image/png')
+      if (shots) fs.writeFileSync(path.join(shots, `og-${p.split('/')[1] || 'home'}.png`), await image.body())
+    }
+    await page.goto(`${base}/place/${unknown.id}`)
+    assert.match(await page.locator('.records').innerText(), new RegExp(unknown.segments.parking.text.slice(0, 10)))
+    assert.equal((await context.request.get(base + '/place/0')).status(), 404)
+  }, { javaScriptEnabled: false }),
+])
+await browser.close()
+console.log(failed ? `${failed} failed` : 'all passed')
+process.exit(failed ? 1 : 0)

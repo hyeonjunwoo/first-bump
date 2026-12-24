@@ -1,0 +1,43 @@
+import type { Facility, FacilityKey, Mode, SegmentKey, Status } from './types'
+
+export const STATUS_WORD: Record<Status, string> = { ok: '기록 있음', blocked: '막힘', unknown: '모름' }
+export const MODE_WORD: Record<Mode, string> = { stroller: '유아차', wheelchair: '휠체어' }
+
+export const FACILITY_WORD: Record<Facility['state'], string> = { yes: '있음', no: '없음', unclear: '확인 필요', none: '기록 없음' }
+export const FACILITIES: Record<Mode, { key: FacilityKey; label: string }[]> = {
+  stroller: [{ key: 'diaper', label: '기저귀교환대' }, { key: 'nursing', label: '수유실' }],
+  wheelchair: [{ key: 'parking', label: '장애인 주차구역' }, { key: 'restroom', label: '장애인 화장실' }],
+}
+
+export const genrankPlace = (slug: string) => `https://www.genrank.com/ko-kr/e/${encodeURIComponent(slug)}`
+export const genrankQuestion = (slug: string) => `https://www.genrank.com/ko-kr/q/${encodeURIComponent(slug)}`
+export const TOUR_SOURCE = 'https://www.data.go.kr/data/15101897/openapi.do'
+
+const ASK: Record<SegmentKey, Record<'blocked' | 'unknown', string>> = {
+  parking: {
+    blocked: '장애인 주차장이 없다고 적혀 있던데, 입구 가까이 차를 댈 수 있는 곳이 있나요?',
+    unknown: '입구 가까이 차를 대고 내릴 수 있는 자리가 있나요? 거기서 입구까지 턱은 없나요?',
+  },
+  entrance: {
+    blocked: '들어가기 어려운 구간이 있다고 적혀 있던데, 돌아서 갈 수 있는 길이 있나요?',
+    unknown: '입구에 턱이나 계단이 있나요? 있다면 경사로로 들어갈 수 있나요?',
+  },
+  elevator: {
+    blocked: '엘리베이터가 없다고 적혀 있던데, 계단 없이 볼 수 있는 곳은 어디까지인가요?',
+    unknown: '안에서 층을 옮겨야 하나요? 그렇다면 타고 갈 수 있는 엘리베이터가 있나요?',
+  },
+  restroom: {
+    blocked: '장애인 화장실이 없다고 적혀 있던데, 가까이에 쓸 수 있는 곳이 있나요?',
+    unknown: '바퀴가 들어갈 수 있는 넓은 화장실이 있나요? 어디에 있나요?',
+  },
+}
+export const askSentence = (key: SegmentKey, status: 'blocked' | 'unknown', mode: Mode) =>
+  `안녕하세요, ${mode === 'stroller' ? '유아차를 밀고' : '휠체어로'} 가려고 합니다. ${ASK[key][status]}`
+
+export const dateWords = (d: string) => {
+  const [y, m, day] = d.split('-').map(Number)
+  return `${y}년 ${m}월 ${day}일`
+}
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000')
