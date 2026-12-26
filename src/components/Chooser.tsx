@@ -49,6 +49,7 @@ export function Chooser({ rows, mode }: { rows: Row[]; mode: Mode }) {
         <span>여행지나 지역 이름</span>
         <input type="search" value={word} onChange={(e) => setWord(e.target.value)} autoComplete="off" enterKeyHint="search" />
       </label>
+      <p className="small unsure">아직 못 정하셨나요? <Link href="/explore">놀러 갈 곳 찾아보기</Link></p>
       <p role="status" className="small">
         {!key && `최신 측정 주의 답변에 나왔고, 네 구간 중 세 곳 이상 기록이 있는 ${rows.length}곳입니다. 가나다순입니다.`}
         {key && found.length > 0 && `${found.length}곳을 찾았습니다.`}

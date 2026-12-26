@@ -1,6 +1,7 @@
 import 'server-only'
 import site from '../../data/site.json'
 import counted from '../../data/facts.json'
+import { shortRegion } from './text'
 import type { Place, Question, SegmentKey } from './types'
 
 // data/site.json is written by scripts/update-data.mjs from stored API responses. Nothing here is typed in by hand.
@@ -18,6 +19,18 @@ export const facts = {
   weeks: counted.weeks.map((w) => w.week).sort(),
   answers: counted.weeks.reduce((n, w) => n + w.answers, 0),
   terms: LABEL.map(([key, label]) => ({ key, label, answers: counted.weeks.reduce((n, w) => n + w.counts[key], 0) })),
+}
+// How many answers of the stored weeks name a place. Most named first; equal counts in 가나다 order.
+const named = counted.weeks.map((w) => w.named as unknown as Record<string, number>)
+export const namedIn = (id: string) => named.reduce((n, w) => n + (w[id] ?? 0), 0)
+export const byNamed = (sido?: string) =>
+  places.filter((p) => !sido || p.sido === sido).sort((a, b) => namedIn(b.id) - namedIn(a.id) || a.title.localeCompare(b.title, 'ko'))
+export const regions = [...new Set(places.map((p) => p.sido))]
+  .map((sido) => ({ sido, name: shortRegion(sido) }))
+  .sort((a, b) => a.name.localeCompare(b.name, 'ko'))
+// the address part can arrive percent-encoded
+export const getRegion = (param: string) => {
+  try { return regions.find((r) => r.name === decodeURIComponent(param).normalize('NFC')) } catch { return undefined }
 }
 export const getPlace = (id: string) => byId.get(id)
 export const getQuestion = (slug: string) => questions.find((q) => q.slug === slug)

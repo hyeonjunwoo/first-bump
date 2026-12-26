@@ -21,3 +21,14 @@ export function countTerms(responses) {
   }
   return { answers, counts }
 }
+
+// How many answers name each place: { contentid: answers }. An answer naming a place twice is one.
+export function countNamed(responses, match) {
+  const named = {}
+  for (const r of responses) {
+    if (r.status !== 'ok' || !r.response_text) continue
+    const ids = new Set((r.entities ?? []).map((e) => match(e.name)?.contentid).filter(Boolean))
+    for (const id of ids) named[id] = (named[id] ?? 0) + 1
+  }
+  return named
+}

@@ -6,7 +6,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { classify, facilities, passageOf, segmentQuote, SEGMENTS, firstPhone } from './rules.mjs'
-import { TERMS, countTerms } from './answers.mjs'
+import { TERMS, countNamed, countTerms } from './answers.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
 const raw = path.join(root, 'data', 'raw')
@@ -228,11 +228,12 @@ if (stored && out.length < stored.places.length / 2) throw new Error(`여행지�
 // Counts of the last four measured weeks. Older weeks are kept from the file, or counted from stored responses.
 const weeks = new Map((fs.existsSync(factsFile) ? readJson(factsFile).weeks : []).map((w) => [w.week, w]))
 const answersDir = path.join(raw, 'genrank', 'answers')
+const countWeek = (w, all) => ({ week: w, ...countTerms(all), named: countNamed(all, match) })
 for (const w of fs.readdirSync(answersDir).filter((d) => /^\d{4}-\d\d-\d\d$/.test(d) && d < week)) {
   const files = lines('questions.txt').map((s) => path.join(answersDir, w, s + '.json'))
-  if (files.every((f) => fs.existsSync(f))) weeks.set(w, { week: w, ...countTerms(files.flatMap((f) => readJson(f).responses)) })
+  if (files.every((f) => fs.existsSync(f))) weeks.set(w, countWeek(w, files.flatMap((f) => readJson(f).responses)))
 }
-weeks.set(week, { week, ...countTerms(responses) })
+weeks.set(week, countWeek(week, responses))
 const facts = { questions: lines('questions.txt').length, weeks: [...weeks.values()].sort((a, b) => (a.week < b.week ? 1 : -1)).slice(0, 4) }
 const sum = (f) => facts.weeks.reduce((n, w) => n + f(w), 0)
 const readme = path.join(root, 'README.md')

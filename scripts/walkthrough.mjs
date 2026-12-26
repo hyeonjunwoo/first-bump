@@ -209,6 +209,33 @@ await Promise.all([
     await page.locator('#records').scrollIntoViewIfNeeded()
     await shot(page, '12-full', true)
   }),
+  check('explore: from the search page, ten places, the rest, a region', async (page) => {
+    const counted = JSON.parse(fs.readFileSync(new URL('../data/facts.json', import.meta.url), 'utf8')).weeks
+    const total = (p) => counted.reduce((n, w) => n + (w.named[p.id] ?? 0), 0)
+    const inOrder = (list) => [...list].sort((a, b) => total(b) - total(a) || a.title.localeCompare(b.title, 'ko'))
+    await page.goto(`${base}/places/stroller`)
+    await page.getByRole('link', { name: '놀러 갈 곳 찾아보기' }).tap()
+    await page.getByRole('heading', { level: 1, name: '혹시 놀러 갈 곳을 찾고 있나요?' }).waitFor()
+    const rows = page.locator('.explore > li')
+    const read = () => rows.evaluateAll((all) => all.map((li) => [li.querySelector('.named a').textContent, li.querySelector('.named strong').textContent]))
+    const want = (list) => inOrder(list).map((p) => [p.title, total(p) + '편'])
+    assert.deepEqual(await read(), want(site.places))
+    assert.equal(await rows.filter({ visible: true }).count(), 10)
+    for (const t of await rows.allInnerTexts()) if (t) { assert.match(t, /막힘|모름|막힌 기록 없음/); assert.match(t, /출처: GenRank\.com/); assert.match(t, /측정 주/) }
+    const words = await page.locator('main').innerText()
+    assert.match(words, /AI 답변에 나온 횟수이며 인기나 품질 순위가 아닙니다/)
+    assert.doesNotMatch(words, /베스트|갈 수 있어요/)
+    await page.waitForTimeout(500)
+    await shot(page, '15-explore')
+    await page.locator('main details summary').tap()
+    assert.equal(await rows.filter({ visible: true }).count(), site.places.length)
+    await page.getByRole('navigation', { name: '지역' }).getByRole('link', { name: '충남' }).tap()
+    await page.getByRole('heading', { level: 1, name: '충남에서 놀러 갈 곳을 찾고 있나요?' }).waitFor()
+    assert.deepEqual(await read(), want(site.places.filter((p) => p.sido === '충청남도')))
+    await shot(page, '16-explore-region', true)
+    await rows.first().getByRole('link').first().tap()
+    await page.waitForURL(/\/place\//)
+  }),
   check('API error and slow answer are shown', async (page) => {
     await page.route('**/api/status', async (r) => { await new Promise((f) => setTimeout(f, 4500)); await r.fulfill({ status: 500, body: '' }) })
     await page.goto(`${base}/question/${site.questions[0].slug}`)
@@ -221,18 +248,18 @@ await Promise.all([
     await page.getByText(/더 새로운 측정은 없습니다|새로 측정되었습니다/).waitFor({ timeout: 15000 })
   }),
   check('layout: no sideways scroll, text 16px or more, touch targets', async (page) => {
-    for (const p of ['/', '/places/stroller', `/place/${blocked.id}`, `/place/${unknown.id}`, `/question/${site.questions[0].slug}`, '/place/0']) {
+    for (const p of ['/', '/places/stroller', '/explore', '/explore/%EC%B6%A9%EB%82%A8', `/place/${blocked.id}`, `/place/${unknown.id}`, `/question/${site.questions[0].slug}`, '/place/0']) {
       await page.goto(base + p)
       const r = await page.evaluate(() => {
         const small = [...document.querySelectorAll('body *')].filter((e) => e.childNodes.length && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 16 && !e.closest('script,style')).map((e) => e.tagName + e.textContent.slice(0, 20))
-        const low = [...document.querySelectorAll('button,.button,.modes label,.modes a,.chosen a,.rows a,summary')].filter((e) => { const b = e.getBoundingClientRect(); return b.height && b.height < 44 }).map((e) => e.textContent.slice(0, 20))
+        const low = [...document.querySelectorAll('button,.button,.modes label,.modes a,.chosen a,.regions a,.unsure a,.named a,.rows a,summary')].filter((e) => { const b = e.getBoundingClientRect(); return b.height && b.height < 44 }).map((e) => e.textContent.slice(0, 20))
         return { over: document.documentElement.scrollWidth - innerWidth, small, low }
       })
       assert.deepEqual(r, { over: 0, small: [], low: [] }, p)
     }
   }),
   check('first HTML, metadata, share images (scripts off)', async (page, context) => {
-    for (const p of ['/', '/places/stroller', '/places/wheelchair', `/place/${unknown.id}`, `/question/${site.questions[0].slug}`]) {
+    for (const p of ['/', '/places/stroller', '/places/wheelchair', '/explore', '/explore/%EC%B6%A9%EB%82%A8', `/place/${unknown.id}`, `/question/${site.questions[0].slug}`]) {
       const res = await context.request.get(base + p)
       const html = await res.text()
       assert.equal(res.status(), 200)
@@ -240,11 +267,11 @@ await Promise.all([
       for (const m of [/<title>[^<]+<\/title>/, /<meta name="description" content="[^"]+"/, /<meta property="og:image" content="[^"]+"/, /출처: GenRank\.com/, /한국관광공사/, /방문 전 전화로 확인하세요/, /측정 주/]) assert.match(html, m, p)
       const image = await context.request.get(base + new URL(html.match(/<meta property="og:image" content="([^"]+)"/)[1].replaceAll('&amp;', '&')).pathname)
       assert.equal(image.headers()['content-type'], 'image/png')
-      if (shots) fs.writeFileSync(path.join(shots, `og-${p.startsWith('/places/') ? p.slice(1).replace('/', '-') : p.split('/')[1] || 'home'}.png`), await image.body())
+      if (shots) fs.writeFileSync(path.join(shots, `og-${/^\/(places|explore)\//.test(p) ? decodeURIComponent(p.slice(1)).replace('/', '-') : p.split('/')[1] || 'home'}.png`), await image.body())
     }
     await page.goto(`${base}/place/${unknown.id}`)
     assert.match(await page.locator('.records').innerText(), new RegExp(unknown.segments.parking.text.slice(0, 10)))
-    assert.equal((await context.request.get(base + '/place/0')).status(), 404)
+    for (const p of ['/place/0', '/explore/none']) assert.equal((await context.request.get(base + p)).status(), 404)
   }, { javaScriptEnabled: false }),
 ])
 await browser.close()

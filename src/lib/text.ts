@@ -45,6 +45,12 @@ export const dateWords = (d: string) => {
   const [y, m, day] = d.split('-').map(Number)
   return `${y}년 ${m}월 ${day}일`
 }
+export const shortRange = (weeks: string[]) => [weeks[0], weeks.at(-1)!].map((d) => d.replaceAll('-', '.')).join('~')
+
+const SHORT: Record<string, string> = { 충청북도: '충북', 충청남도: '충남', 전라남도: '전남', 전라북도: '전북', 경상북도: '경북', 경상남도: '경남' }
+export const shortRegion = (sido: string) => SHORT[sido] ?? sido.replace(/(통합특별시|특별자치도|특별자치시|특별시|광역시|도)$/, '')
+export const regionPath = (name: string) => `/explore/${encodeURIComponent(name)}`
+
 export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000')
