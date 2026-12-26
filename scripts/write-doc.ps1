@@ -40,7 +40,7 @@ $exitN = Count(@($rows | Where-Object exit))
 $elevN = Count(@($rows | Where-Object elevator))
 
 $o = New-Object 'Collections.Generic.List[string]'
-$o.Add('# 데이터 확인: 첫 턱(가칭)'); $o.Add('')
+$o.Add('# 데이터 확인: 막힘없길'); $o.Add('')
 $o.Add("확인일 2026-12-24. 출처: GenRank.com, 한국관광공사 무장애 여행 정보(공공데이터포털)."); $o.Add('')
 $o.Add("## 판단: $verdict"); $o.Add('')
 $o.Add("- 두 데이터에 모두 있고 4개 구간 중 3개 이상 기록이 있는 여행지는 **$(Count $ok)곳**으로, 기준인 20곳을 넘는다. 이름이 애매한 짝은 넣지 않은 수다.")

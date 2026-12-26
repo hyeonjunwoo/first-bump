@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Sources } from '@/components/Sources'
 import { getPlace, getQuestion, questions, tally, week } from '@/lib/data'
-import { dateWords, genrankQuestion } from '@/lib/text'
+import { NAME, dateWords, genrankQuestion } from '@/lib/text'
 
 export const dynamicParams = false
 export const generateStaticParams = () => questions.map((q) => ({ slug: q.slug }))
@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!q) return {}
   const description = `이 질문의 AI 답변 ${q.answers}편에 나온 곳 중 무장애 기록이 있는 ${q.places.length}곳을 바퀴로 밀어 확인합니다.`
   const url = `/question/${q.slug}`
-  return { title: q.text, description, alternates: { canonical: url }, openGraph: { title: q.text, description, url, siteName: '첫 턱', locale: 'ko_KR', type: 'website' } }
+  return { title: q.text, description, alternates: { canonical: url }, openGraph: { title: q.text, description, url, siteName: NAME, locale: 'ko_KR', type: 'website' } }
 }
 
 export default async function QuestionPage({ params }: Props) {

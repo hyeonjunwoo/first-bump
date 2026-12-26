@@ -5,7 +5,7 @@ import { Mark } from '@/components/Mark'
 import { Sources } from '@/components/Sources'
 import { WheelRoad } from '@/components/WheelRoad'
 import { alternatives, getPlace, getQuestion, places, stopsOf, tally, week } from '@/lib/data'
-import { FACILITIES, FACILITY_WORD, STATUS_WORD, TOUR_SOURCE, dateWords, genrankPlace, genrankQuestion, modelName } from '@/lib/text'
+import { FACILITIES, FACILITY_WORD, NAME, STATUS_WORD, TOUR_SOURCE, dateWords, genrankPlace, genrankQuestion, modelName } from '@/lib/text'
 
 export const dynamicParams = false
 export const generateStaticParams = () => places.map((p) => ({ id: p.id }))
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${p.title}, 바퀴로 갈 수 있을까요?`
   const description = `${words}. 유아차나 휠체어로 나서기 전에 확인하세요. 한국관광공사 무장애 여행 정보 기준입니다.`
   const url = `/place/${p.id}`
-  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, siteName: '첫 턱', locale: 'ko_KR', type: 'website' } }
+  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, siteName: NAME, locale: 'ko_KR', type: 'website' } }
 }
 
 export default async function PlacePage({ params }: Props) {

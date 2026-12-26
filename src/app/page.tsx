@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Sources } from '@/components/Sources'
 import { VehicleIcon } from '@/components/Vehicle'
-import { MODE_WORD, dateWords } from '@/lib/text'
+import { MODE_WORD, TAGLINE, dateWords } from '@/lib/text'
 import { facts, questions } from '@/lib/data'
 
 export const metadata: Metadata = { alternates: { canonical: '/' } }
@@ -13,6 +13,7 @@ export default function Home() {
   const period = `측정 주 ${dateWords(facts.weeks[0])}부터 ${dateWords(facts.weeks.at(-1)!)}까지 ${facts.weeks.length}주`
   return (
     <>
+      <p className="tagline">{TAGLINE}</p>
       <h1>AI가 추천한 그곳, 바퀴로 끝까지 갈 수 있을까요?</h1>
       <p className="lead">나서기 전에 바퀴를 밀어 주차장부터 화장실까지, 남아 있는 기록과 비어 있는 기록을 확인하세요.</p>
       <section aria-labelledby="choose">

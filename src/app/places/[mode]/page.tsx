@@ -4,7 +4,7 @@ import { Chooser } from '@/components/Chooser'
 import { Sources } from '@/components/Sources'
 import { VehicleIcon } from '@/components/Vehicle'
 import { places, tally } from '@/lib/data'
-import { MODE_WORD } from '@/lib/text'
+import { MODE_WORD, NAME } from '@/lib/text'
 import type { Mode } from '@/lib/types'
 
 export const dynamicParams = false
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${MODE_WORD[mode]}로 어디에 가나요?`
   const description = `AI가 추천한 여행지 ${places.length}곳 중 갈 곳을 골라, ${MODE_WORD[mode]}로 나서기 전에 주차장부터 화장실까지 기록을 확인합니다.`
   const url = `/places/${mode}`
-  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, siteName: '첫 턱', locale: 'ko_KR', type: 'website' } }
+  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, siteName: NAME, locale: 'ko_KR', type: 'website' } }
 }
 
 export default async function PlacesPage({ params }: Props) {

@@ -1,5 +1,8 @@
 import type { Facility, FacilityKey, Mode, SegmentKey, Shown, Status } from './types'
 
+export const NAME = '막힘없길'
+export const TAGLINE = '그대의 앞길에 막힘없게 저희가 가볼게요'
+
 export const STATUS_WORD: Record<Status, string> = { ok: '기록 있음', blocked: '막힘', unknown: '모름' }
 export const SHOWN_WORD: Record<Shown, string> = { ...STATUS_WORD, mine: '내가 확인함' }
 // "serpapi/google-ai-overview" -> "Google AI Overview"

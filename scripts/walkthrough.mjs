@@ -61,6 +61,9 @@ await Promise.all([
   check('home: choose, search, open a place', async (page) => {
     await page.goto(base)
     await page.getByRole('heading', { level: 1, name: 'AI가 추천한 그곳, 바퀴로 끝까지 갈 수 있을까요?' }).waitFor()
+    assert.match(await page.locator('.top').innerText(), /막힘없길/)
+    await page.getByText('그대의 앞길에 막힘없게 저희가 가볼게요').waitFor()
+    assert.match(await page.title(), /^막힘없길: /)
     await page.waitForTimeout(1000)
     await shot(page, '1-home')
     const said = page.locator('.folds details').first()

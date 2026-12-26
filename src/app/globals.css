@@ -11,6 +11,7 @@ h2 { font-size: 21px; line-height: 1.4; margin: 0 0 12px; }
 h3 { font-size: 17px; margin: 0 0 6px; }
 p { margin: 0 0 12px; }
 a { color: inherit; text-underline-offset: 3px; }
+.tagline { margin: -12px 0 24px; }
 .lead { margin-bottom: 0; }
 .lead + section { margin-top: 24px; }
 .small { font-size: 16px; }
