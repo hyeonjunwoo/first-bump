@@ -25,9 +25,9 @@ export async function shareImage(title: string, note: string, road: { label: str
             <svg key={m} width="154" height="130" viewBox={VIEW} style={{ marginRight: road.length ? 0 : 36 }}>{vehicle(m)}</svg>
           ))}
           {road.map((r) => (
-            <div key={r.label} style={{ display: 'flex', flexDirection: 'column', marginLeft: 38, fontSize: 30 }}>
+            <div key={r.label} style={{ display: 'flex', flexDirection: 'column', marginLeft: road.length > 4 ? 26 : 38, fontSize: 30 }}>
               <div>{r.label}</div>
-              <div style={{ display: 'flex', width: 170, height: 18, marginTop: 12, marginBottom: 10, ...(r.status === 'blocked' ? { background: INK } : { borderBottom: `5px ${r.status === 'unknown' ? 'dashed' : 'solid'} ${INK}` }) }} />
+              <div style={{ display: 'flex', width: road.length > 4 ? 144 : 170, height: 18, marginTop: 12, marginBottom: 10, ...(r.status === 'blocked' ? { background: INK } : { borderBottom: `5px ${r.status === 'unknown' ? 'dashed' : 'solid'} ${INK}` }) }} />
               <div style={{ fontWeight: 700 }}>{r.word}</div>
             </div>
           ))}

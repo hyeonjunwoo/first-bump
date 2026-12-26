@@ -5,10 +5,7 @@ import type { Mode } from '@/lib/types'
 import { MODE_WORD } from '@/lib/text'
 import { VehicleIcon } from './Vehicle'
 
-type Row = { id: string; title: string; sido: string; ok: number; blocked: number; unknown: number }
-
-const counts = (r: Row) =>
-  [`기록 ${r.ok}`, r.blocked ? `막힘 ${r.blocked}` : '', r.unknown ? `모름 ${r.unknown}` : ''].filter(Boolean).join(', ')
+type Row = { id: string; title: string; sido: string; words: string }
 
 export function ModePicker({ mode, onChange }: { mode: Mode; onChange: (m: Mode) => void }) {
   return (
@@ -38,7 +35,7 @@ export function Chooser({ rows, mode }: { rows: Row[]; mode: Mode }) {
     <ul className="rows">
       {items.map((r) => (
         <li key={r.id}>
-          <Link prefetch={false} href={`/place/${r.id}?by=${mode}`}><span>{r.title}</span><span className="small">{counts(r)}</span></Link>
+          <Link prefetch={false} href={`/place/${r.id}?by=${mode}`}><span>{r.title}</span><span className="small">{r.words}</span></Link>
         </li>
       ))}
     </ul>

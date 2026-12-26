@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Chooser } from '@/components/Chooser'
 import { Sources } from '@/components/Sources'
 import { VehicleIcon } from '@/components/Vehicle'
-import { places, tally } from '@/lib/data'
+import { places, tallyWords } from '@/lib/data'
 import { MODE_WORD, NAME } from '@/lib/text'
 import type { Mode } from '@/lib/types'
 
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function PlacesPage({ params }: Props) {
   const mode = (await params).mode as Mode
-  const rows = places.map((p) => ({ id: p.id, title: p.title, sido: p.sido, ...tally(p) }))
+  const rows = places.map((p) => ({ id: p.id, title: p.title, sido: p.sido, words: tallyWords(p) }))
   return (
     <>
       <p className="chosen"><VehicleIcon mode={mode} /><Link href="/">유아차, 휠체어 다시 고르기</Link></p>

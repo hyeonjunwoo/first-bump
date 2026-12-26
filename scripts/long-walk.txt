@@ -1,0 +1,16 @@
+# Places with a long way to go after arriving whose tourism category does not say so. Chosen by hand.
+# content id|section (trail or sand)|name
+3545967|sand|정동진
+2604656|trail|단양강 잔도
+125706|trail|화진포
+2553819|trail|경의선숲길
+126674|trail|해운대 달맞이길
+125523|trail|포천 산정호수
+129263|trail|대관령양떼목장
+2353577|trail|DMZ 생태평화공원
+125949|trail|공주 공산성
+125555|trail|수원 화성
+129501|trail|낙산공원
+126216|trail|경주 석굴암
+126175|trail|해인사
+125906|trail|보은 법주사

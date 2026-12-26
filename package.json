@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "node --test scripts/rules.test.mjs scripts/answers.test.mjs",
+    "test": "node --test scripts/rules.test.mjs scripts/answers.test.mjs scripts/beyond.test.mjs",
     "update-data": "node scripts/update-data.mjs",
     "check-keys": "node scripts/check-keys.mjs"
   },

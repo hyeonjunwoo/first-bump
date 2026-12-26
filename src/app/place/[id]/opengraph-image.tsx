@@ -9,8 +9,5 @@ export const alt = '여행지의 구간별 기록'
 export default async function Image({ params }: { params: Promise<{ id: string }> }) {
   const p = getPlace((await params).id)
   if (!p) return new Response('Not found', { status: 404 })
-  return shareImage(p.title, '바퀴로 끝까지 갈 수 있을까요?', stopsOf(p).map((s) => {
-    const status = p.segments[s.key].status
-    return { label: s.label, status, word: STATUS_WORD[status] }
-  }))
+  return shareImage(p.title, '바퀴로 끝까지 갈 수 있을까요?', stopsOf(p).map((s) => ({ label: s.label, status: s.status, word: STATUS_WORD[s.status] })))
 }

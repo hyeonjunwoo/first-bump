@@ -6,6 +6,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { classify, facilities, passageOf, segmentQuote, SEGMENTS, firstPhone } from './rules.mjs'
+import { beyondOf, classifyBeyond } from './beyond.mjs'
 import { TERMS, countNamed, countTerms } from './answers.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
@@ -198,12 +199,16 @@ for (const [id, p] of places) {
   const intro = items(await tour('detailIntro2', { contentId: id, contentTypeId: p.t.contenttypeid }, `intro/${id}`, refresh))[0]
   const contact = intro ? Object.entries(intro).filter(([k]) => k.startsWith('infocenter')).map(([, v]) => v).find(Boolean) : ''
   const segments = {}
-  for (const s of SEGMENTS) {
+  const add = (key, record) => {
     const quotes = p.answers
-      .map((a) => ({ model: a.model, question: a.question, text: segmentQuote(s.key, a.passage) }))
+      .map((a) => ({ model: a.model, question: a.question, text: segmentQuote(key, a.passage) }))
       .filter((x) => x.text)
-    segments[s.key] = { ...classify(s.key, d[s.field] ?? ''), mentions: quotes.length, quote: quotes[0] ?? null }
+    segments[key] = { ...record, mentions: quotes.length, quote: quotes[0] ?? null }
   }
+  for (const s of SEGMENTS) add(s.key, classify(s.key, d[s.field] ?? ''))
+  const beyond = beyondOf(p.t)
+  if (beyond) add(beyond, classifyBeyond(beyond, d))
+  else if (/^NA/.test(p.t.lclsSystm3 ?? '')) console.log('자연 관광지인데 끝 구간이 없음 (long-walk.txt에 넣을지 확인):', id, p.t.title, p.t.lclsSystm3)
   const clean = (v) => (v ?? '').replace(/<br\s*\/?>/g, ' ').replace(/_무장애 편의시설/g, '').replace(/\s+/g, ' ').trim()
   out.push({
     id, title: p.t.title.replace(/\s*\[[^\]]*\]/g, '').trim(), address: p.t.addr1, sido: p.t.addr1.split(/\s+/)[0],
@@ -258,4 +263,8 @@ for (const s of SEGMENTS) {
   let m = 0
   for (const p of out) { c[p.segments[s.key].status]++; m += p.segments[s.key].mentions }
   console.log(s.label, c, '말한 답변', m)
+}
+for (const k of ['trail', 'sand']) {
+  const all = out.filter((p) => p.segments[k])
+  console.log(k, all.length + '곳', all.map((p) => p.title + (p.segments[k].text ? ` [${p.segments[k].status}: ${p.segments[k].text}]` : '')).join(', '))
 }

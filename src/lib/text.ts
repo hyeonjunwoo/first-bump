@@ -4,6 +4,7 @@ export const NAME = '막힘없길'
 export const TAGLINE = '그대의 앞길에 막힘없게 저희가 가볼게요'
 
 export const STATUS_WORD: Record<Status, string> = { ok: '기록 있음', blocked: '막힘', unknown: '모름' }
+export const ENTRANCE_ONLY = '입구까지만 확인됨'
 export const SHOWN_WORD: Record<Shown, string> = { ...STATUS_WORD, mine: '내가 확인함' }
 // "serpapi/google-ai-overview" -> "Google AI Overview"
 export const modelName = (id: string) =>
@@ -36,6 +37,14 @@ export const ASK: Record<SegmentKey, Record<'blocked' | 'unknown', string>> = {
   restroom: {
     blocked: '장애인 화장실이 없다고 적혀 있던데, 가까이에 쓸 수 있는 곳이 있나요?',
     unknown: '바퀴가 들어갈 수 있는 넓은 화장실이 있나요? 어디에 있나요?',
+  },
+  trail: {
+    blocked: '안쪽 길에 가기 어려운 구간이 있다고 적혀 있던데, 바퀴로 갈 수 있는 길은 어디까지인가요?',
+    unknown: '입구를 지나 안쪽 길은 바퀴로 어디까지 갈 수 있나요? 계단이나 가파른 곳, 흙길이 있나요?',
+  },
+  sand: {
+    blocked: '모래사장은 가기 어렵다고 적혀 있던데, 바퀴로 바다 가까이 갈 수 있는 길이 있나요?',
+    unknown: '모래사장에 바퀴가 지나갈 수 있는 길이나 매트가 깔려 있나요? 바다 가까이 어디까지 갈 수 있나요?',
   },
 }
 export const askSentence = (key: SegmentKey, status: 'blocked' | 'unknown', mode: Mode) =>

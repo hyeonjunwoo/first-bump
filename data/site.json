@@ -650,6 +650,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함(수동문, 나무데크 설치) / 무장애 데크로드(산책로)",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -947,6 +953,16 @@
      "text": "장애인 화장실 있음(동교어린이공원)",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "travel-attractions-best-general-4",
+      "text": "산책로 양옆으로 아기자기한 소품샵, 독립서점, 감성 카페와 맛집이 밀집해 있어 별다른 계획 없이 걸어 다니며 마음에 드는 곳에 들어가기 좋습니다."
+     }
     }
    },
    "facilities": {
@@ -1069,6 +1085,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -1125,6 +1147,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -1185,6 +1213,12 @@
      "text": "장애인 화장실 있음(안내소 옆, 금서루 아래)",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -1241,6 +1275,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(대변기 손잡이 설치, 슬라이딩문)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -2061,6 +2101,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -2121,6 +2167,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -3008,6 +3060,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -3065,6 +3123,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(공중화장실,매점)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "출입구까지 턱이 없어 휠체어 접근 가능함(흙길구간 있음)",
      "mentions": 0,
      "quote": null
     }
@@ -3126,6 +3190,16 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 1,
+     "quote": {
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "travel-beaches-best-general",
+      "text": "특징: 동해의 푸른 바다와 고운 모래사장을 갖추고 있으며, 최근 서핑과 젊은 감성의 분위기를 선호하는 여행객들에게 큰 사랑을 받고 있습니다."
+     }
     }
    },
    "facilities": {
@@ -3300,6 +3374,16 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 2,
+     "quote": {
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "beaches-families-ko",
+      "text": "특징: 낙동강 토사가 쌓여 만들어져 부산의 다른 해수욕장들과 달리 백사장이 매우 넓고 수심이 대단히 얕습니다. 해안에서 한참을 걸어나가도 물이 깊지 않아 아이들과 물놀이하기에 안심입니다."
+     }
     }
    },
    "facilities": {
@@ -3417,6 +3501,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -3473,6 +3563,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(체험장 옆)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -4468,6 +4564,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -4760,6 +4862,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(내부가 좁음)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -5291,6 +5399,12 @@
      "text": "장애인 화장실 있음(구조대사무실 건물)",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -5351,6 +5465,16 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 3,
+     "quote": {
+      "model": "anthropic/claude-haiku-5.5",
+      "question": "travel-beaches-best-general",
+      "text": "경남 남해 상주은모래비치: 고운 모래와 에메랄드빛 바다가 특징이며, 부산이나 제주에 비해 물가 부담이 적다고 알려져 있습니다."
+     }
     }
    },
    "facilities": {
@@ -5760,6 +5884,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -6050,6 +6180,12 @@
      "text": "장애인 화장실 있음(해수욕장 입구)",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "blocked",
+     "text": "주출입구는 단차가 없어 휠체어 접근이 가능함(단, 모래사장 접근은 어려움)",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -6108,6 +6244,16 @@
      "text": "장애인 화장실 있음(입구 매표소 앞)",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/naver-ai-overview",
+      "question": "attractions-families-ko",
+      "text": "자연/힐링 | 세미원, 양평 두물머리 | 물과 꽃의 정원, 산책로가 잘 조성되어 있어 편안한 휴식이 가능합니다."
+     }
     }
    },
    "facilities": {
@@ -6225,6 +6371,16 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "해변 옆 휠체어 이동 가능한 나무데크길 있음, 운영요원에게 복지카드 인증시 장애인 휴게쉼터 무료 이용가능 / 대여가능(해변용 휠체어 3대, 일반 휠체어 2대/행정지원센터)",
+     "mentions": 1,
+     "quote": {
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "beaches-families-ko",
+      "text": "백사장 뒤로 산책로가 잘 정비되어 있고 편의시설과 맛집이 밀집해 있어 여행하기 가장 편리한 곳 중 하나입니다."
+     }
     }
    },
    "facilities": {
@@ -6406,6 +6562,12 @@
      "text": "장애인 화장실 있음(팔달문 외 모든 화장실에 장애인 전용칸)",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -6462,6 +6624,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -6521,6 +6689,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -6872,6 +7046,16 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "무장애 숲길 있음",
+     "mentions": 3,
+     "quote": {
+      "model": "anthropic/claude-haiku-5.5",
+      "question": "mountain-trails-beginners-ko",
+      "text": "아차산 (약 50분 코스): 한 블로그는 아차산역 1번 출구에서 시작해 기원정사 앞 등산로를 타고 해맞이광장까지 올라가는 루트를 가장 가벼운 코스로 소개합니다."
+     }
     }
    },
    "facilities": {
@@ -6986,6 +7170,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -7401,6 +7591,16 @@
      "text": "장애인 화장실 있음(안목 공영화장실)",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 1,
+     "quote": {
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "travel-beaches-best-general",
+      "text": "특징: 동해안 최대 규모의 해수욕장으로 넓은 백사장과 시원한 소나무숲이 인상적입니다."
+     }
     }
    },
    "facilities": {
@@ -7636,6 +7836,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -7985,6 +8191,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(공영주차장 내)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -8338,6 +8550,16 @@
      "text": "장애인 화장실 있음(통합안전관리센터)",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 2,
+     "quote": {
+      "model": "anthropic/claude-haiku-5.5",
+      "question": "attractions-families-ko",
+      "text": "백사장 길이 약 700m, 평균 수심 1.5m로 아이와 함께 물놀이하기에 크게 위험하지 않은 편이라고 소개되어 있어요."
+     }
     }
    },
    "facilities": {
@@ -8511,6 +8733,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(제주해양관광 레저센터)",
+     "mentions": 0,
+     "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -8687,6 +8915,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 전용 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -9043,6 +9277,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -9101,6 +9341,12 @@
      "text": "장애인 화장실 있음(공중화장실)",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "휠체어 이용 가능한 산책로",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -9157,6 +9403,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -9572,6 +9824,12 @@
      "text": "장애인 화장실 있음(명선교 아래 화장실)",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -9979,6 +10237,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "ok",
+     "text": "출입구까지 턱이 없어 휠체어 접근 가능함(산책로 내 포토존 제외한 길 휠체어 이동 용이)",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -10335,6 +10599,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "수변데크 둘레길 있음",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -10568,6 +10838,12 @@
      "text": "장애인 화장실 있음(행정봉사실, 해안가 각 1개씩)",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -10691,6 +10967,16 @@
      "text": "장애인용 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 1,
+     "quote": {
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "mountains-hiking-ko",
+      "text": "등산 초보자라면: 북한산 둘레길, 한라산 윗세오름, 덕유산(곤돌라 이용 코스)"
+     }
     }
    },
    "facilities": {
@@ -10748,6 +11034,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(연구관리동)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -10866,6 +11158,12 @@
      "text": "장애인 전용 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "출입구까지 단차가 없어 휠체어 접근 가능함(산책로 경사로 구간 있음)",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -10927,6 +11225,16 @@
      "text": "장애인 화장실 있음(관광안내소 옆, 송림공원 인근)",
      "mentions": 0,
      "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "travel-beaches-best-general",
+      "text": "해운대해수욕장: 국내 최대 규모로 백사장, 숙소, 맛집, 해변열차 등 인프라가 가장 탄탄해요."
+     }
     }
    },
    "facilities": {
@@ -10983,6 +11291,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -11102,6 +11416,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -11158,6 +11478,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 화장실 있음(남녀공용, 1개)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }
@@ -11274,6 +11600,12 @@
     "restroom": {
      "status": "ok",
      "text": "장애인 전용 화장실 있음(1층,남녀분리)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
      "mentions": 0,
      "quote": null
     }

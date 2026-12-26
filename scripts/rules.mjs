@@ -96,6 +96,9 @@ const WORDS = {
   entrance: /출입구|출입문|입구(?!역)|문턱|(?<!중)턱(이|을|은| )|단차|계단(?!식|집)|경사로/,
   elevator: /엘리베이터|엘레베이터|승강기/,
   restroom: /화장실/,
+  // the way beyond the entrance, see beyond.mjs
+  trail: /탐방로|등산로|산책로|둘레길|데크|흙길/,
+  sand: /(?<!은)모래|백사장/,
 }
 export function segmentQuote(key, passage) {
   for (const line of passage) {

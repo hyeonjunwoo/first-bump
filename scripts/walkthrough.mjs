@@ -10,9 +10,9 @@ const shots = process.argv[3]
 if (shots) fs.mkdirSync(shots, { recursive: true })
 const site = JSON.parse(fs.readFileSync(new URL('../data/site.json', import.meta.url), 'utf8'))
 const keys = ['parking', 'entrance', 'elevator', 'restroom']
-const stops = (p) => keys.filter((k) => k !== 'elevator' || p.segments[k].status !== 'unknown') // as the site does
+const stops = (p) => [...keys, 'trail', 'sand'].filter((k) => p.segments[k] && (k !== 'elevator' || p.segments[k].status !== 'unknown')) // as the site does
 const st = (p) => stops(p).map((k) => p.segments[k].status)
-const LABEL = { parking: '주차장', entrance: '입구', elevator: '엘리베이터', restroom: '화장실' }
+const LABEL = { parking: '주차장', entrance: '입구', elevator: '엘리베이터', restroom: '화장실', trail: '탐방로', sand: '모래사장' }
 const allOk = site.places.find((p) => st(p).length === 4 && st(p).every((s) => s === 'ok'))
 const blocked = site.places.find((p) => st(p)[0] === 'ok' && st(p)[1] === 'blocked')
 const noLift = site.places.find((p) => p.title === '경복궁')
@@ -221,7 +221,7 @@ await Promise.all([
     const want = (list) => inOrder(list).map((p) => [p.title, total(p) + '편'])
     assert.deepEqual(await read(), want(site.places))
     assert.equal(await rows.filter({ visible: true }).count(), 10)
-    for (const t of await rows.allInnerTexts()) if (t) { assert.match(t, /막힘|모름|막힌 기록 없음/); assert.match(t, /출처: GenRank\.com/); assert.match(t, /측정 주/) }
+    for (const t of await rows.allInnerTexts()) if (t) { assert.match(t, /막힘|모름|막힌 기록 없음|입구까지만 확인됨/); assert.match(t, /출처: GenRank\.com/); assert.match(t, /측정 주/) }
     const words = await page.locator('main').innerText()
     assert.match(words, /AI 답변에 나온 횟수이며 인기나 품질 순위가 아닙니다/)
     assert.doesNotMatch(words, /베스트|갈 수 있어요/)
@@ -235,6 +235,35 @@ await Promise.all([
     await shot(page, '16-explore-region', true)
     await rows.first().getByRole('link').first().tap()
     await page.waitForURL(/\/place\//)
+  }),
+  check('한라산, 아차산, 해변: the road goes on after the entrance and stops at 모름', async (page) => {
+    const long = (p) => p.segments.trail ?? p.segments.sand
+    const beach = site.places.find((p) => p.segments.sand && !p.segments.sand.text && st(p).filter((s) => s !== 'ok').length === 1)
+    for (const [name, p, note] of [
+      ['17-hallasan', site.places.find((p) => p.title === '한라산'), /입구까지의 기록만 있어요/],
+      ['18-achasan', site.places.find((p) => p.title === '아차산'), /기록은 일부뿐[\s\S]*무장애 숲길 있음/],
+      ['19-beach', beach, /입구까지의 기록만 있어요/],
+    ]) {
+      if (!p) continue
+      await page.goto(`${base}/place/${p.id}?by=wheelchair`)
+      await page.getByRole('slider').focus()
+      for (let i = 0; i < 7; i++) await page.keyboard.press('ArrowRight')
+      assert.equal(await at(page), String(stops(p).length))
+      assert.match(await panel(page), /(탐방로|모래사장)\s*모름/)
+      assert.match(await panel(page), note)
+      assert.equal(await page.locator('.card').count(), 0)
+      await page.waitForTimeout(1000)
+      await shot(page, name)
+      await page.goto(`${base}/places/wheelchair`)
+      await page.getByRole('searchbox').fill(p.title)
+      assert.match(await page.locator('.rows a').first().innerText(), /입구까지만 확인됨/)
+    }
+    const barred = new Set(site.places.filter(long).map((p) => `/place/${p.id}`))
+    for (const p of site.places) {
+      const html = await (await page.request.get(`${base}/place/${p.id}`)).text()
+      const part = html.slice(html.indexOf('id="others"'), html.indexOf('id="records"'))
+      for (const [, href] of part.matchAll(/href="(\/place\/\d+)"/g)) assert.ok(!barred.has(href), `${p.title}: ${href}`)
+    }
   }),
   check('API error and slow answer are shown', async (page) => {
     await page.route('**/api/status', async (r) => { await new Promise((f) => setTimeout(f, 4500)); await r.fulfill({ status: 500, body: '' }) })

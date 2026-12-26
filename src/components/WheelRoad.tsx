@@ -1,13 +1,12 @@
 'use client'
 import Link from 'next/link'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import type { Mode, Place, Segment, SegmentKey, Shown } from '@/lib/types'
+import type { Mode, Place, Segment, SegmentKey, Shown, Stop } from '@/lib/types'
 import { ASK, FACILITIES, FACILITY_WORD, MODE_WORD, SHOWN_WORD, TOUR_SOURCE, askSentence, dateWords, genrankQuestion, modelName } from '@/lib/text'
 import { ModePicker } from './Chooser'
 import { Mark } from './Mark'
 import { FRONT, VIEW, vehicle } from './Vehicle'
 
-type Stop = Segment & { key: SegmentKey; label: string }
 type Props = {
   id: string; title: string; others: { id: string; title: string }[]
   facilities: Place['facilities']; segments: Stop[]; answers: number; phone: string; week: string; genrank: string
@@ -19,6 +18,7 @@ const GROUND = 210
 const STEP = 24 // drawn height of 막힘; a symbol, not a measured height
 const INK = '#3D3420'
 const BRIDGE = 150
+const COUNT = ['영', '한', '두', '세', '네', '다섯']
 const ROAD = 70 // plain road between two sections
 
 type Zone = { stop: Stop; shown: Shown; from: number; width: number; mid: number; at: number }
@@ -36,6 +36,9 @@ function layout(segments: Stop[], shown: Shown[], front: number) {
   })
   return { zones, end: x }
 }
+
+// A record may speak of a part of the way ("무장애 숲길 있음") without covering all of it.
+const entranceNote = (s: Stop) => s.text ? `${s.label}에 관한 기록은 일부뿐이고, 끝까지 갈 수 있는지는 적혀 있지 않아요.` : '입구까지의 기록만 있어요.'
 
 export function WheelRoad({ id, title, others, facilities, segments, answers, phone, week, genrank, strollerNote, wheelchairNote }: Props) {
   const last = segments.length
@@ -102,6 +105,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
   const atStop = stop !== null && Math.abs(pos - here) <= 0.05
   const halted = atStop && here > seen && !passable(here - 1)
   const readingOnly = segments.some((_, i) => !passable(i) && i + 1 < pos - 0.05)
+  const beyond = segments.find((s) => s.key === 'trail' || s.key === 'sand')
   const done = atStop && here === last && !halted
 
   const step = (d: 1 | -1) => setPos((p) => clamp(d > 0 ? Math.floor(p + 0.05) + 1 : Math.ceil(p - 0.05) - 1))
@@ -207,7 +211,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
         <section className="card" aria-labelledby="card-title">
           <h2 id="card-title">외출 카드</h2>
           <p><strong>{title}</strong>, {MODE_WORD[mode]}</p>
-          <p>{last === 4 ? '네' : '세'} 구간을 모두 봤습니다. 기록이 있어도 끝까지 갈 수 있다는 보장은 아니며, 구간 사이의 길은 이 자료에 없습니다.</p>
+          <p>{COUNT[last]} 구간을 모두 봤습니다. 기록이 있어도 끝까지 갈 수 있다는 보장은 아니며, 구간 사이의 길은 이 자료에 없습니다.{beyond?.status === 'unknown' && ' ' + entranceNote(beyond)}</p>
           <dl className="facts">
             {segments.map((s, i) => <div key={s.key}><dt>{s.label}</dt><dd><Mark status={shown[i]} />{shown[i] === 'mine' && ` (기록은 ${SHOWN_WORD[s.status]})`}</dd></div>)}
             {FACILITIES[mode].map((f) => <div key={f.key}><dt>{f.label}</dt><dd className="state">{FACILITY_WORD[facilities[f.key].state]}</dd></div>)}
@@ -232,6 +236,7 @@ export function WheelRoad({ id, title, others, facilities, segments, answers, ph
             <h2>{stop.label} <Mark status={state} /></h2>
             <p>
               {halted && state === 'blocked' && '여기서 막혔습니다. '}
+              {stop === beyond && stop.status === 'unknown' && entranceNote(stop) + ' '}
               {halted && state === 'unknown' && '여기서 멈췄습니다. 갈 수 있는지 알 수 없습니다. '}
               {stop.text ? `기록: ${stop.text}` : '적힌 내용이 없습니다.'}
             </p>

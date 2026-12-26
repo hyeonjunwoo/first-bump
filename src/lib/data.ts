@@ -1,8 +1,8 @@
 import 'server-only'
 import site from '../../data/site.json'
 import counted from '../../data/facts.json'
-import { shortRegion } from './text'
-import type { Place, Question, SegmentKey } from './types'
+import { ENTRANCE_ONLY, shortRegion } from './text'
+import type { Place, Question, SegmentKey, Stop } from './types'
 
 // data/site.json is written by scripts/update-data.mjs from stored API responses. Nothing here is typed in by hand.
 export const week: string = site.week
@@ -40,23 +40,41 @@ export const SEGMENTS: { key: SegmentKey; label: string }[] = [
   { key: 'entrance', label: '입구' },
   { key: 'elevator', label: '엘리베이터' },
   { key: 'restroom', label: '화장실' },
+  { key: 'trail', label: '탐방로' },
+  { key: 'sand', label: '모래사장' },
 ]
 
 // An elevator without a clear record is left out of the road instead of being shown as 모름.
-export const stopsOf = (p: Place) => SEGMENTS.filter((s) => s.key !== 'elevator' || p.segments.elevator.status !== 'unknown')
+export const stopsOf = (p: Place): Stop[] => SEGMENTS.flatMap((s) => {
+  const g = p.segments[s.key]
+  return g && (s.key !== 'elevator' || g.status !== 'unknown') ? [{ ...s, ...g }] : []
+})
+// Mountains, trails, beaches and islands: the way goes on after the entrance (scripts/beyond.mjs).
+export const beyondOf = (p: Place) => p.segments.trail ?? p.segments.sand
 
 export function tally(p: Place) {
   const c = { ok: 0, blocked: 0, unknown: 0 }
-  for (const s of stopsOf(p)) c[p.segments[s.key].status]++
+  for (const s of stopsOf(p)) c[s.status]++
   return c
 }
+// Everything up to the entrance is recorded, and nothing certain about the way after it.
+export const entranceOnly = (p: Place) => {
+  const c = tally(p)
+  return beyondOf(p)?.status === 'unknown' && c.blocked === 0 && c.unknown === 1
+}
+export function tallyWords(p: Place) {
+  if (entranceOnly(p)) return ENTRANCE_ONLY
+  const c = tally(p)
+  return [`기록 ${c.ok}`, c.blocked ? `막힘 ${c.blocked}` : '', c.unknown ? `모름 ${c.unknown}` : ''].filter(Boolean).join(', ')
+}
 
-// Places named for the same question that have no blocked record. Nearby ones and ones with fewer
+// Places named for the same question that have no blocked record. Places with a long way beyond the
+// entrance are left out: their records cover only a part of the visit. Nearby ones and ones with fewer
 // unknown sections come first; the order says nothing about popularity or quality.
 export function alternatives(p: Place, max = 5) {
   const asked = new Set(p.questions)
   return places
-    .filter((o) => o.id !== p.id && tally(o).blocked === 0 && o.questions.some((q) => asked.has(q)))
+    .filter((o) => o.id !== p.id && !beyondOf(o) && tally(o).blocked === 0 && o.questions.some((q) => asked.has(q)))
     .map((o) => ({ o, near: o.sido === p.sido ? 0 : 1, unknown: tally(o).unknown }))
     .sort((a, b) => a.near - b.near || a.unknown - b.unknown || a.o.title.localeCompare(b.o.title, 'ko'))
     .slice(0, max)
