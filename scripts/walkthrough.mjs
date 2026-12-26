@@ -214,7 +214,7 @@ await Promise.all([
     const total = (p) => counted.reduce((n, w) => n + (w.named[p.id] ?? 0), 0)
     const inOrder = (list) => [...list].sort((a, b) => total(b) - total(a) || a.title.localeCompare(b.title, 'ko'))
     await page.goto(`${base}/places/stroller`)
-    await page.getByRole('link', { name: '놀러 갈 곳 찾아보기' }).tap()
+    await page.getByRole('link', { name: '놀러 갈 곳 찾기' }).tap()
     await page.getByRole('heading', { level: 1, name: '혹시 놀러 갈 곳을 찾고 있나요?' }).waitFor()
     const rows = page.locator('.explore > li')
     const read = () => rows.evaluateAll((all) => all.map((li) => [li.querySelector('.named a').textContent, li.querySelector('.named strong').textContent]))
