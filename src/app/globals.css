@@ -2,16 +2,17 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body { margin: 0; background: var(--page); color: var(--ink); font: 400 17px/1.65 'Pretendard Variable', Pretendard, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
-.top { padding: 14px var(--edge) 0; max-width: 640px; margin: 0 auto; }
-.top a { display: inline-block; padding: 8px 0; font-weight: 700; font-size: 18px; text-decoration: none; }
-main { max-width: 640px; margin: 0 auto; padding: 12px var(--edge) 72px; }
+.top { background: var(--wheel); }
+.top div { display: flex; align-items: center; gap: 10px; max-width: 640px; margin: 0 auto; padding: 6px var(--edge); }
+.top a { flex: none; padding: 9px 0; font-weight: 700; font-size: 18px; text-decoration: none; }
+.top p { margin: 0; padding-left: 10px; border-left: 1px solid var(--ink); font-size: 16px; line-height: 1.4; }
+main { max-width: 640px; margin: 0 auto; padding: 20px var(--edge) 72px; }
 section { margin-top: 40px; }
 h1 { font-size: 30px; line-height: 1.35; margin: 12px 0; text-wrap: balance; }
 h2 { font-size: 21px; line-height: 1.4; margin: 0 0 12px; }
 h3 { font-size: 17px; margin: 0 0 6px; }
 p { margin: 0 0 12px; }
 a { color: inherit; text-underline-offset: 3px; }
-.tagline { margin: -12px 0 24px; }
 .lead { margin-bottom: 0; }
 .lead + section { margin-top: 24px; }
 .small { font-size: 16px; }

@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true },
 }
-export const viewport: Viewport = { themeColor: '#FFFFFF', width: 'device-width', initialScale: 1 }
+export const viewport: Viewport = { themeColor: '#FFE08A', width: 'device-width', initialScale: 1 }
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ko">
       <body>
-        <header className="top"><Link href="/">{NAME}</Link></header>
+        <header className="top"><div><Link href="/">{NAME}</Link><p>{TAGLINE}</p></div></header>
         <main>{children}</main>
       </body>
     </html>
