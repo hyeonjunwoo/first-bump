@@ -1,37 +1,40 @@
 {
- "week": "2026-12-20",
+ "week": "2026-12-27",
  "answersTotal": 258,
- "tourCheckedAt": "2026-12-24",
+ "tourCheckedAt": "2026-12-28",
  "questions": [
   {
    "slug": "places-best-general",
    "text": "주말에 가볼 만한 곳 추천해 줘",
    "answers": 6,
    "places": [
-    "1934593",
-    "129263",
-    "1059479",
-    "1030763",
-    "128168",
-    "604009",
-    "1607565",
-    "125523",
-    "2464201",
-    "2633832",
-    "130330",
-    "126510",
-    "129602",
-    "1997221",
-    "132190",
-    "132191",
-    "741658",
-    "130284",
+    "126512",
+    "775394",
+    "126799",
+    "2718832",
+    "3075271",
+    "127196",
+    "407030",
+    "3076051",
+    "128526",
+    "129552",
+    "127497",
     "126668",
-    "2436233",
-    "264284",
-    "125555",
+    "2654607",
+    "130525",
+    "128168",
+    "130284",
+    "2476731",
+    "660722",
+    "2609320",
     "2465107",
-    "126081"
+    "264284",
+    "147656",
+    "1997221",
+    "2589655",
+    "2436233",
+    "2500687",
+    "126806"
    ]
   },
   {
@@ -39,15 +42,12 @@
    "text": "요즘 사람들이 많이 가는 핫플 어디야?",
    "answers": 6,
    "places": [
-    "125555",
-    "1754832",
-    "775394",
-    "129507",
+    "2507822",
+    "126668",
     "132183",
-    "126081",
-    "264284",
+    "125555",
+    "1030763",
     "130284",
-    "2553819",
     "2589349"
    ]
   },
@@ -57,10 +57,15 @@
    "answers": 6,
    "places": [
     "2633832",
-    "1437418",
-    "1997221",
-    "2604656",
-    "2675068"
+    "2464201",
+    "125523",
+    "129438",
+    "126512",
+    "129507",
+    "1608633",
+    "132191",
+    "2436233",
+    "2603509"
    ]
   },
   {
@@ -68,19 +73,22 @@
    "text": "국내 관광 명소 추천해 줘",
    "answers": 6,
    "places": [
-    "2606216",
-    "264284",
-    "1059479",
-    "128526",
-    "1997221",
-    "132190",
-    "2604656",
-    "2519536",
-    "2679716",
     "126508",
-    "126216",
-    "2633832",
-    "741109",
+    "127722",
+    "125798",
+    "264284",
+    "126730",
+    "894027",
+    "533874",
+    "1997221",
+    "125707",
+    "251738",
+    "147656",
+    "1997202",
+    "128526",
+    "2494745",
+    "125555",
+    "2820546",
     "2815627"
    ]
   },
@@ -90,18 +98,25 @@
    "answers": 6,
    "places": [
     "129703",
+    "130525",
+    "2589349",
     "229901",
     "2507822",
-    "130284",
-    "2589349",
     "2437611",
-    "2648177",
+    "130284",
     "1917066",
-    "2668973",
-    "2834048",
-    "2456767",
-    "3352874",
-    "1934593"
+    "2649975",
+    "1984944",
+    "2804197",
+    "3410658",
+    "2714241",
+    "2476731",
+    "2758152",
+    "1897833",
+    "1934593",
+    "3335600",
+    "1825843",
+    "130668"
    ]
   },
   {
@@ -109,20 +124,19 @@
    "text": "야경 예쁜 명소 어디야?",
    "answers": 6,
    "places": [
-    "129501",
-    "2668973",
+    "970052",
     "128526",
     "126448",
-    "2350092",
-    "1997202",
-    "2612863",
-    "2603509",
-    "126833",
-    "126217",
-    "2465107",
+    "125555",
+    "129501",
     "729167",
-    "970052",
-    "2015800"
+    "2465107",
+    "2603509",
+    "127740",
+    "2350092",
+    "775394",
+    "879234",
+    "129507"
    ]
   },
   {
@@ -131,27 +145,15 @@
    "answers": 6,
    "places": [
     "2507822",
-    "1984944",
-    "130284",
+    "970052",
     "130525",
-    "1030763",
-    "126508",
-    "264353",
-    "129703",
-    "126747",
-    "1590323",
-    "128776",
-    "988449",
+    "1934593",
     "2589349",
     "2834048",
     "129501",
     "129507",
-    "2495561",
     "2553819",
-    "775394",
-    "127722",
-    "126674",
-    "264284"
+    "1904774"
    ]
   },
   {
@@ -159,30 +161,31 @@
    "text": "가족이 가기 좋은 명소는?",
    "answers": 6,
    "places": [
-    "127641",
-    "127797",
-    "127889",
-    "125578",
+    "2476731",
     "2545920",
-    "264284",
-    "130474",
-    "128767",
-    "2519536",
+    "2589349",
     "2048059",
+    "127797",
+    "127641",
+    "264284",
+    "2814588",
+    "2714222",
+    "2519536",
+    "2606296",
+    "1997202",
+    "2736360",
     "129778",
+    "2603509",
     "128526",
+    "147656",
+    "126490",
     "660722",
-    "1605877",
-    "631934",
-    "1818945",
-    "894027",
-    "2756141",
     "126838",
+    "631934",
     "1917066",
     "2575905",
-    "127046",
-    "407051",
-    "125555"
+    "2032127",
+    "128022"
    ]
   },
   {
@@ -190,27 +193,27 @@
    "text": "가족이 가기 좋은 교육적 명소는?",
    "answers": 6,
    "places": [
-    "660722",
-    "125578",
-    "129703",
-    "126508",
-    "126510",
-    "1922640",
-    "1919548",
-    "127497",
-    "126730",
-    "1605877",
     "129785",
-    "1177980",
-    "129778",
-    "130448",
-    "1897833",
-    "2662902",
+    "660722",
     "2545920",
+    "129703",
     "129790",
-    "1916296",
+    "129778",
+    "127497",
+    "1922640",
+    "127635",
+    "2662902",
+    "1177980",
+    "130448",
     "2706762",
-    "129780"
+    "1605877",
+    "126511",
+    "2385666",
+    "1897833",
+    "130136",
+    "631003",
+    "1825843",
+    "407051"
    ]
   },
   {
@@ -221,21 +224,15 @@
     "126508",
     "129703",
     "126216",
-    "128526",
     "264284",
-    "147656",
     "894027",
     "125555",
-    "126397",
-    "2519182",
-    "1934593",
-    "264353",
-    "128144",
+    "132183",
     "1997221",
-    "126081",
-    "988449",
-    "2514045",
-    "2649975"
+    "1919548",
+    "126730",
+    "264353",
+    "128526"
    ]
   },
   {
@@ -243,8 +240,7 @@
    "text": "여행자가 꼭 봐야 할 랜드마크는?",
    "answers": 6,
    "places": [
-    "126508",
-    "1997221"
+    "126508"
    ]
   },
   {
@@ -255,33 +251,34 @@
     "129703",
     "129811",
     "130431",
-    "1849416",
     "2678273",
-    "2758152",
     "2372228",
     "129778",
     "130062",
     "129782",
     "130654",
     "1825843",
+    "130461",
+    "129780",
+    "250467",
     "3097744",
-    "1906729",
     "2463772",
     "2633832",
-    "2765202",
-    "130461",
-    "129786",
-    "129787",
-    "130525",
-    "1934593",
-    "130136",
-    "130361",
     "130448",
-    "2706762",
-    "130742",
+    "2738515",
+    "129786",
+    "129783",
+    "1934593",
+    "129787",
+    "1849416",
+    "130525",
+    "2944481",
     "2648242",
-    "2523291",
-    "130896"
+    "130361",
+    "3038260",
+    "130070",
+    "130136",
+    "130950"
    ]
   },
   {
@@ -290,10 +287,12 @@
    "answers": 6,
    "places": [
     "1934593",
-    "2605688",
-    "590097",
     "130525",
-    "2783512",
+    "130640",
+    "129811",
+    "129703",
+    "2773288",
+    "2605688",
     "1856967"
    ]
   },
@@ -302,16 +301,17 @@
    "text": "국내 유네스코 세계유산 중에 가볼 만한 곳 추천해 줘",
    "answers": 6,
    "places": [
-    "126508",
-    "126510",
-    "126216",
-    "125949",
     "125555",
-    "894027",
-    "127635",
-    "126175",
-    "125906",
-    "128585"
+    "126510"
+   ]
+  },
+  {
+   "slug": "travel-unesco-best-general-2",
+   "text": "유네스코 자연유산 중에 가볼 만한 곳 어디야?",
+   "answers": 6,
+   "places": [
+    "127642",
+    "125555"
    ]
   },
   {
@@ -320,7 +320,7 @@
    "answers": 6,
    "places": [
     "125555",
-    "126216"
+    "126510"
    ]
   },
   {
@@ -330,10 +330,10 @@
    "places": [
     "127797",
     "128627",
-    "2815362",
     "126719",
+    "2815362",
     "2815627",
-    "2703799"
+    "2994829"
    ]
   },
   {
@@ -341,12 +341,12 @@
    "text": "워터파크 어디가 좋아?",
    "answers": 6,
    "places": [
-    "127889",
-    "129137",
     "1845544",
     "558819",
+    "127889",
+    "129137",
     "128732",
-    "127797"
+    "2648177"
    ]
   },
   {
@@ -356,13 +356,15 @@
    "places": [
     "2476731",
     "130284",
+    "1917066",
     "2714652",
     "2048059",
     "2037230",
     "2553566",
-    "2714724",
-    "1842088",
-    "1917066"
+    "129735",
+    "1934593",
+    "129703",
+    "130431"
    ]
   },
   {
@@ -370,12 +372,12 @@
    "text": "아이랑 가기 좋은 동물원 추천해 줘",
    "answers": 6,
    "places": [
-    "2436233",
-    "127797",
-    "1917066",
-    "130284",
-    "753414",
     "126712",
+    "126490",
+    "127641",
+    "2002480",
+    "127644",
+    "2048059",
     "2002486"
    ]
   },
@@ -385,25 +387,20 @@
    "answers": 6,
    "places": [
     "132183",
+    "2734950",
     "1590323",
-    "132191",
     "1013246",
-    "132326",
-    "132190",
     "2499807",
-    "948730",
-    "132381",
+    "132191",
     "132366",
-    "132313"
-   ]
-  },
-  {
-   "slug": "shopping-districts-popular-visitors-ko",
-   "text": "방문객에게 인기 있는 쇼핑 거리는?",
-   "answers": 6,
-   "places": [
-    "264353",
-    "132183"
+    "2488243",
+    "1250885",
+    "132190",
+    "995455",
+    "132313",
+    "1177225",
+    "132381",
+    "1754696"
    ]
   },
   {
@@ -411,7 +408,8 @@
    "text": "국내 스키장 어디가 좋아?",
    "answers": 6,
    "places": [
-    "128143"
+    "128143",
+    "131878"
    ]
   },
   {
@@ -420,18 +418,10 @@
    "answers": 6,
    "places": [
     "1059479",
-    "741658",
-    "1030763",
-    "2465107"
-   ]
-  },
-  {
-   "slug": "places-water-sports-ko",
-   "text": "수상 스포츠를 즐기기 가장 좋은 곳은?",
-   "answers": 6,
-   "places": [
-    "1030763",
-    "127889"
+    "127197",
+    "129507",
+    "1054888",
+    "125448"
    ]
   },
   {
@@ -439,7 +429,11 @@
    "text": "스포츠와 레저를 즐기기 가장 좋은 곳은?",
    "answers": 6,
    "places": [
-    "127635"
+    "128143",
+    "127635",
+    "128732",
+    "558819",
+    "2704108"
    ]
   },
   {
@@ -447,14 +441,14 @@
    "text": "가족이 가기 좋은 해변은?",
    "answers": 6,
    "places": [
-    "125702",
+    "126081",
+    "127722",
     "125707",
-    "126079",
-    "126096",
-    "129401",
-    "128767",
     "126084",
-    "125701"
+    "125702",
+    "125701",
+    "127698",
+    "128767"
    ]
   },
   {
@@ -462,19 +456,14 @@
    "text": "국내 해수욕장 추천해 줘",
    "answers": 6,
    "places": [
-    "126448",
-    "127722",
-    "3545967",
-    "126081",
-    "2022531",
-    "126084",
-    "128758",
-    "125702",
-    "125707",
-    "125706",
-    "127698",
     "128767",
-    "126096"
+    "127722",
+    "126081",
+    "126084",
+    "2022531",
+    "126448",
+    "125707",
+    "129401"
    ]
   },
   {
@@ -483,9 +472,8 @@
    "answers": 6,
    "places": [
     "126084",
-    "129400",
-    "3545967",
-    "125841"
+    "126287",
+    "129400"
    ]
   },
   {
@@ -502,7 +490,8 @@
    "answers": 6,
    "places": [
     "129552",
-    "127635"
+    "127635",
+    "128704"
    ]
   },
   {
@@ -518,7 +507,6 @@
    "text": "경관이 가장 멋진 트레킹 명소는?",
    "answers": 6,
    "places": [
-    "127635",
     "1818945"
    ]
   },
@@ -545,83 +533,16 @@
    "places": [
     "127635"
    ]
-  },
-  {
-   "slug": "national-parks-wildlife-ko",
-   "text": "야생동물을 보기 좋은 국립공원은?",
-   "answers": 6,
-   "places": [
-    "2353577",
-    "126730"
-   ]
   }
  ],
  "places": [
   {
-   "id": "2523291",
-   "title": "강화자연사박물관",
-   "address": "인천광역시 강화군 하점면 강화대로 994-33",
-   "sido": "인천광역시",
-   "phone": "032-930-7090",
-   "genrankSlug": "강화자연사박물관",
-   "answers": 1,
-   "questions": [
-    "cultural-best-general-8"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(2대,장애인 표지판)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "장애인 엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(1층)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(2대,장애인 표지판)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(1층)"
-    }
-   },
-   "stroller": "대여가능(안내데스크)",
-   "wheelchair": "대여가능(1대,안내데스크)"
-  },
-  {
-   "id": "2756141",
-   "title": "거창 항노화힐링랜드",
-   "address": "경상남도 거창군 가조면 의상봉길 834",
-   "sido": "경상남도",
-   "phone": "055-940-7930",
-   "genrankSlug": "거창-항노화-힐링랜드",
+   "id": "128022",
+   "title": "간절곶",
+   "address": "울산광역시 울주군 서생면 간절곶1길 39-2",
+   "sido": "울산광역시",
+   "phone": "052-239-6313",
+   "genrankSlug": "간절곶",
    "answers": 1,
    "questions": [
     "attractions-families-ko"
@@ -629,13 +550,13 @@
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 주차장 있음(3대)",
+     "text": "장애인전용 주차구역 있음 장애인주차요금 무료",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함(수동문, 나무데크 설치)",
+     "text": "주출입구 무단차 원활한 이동 가능함",
      "mentions": 0,
      "quote": null
     },
@@ -650,12 +571,6 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함(수동문, 나무데크 설치) / 무장애 데크로드(산책로)",
-     "mentions": 0,
-     "quote": null
     }
    },
    "facilities": {
@@ -669,7 +584,7 @@
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 주차장 있음(3대)"
+     "text": "장애인전용 주차구역 있음 장애인주차요금 무료"
     },
     "restroom": {
      "state": "yes",
@@ -686,8 +601,9 @@
    "sido": "경기도",
    "phone": "031-288-5400",
    "genrankSlug": "경기도박물관",
-   "answers": 1,
+   "answers": 2,
    "questions": [
+    "educational-attractions-families-ko",
     "cultural-best-general-8"
    ],
    "segments": {
@@ -746,7 +662,6 @@
    "genrankSlug": "경기도어린이박물관",
    "answers": 2,
    "questions": [
-    "attractions-families-ko",
     "educational-attractions-families-ko"
    ],
    "segments": {
@@ -797,78 +712,17 @@
    "wheelchair": "대여 가능(2대/안내데스크)"
   },
   {
-   "id": "948730",
-   "title": "경동시장",
-   "address": "서울특별시 동대문구 고산자로36길 3 (제기동)",
-   "sido": "서울특별시",
-   "phone": "1311-8721",
-   "genrankSlug": "경동시장",
-   "answers": 1,
-   "questions": [
-    "shopping-best-general-4"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(농협건물)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음(신세계이마트 희망놀이터)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(농협건물)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
    "id": "126508",
    "title": "경복궁",
    "address": "서울특별시 종로구 사직로 161 (세종로)",
    "sido": "서울특별시",
    "phone": "02-3700-3900",
    "genrankSlug": "경복궁",
-   "answers": 11,
+   "answers": 7,
    "questions": [
     "travel-attractions-best-general",
-    "travel-attractions-best-general-4",
-    "educational-attractions-families-ko",
     "cultural-landmarks-must-see-destinations-ko",
-    "landmarks-must-see-travelers-ko",
-    "travel-unesco-best-general"
+    "landmarks-must-see-travelers-ko"
    ],
    "segments": {
     "parking": {
@@ -924,9 +778,8 @@
    "sido": "서울특별시",
    "phone": "02-719-8830",
    "genrankSlug": "경의선-숲길",
-   "answers": 2,
+   "answers": 1,
    "questions": [
-    "places-best-general-2",
     "travel-attractions-best-general-4"
    ],
    "segments": {
@@ -957,12 +810,8 @@
     "trail": {
      "status": "unknown",
      "text": "",
-     "mentions": 1,
-     "quote": {
-      "model": "serpapi/google-ai-overview",
-      "question": "travel-attractions-best-general-4",
-      "text": "산책로 양옆으로 아기자기한 소품샵, 독립서점, 감성 카페와 맛집이 밀집해 있어 별다른 계획 없이 걸어 다니며 마음에 드는 곳에 들어가기 좋습니다."
-     }
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -987,14 +836,79 @@
    "wheelchair": ""
   },
   {
+   "id": "128704",
+   "title": "경주 남산",
+   "address": "경상북도 경주시 배동",
+   "sido": "경상북도",
+   "phone": "054-777-7142",
+   "genrankSlug": "경주-남산",
+   "answers": 1,
+   "questions": [
+    "mountains-hiking-ko"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "원활한 이동 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인용 화장실 있음(1.5m x 1.5m)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인용 화장실 있음(1.5m x 1.5m)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "128526",
    "title": "경주 동궁과 월지",
    "address": "경상북도 경주시 원화로 102",
    "sido": "경상북도",
    "phone": "054-750-8655",
    "genrankSlug": "동궁과-월지",
-   "answers": 7,
+   "answers": 8,
    "questions": [
+    "places-best-general",
     "travel-attractions-best-general",
     "travel-attractions-best-general-3",
     "attractions-families-ko",
@@ -1054,12 +968,9 @@
    "sido": "경상북도",
    "phone": "054-746-9933",
    "genrankSlug": "석굴암",
-   "answers": 11,
+   "answers": 2,
    "questions": [
-    "travel-attractions-best-general",
-    "cultural-landmarks-must-see-destinations-ko",
-    "travel-unesco-best-general",
-    "unesco-world-heritage-sites-visit-ko"
+    "cultural-landmarks-must-see-destinations-ko"
    ],
    "segments": {
     "parking": {
@@ -1115,143 +1026,15 @@
    "wheelchair": "휠체어대여 가능함(일주문)"
   },
   {
-   "id": "128758",
-   "title": "경포해수욕장",
-   "address": "강원특별자치도 강릉시 창해로 514 (안현동)",
-   "sido": "강원특별자치도",
-   "phone": "033-640-4531",
-   "genrankSlug": "경포해변",
-   "answers": 1,
-   "questions": [
-    "travel-beaches-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음(경포해수욕장 입구 근처) / 9면",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "sand": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음(경포해수욕장 입구 근처) / 9면"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": "휠체어대여"
-  },
-  {
-   "id": "125949",
-   "title": "공주 공산성",
-   "address": "충청남도 공주시 웅진로 280",
-   "sido": "충청남도",
-   "phone": "041-856-7700",
-   "genrankSlug": "공산성",
-   "answers": 2,
-   "questions": [
-    "travel-unesco-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(매표소주차장 2대, 방문자센터 1대)방문자센터 주차장은 평시 개방하지 않고 사전 연락 필요",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "blocked",
-     "text": "경사로로 이루어져 있으나 흙구간 및 일부구간 접근 어려움",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(안내소 옆, 금서루 아래)",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(매표소주차장 2대, 방문자센터 1대)방문자센터 주차장은 평시 개방하지 않고 사전 연락 필요"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(안내소 옆, 금서루 아래)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
    "id": "2649975",
    "title": "광명동굴",
    "address": "경기도 광명시 가학로85번길 142",
    "sido": "경기도",
    "phone": "070-4277-8902",
    "genrankSlug": "광명동굴",
-   "answers": 1,
+   "answers": 2,
    "questions": [
-    "cultural-landmarks-must-see-destinations-ko"
+    "travel-attractions-best-general-2"
    ],
    "segments": {
     "parking": {
@@ -1307,17 +1090,75 @@
    "wheelchair": "대여가능(5대/관광안내소)"
   },
   {
+   "id": "1754696",
+   "title": "광명전통시장",
+   "address": "경기도 광명시 광이로13번길 17-5",
+   "sido": "경기도",
+   "phone": "02-2614-0006",
+   "genrankSlug": "광명전통시장",
+   "answers": 1,
+   "questions": [
+    "shopping-best-general-4"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(공영주차장 1~5층)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음(공영주차장)",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(공영주차장1층,고객쉼터)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(고객쉼터)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(공영주차장 1~5층)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(공영주차장1층,고객쉼터)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "132183",
    "title": "광장시장",
    "address": "서울특별시 종로구 창경궁로 88 (예지동)",
    "sido": "서울특별시",
    "phone": "02-2267-0291",
    "genrankSlug": "광장시장",
-   "answers": 7,
+   "answers": 8,
    "questions": [
     "places-best-general-2",
-    "shopping-best-general-4",
-    "shopping-districts-popular-visitors-ko"
+    "cultural-landmarks-must-see-destinations-ko",
+    "shopping-best-general-4"
    ],
    "segments": {
     "parking": {
@@ -1367,26 +1208,26 @@
    "wheelchair": ""
   },
   {
-   "id": "126397",
-   "title": "광한루원",
-   "address": "전북특별자치도 남원시 요천로 1447",
-   "sido": "전북특별자치도",
-   "phone": "063-625-4861",
-   "genrankSlug": "남원-광한루원",
+   "id": "2488243",
+   "title": "광주 양동시장",
+   "address": "전남광주통합특별시 서구 천변좌로 238",
+   "sido": "전남광주통합특별시",
+   "phone": "062-366-0884",
+   "genrankSlug": "양동시장",
    "answers": 1,
    "questions": [
-    "cultural-landmarks-must-see-destinations-ko"
+    "shopping-best-general-4"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 전용 주차구역 있음(3개)",
+     "text": "장애인 주차장 있음(공영주차장)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구 무단차",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
      "mentions": 0,
      "quote": null
     },
@@ -1398,7 +1239,65 @@
     },
     "restroom": {
      "status": "ok",
-     "text": "남녀 공용 장애인 화장실 있음",
+     "text": "장애인 화장실 있음(양동역 이용가능)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(공영주차장)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(양동역 이용가능)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
+   "id": "2002480",
+   "title": "광주 우치공원 동물원",
+   "address": "전남광주통합특별시 북구 우치로 677",
+   "sido": "전남광주통합특별시",
+   "phone": "062-613-5855",
+   "genrankSlug": "광주-우치공원-동물원",
+   "answers": 1,
+   "questions": [
+    "entertainment-best-general-14"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음",
      "mentions": 0,
      "quote": null
     }
@@ -1414,15 +1313,74 @@
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 전용 주차구역 있음(3개)"
+     "text": "장애인 전용 주차구역 있음"
     },
     "restroom": {
      "state": "yes",
-     "text": "남녀 공용 장애인 화장실 있음"
+     "text": "장애인 전용 화장실 있음"
     }
    },
-   "stroller": "정문과 서문에 유모차 각각 3대씩 보유",
-   "wheelchair": "정문에 휠체어 5대 보유, 서문에 휠체어 4대 보유"
+   "stroller": "",
+   "wheelchair": "대여가능"
+  },
+  {
+   "id": "126512",
+   "title": "광화문",
+   "address": "서울특별시 종로구 사직로 161",
+   "sido": "서울특별시",
+   "phone": "02-3700-3901",
+   "genrankSlug": "광화문",
+   "answers": 2,
+   "questions": [
+    "places-best-general",
+    "travel-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음(갤러리현대 본관 건너편)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 단차가 없어 휠체어 접근 가능함(개방문)",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음(국립 고궁박물관,주차장 옆)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음(갤러리현대 본관 건너편)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 전용 화장실 있음(국립 고궁박물관,주차장 옆)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "무료대여(7대/흥례문 초소)"
   },
   {
    "id": "775394",
@@ -1431,10 +1389,10 @@
    "sido": "서울특별시",
    "phone": "02-735-8688",
    "genrankSlug": "광화문광장",
-   "answers": 3,
+   "answers": 2,
    "questions": [
-    "places-best-general-2",
-    "travel-attractions-best-general-4"
+    "places-best-general",
+    "travel-attractions-best-general-3"
    ],
    "segments": {
     "parking": {
@@ -1484,13 +1442,71 @@
    "wheelchair": ""
   },
   {
+   "id": "1250885",
+   "title": "구포시장",
+   "address": "부산광역시 북구 구포시장2길 7 (구포동)",
+   "sido": "부산광역시",
+   "phone": "051-333-9033",
+   "genrankSlug": "구포시장",
+   "answers": 1,
+   "questions": [
+    "shopping-best-general-4"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(2대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(도움벨 설치되어 있음, 자동문)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(여성전용 화장실, 공공형 키즈카페)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(2대)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(도움벨 설치되어 있음, 자동문)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "129778",
    "title": "국립경주박물관",
    "address": "경상북도 경주시 일정로 186",
    "sido": "경상북도",
    "phone": "054-740-7500",
    "genrankSlug": "국립경주박물관",
-   "answers": 7,
+   "answers": 9,
    "questions": [
     "attractions-families-ko",
     "educational-attractions-families-ko",
@@ -1550,9 +1566,10 @@
    "sido": "서울특별시",
    "phone": "02-3701-7500",
    "genrankSlug": "국립고궁박물관",
-   "answers": 2,
+   "answers": 3,
    "questions": [
-    "cultural-best-general-8"
+    "cultural-best-general-8",
+    "cultural-best-general-9"
    ],
    "segments": {
     "parking": {
@@ -1668,6 +1685,7 @@
    "genrankSlug": "국립과천과학관",
    "answers": 6,
    "questions": [
+    "places-best-general",
     "attractions-families-ko",
     "educational-attractions-families-ko"
    ],
@@ -1777,12 +1795,12 @@
    "wheelchair": "대여 가능(전시실마다 문의)"
   },
   {
-   "id": "1906729",
-   "title": "국립나주박물관",
-   "address": "전남광주통합특별시 나주시 반남면 고분로 747",
-   "sido": "전남광주통합특별시",
-   "phone": "061-330-7800",
-   "genrankSlug": "국립나주박물관",
+   "id": "3038260",
+   "title": "국립기상박물관",
+   "address": "서울특별시 종로구 송월동 1-1 국립기상박물관",
+   "sido": "서울특별시",
+   "phone": "02-2181-0893",
+   "genrankSlug": "국립기상박물관",
    "answers": 1,
    "questions": [
     "cultural-best-general-8"
@@ -1790,83 +1808,83 @@
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인전용주차구역 있음 (8개)_무장애 편의시설",
+     "text": "장애인 전용 주차구역 있음(주출입구 근처 2면)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "단차없어 휠체어로 출입가능",
+     "text": "주출입구는 턱이 없어 휠체어 출입 가능(자동문)",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
-     "status": "ok",
-     "text": "엘리베이터있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인전용화장실 있음(지상1층, 2층에위치)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실있음 (1층여자화장실 옆)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인전용주차구역 있음 (8개)_무장애 편의시설"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인전용화장실 있음(지상1층, 2층에위치)"
-    }
-   },
-   "stroller": "유모차 무료대여가능 (안내데스크)",
-   "wheelchair": "휠체어 무료대여가능 (안내데스크)"
-  },
-  {
-   "id": "3352874",
-   "title": "국립무형유산원",
-   "address": "전북특별자치도 전주시 완산구 서학로 95 (동서학동)",
-   "sido": "전북특별자치도",
-   "phone": "063-280-1400",
-   "genrankSlug": "국립무형유산원",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general-2"
-   ],
-   "segments": {
-    "parking": {
      "status": "unknown",
      "text": "",
      "mentions": 0,
      "quote": null
     },
-    "entrance": {
+    "restroom": {
+     "status": "unknown",
+     "text": "1층 안내데스크 맞은편 1개소슬라이딩 문비상 호출벨|영유아 거치대",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음(주출입구 근처 2면)"
+    },
+    "restroom": {
+     "state": "unclear",
+     "text": "1층 안내데스크 맞은편 1개소슬라이딩 문비상 호출벨|영유아 거치대"
+    }
+   },
+   "stroller": "유아차 대여 가능",
+   "wheelchair": ""
+  },
+  {
+   "id": "2944481",
+   "title": "국립농업박물관",
+   "address": "경기도 수원시 권선구 수인로 154 (서둔동)",
+   "sido": "경기도",
+   "phone": "031-324-9114",
+   "genrankSlug": "국립농업박물관",
+   "answers": 1,
+   "questions": [
+    "cultural-best-general-8"
+   ],
+   "segments": {
+    "parking": {
      "status": "ok",
-     "text": "출입구까지 경사로가 있으며, 미닫이문이 설치되어 있음",
+     "text": "장애인 주차장 있음(6대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "모든 건물 내 경사가 완만하고 폭이 넓어 휠체어 및 유아차 이용 용이",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
      "status": "ok",
-     "text": "열린마루 내 엘리베이터 있음",
+     "text": "엘리베이터 있음",
      "mentions": 0,
      "quote": null
     },
     "restroom": {
      "status": "ok",
-     "text": "열린마루 내 장애인 화장실 있음",
+     "text": "장애인 화장실 있음(주차장, 전시관 1층, 교육동 2층/남녀구분, 자동문버튼, 영유아거치대, 대변기손잡이)",
      "mentions": 0,
      "quote": null
     }
@@ -1878,19 +1896,135 @@
     },
     "nursing": {
      "state": "yes",
-     "text": "열린마루 내 1층에 수유실 있음"
+     "text": "수유실 있음(전시동 B1층)"
     },
     "parking": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "장애인 주차장 있음(6대)"
     },
     "restroom": {
      "state": "yes",
-     "text": "열린마루 내 장애인 화장실 있음"
+     "text": "장애인 화장실 있음(주차장, 전시관 1층, 교육동 2층/남녀구분, 자동문버튼, 영유아거치대, 대변기손잡이)"
     }
    },
-   "stroller": "열린마루, 꿈나래터에서 대여 가능",
-   "wheelchair": "열린마루, 꿈나래터에서 대여 가능"
+   "stroller": "유아차 대여 가능(5대)",
+   "wheelchair": "휠체어 대여 가능(3대)"
+  },
+  {
+   "id": "2738515",
+   "title": "국립민속박물관 파주",
+   "address": "경기도 파주시 탄현면 헤이리로 30",
+   "sido": "경기도",
+   "phone": "031-580-5800",
+   "genrankSlug": "국립민속박물관-파주",
+   "answers": 1,
+   "questions": [
+    "cultural-best-general-8"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함(자동문/수동문)",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "대여가능",
+   "wheelchair": "대여가능"
+  },
+  {
+   "id": "2385666",
+   "title": "국립부산과학관",
+   "address": "부산광역시 기장군 기장읍 동부산관광6로 59",
+   "sido": "부산광역시",
+   "phone": "",
+   "genrankSlug": "국립부산과학관",
+   "answers": 1,
+   "questions": [
+    "educational-attractions-families-ko"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘레베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(전자렌지,유아침대 있음)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 전용 화장실 있음"
+    }
+   },
+   "stroller": "유아차 대여가능(9대, 36개월 이하)",
+   "wheelchair": ""
   },
   {
    "id": "130062",
@@ -1899,7 +2033,7 @@
    "sido": "충청남도",
    "phone": "041-830-8413",
    "genrankSlug": "국립부여박물관",
-   "answers": 1,
+   "answers": 3,
    "questions": [
     "cultural-best-general-8"
    ],
@@ -1957,7 +2091,7 @@
    "sido": "충청남도",
    "phone": "041-950-5300",
    "genrankSlug": "국립생태원",
-   "answers": 2,
+   "answers": 1,
    "questions": [
     "educational-attractions-families-ko"
    ],
@@ -2067,70 +2201,6 @@
    "wheelchair": "휠체어 대여 가능함(1층 안내데스크)"
   },
   {
-   "id": "2675068",
-   "title": "국립세종수목원",
-   "address": "세종특별자치시 수목원로 136 (세종동)",
-   "sido": "세종특별자치시",
-   "phone": "044-251-0001",
-   "genrankSlug": "국립세종수목원",
-   "answers": 1,
-   "questions": [
-    "travel-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "대여가능",
-   "wheelchair": "대여가능"
-  },
-  {
    "id": "127497",
    "title": "국립수목원",
    "address": "경기도 포천시 소흘읍 광릉수목원로 509",
@@ -2139,18 +2209,15 @@
    "genrankSlug": "국립수목원",
    "answers": 2,
    "questions": [
+    "places-best-general",
     "educational-attractions-families-ko"
    ],
    "segments": {
     "parking": {
      "status": "ok",
      "text": "장애인 주차장 있음",
-     "mentions": 1,
-     "quote": {
-      "model": "serpapi/google-ai-overview",
-      "question": "educational-attractions-families-ko",
-      "text": "차량 방문 시 주차 사전 예약이 필요하며, 산림박물관 리모델링 등 실내 시설 운영 여부는 방문 전 확인하세요."
-     }
+     "mentions": 0,
+     "quote": null
     },
     "entrance": {
      "status": "ok",
@@ -2205,7 +2272,7 @@
    "sido": "서울특별시",
    "phone": "02-3668-3350",
    "genrankSlug": "국립어린이과학관",
-   "answers": 2,
+   "answers": 3,
    "questions": [
     "attractions-families-ko",
     "educational-attractions-families-ko"
@@ -2380,7 +2447,7 @@
    "sido": "대전광역시",
    "phone": "042-601-7979",
    "genrankSlug": "국립중앙과학관",
-   "answers": 1,
+   "answers": 3,
    "questions": [
     "educational-attractions-families-ko"
    ],
@@ -2438,24 +2505,21 @@
    "sido": "서울특별시",
    "phone": "02-2077-9000",
    "genrankSlug": "국립중앙박물관",
-   "answers": 17,
+   "answers": 20,
    "questions": [
     "travel-attractions-best-general-2",
-    "travel-attractions-best-general-4",
     "educational-attractions-families-ko",
     "cultural-landmarks-must-see-destinations-ko",
-    "cultural-best-general-8"
+    "cultural-best-general-8",
+    "cultural-best-general-9",
+    "entertainment-best-general-13"
    ],
    "segments": {
     "parking": {
      "status": "ok",
      "text": "장애인전용 주차구역 있음(지하1층 총 24개가 설치되어 있으며 엘리베이터 이용 가능함)장애인주차요금 무료",
-     "mentions": 1,
-     "quote": {
-      "model": "serpapi/google-ai-overview",
-      "question": "cultural-best-general-8",
-      "text": "규모가 워낙 커서 최소 2~3시간 이상 여유를 잡고 방문하는 것이 좋으며, 주말에는 주차장이 일찍 만차되니 이촌역 지하 통로를 이용하는 것을 권합니다."
-     }
+     "mentions": 0,
+     "quote": null
     },
     "entrance": {
      "status": "ok",
@@ -2504,7 +2568,7 @@
    "sido": "서울특별시",
    "phone": "02-2077-9647",
    "genrankSlug": "국립중앙박물관-어린이박물관",
-   "answers": 3,
+   "answers": 2,
    "questions": [
     "educational-attractions-families-ko"
    ],
@@ -2620,10 +2684,9 @@
    "sido": "서울특별시",
    "phone": "02-6940-3198",
    "genrankSlug": "국립항공박물관",
-   "answers": 2,
+   "answers": 1,
    "questions": [
-    "educational-attractions-families-ko",
-    "cultural-best-general-8"
+    "educational-attractions-families-ko"
    ],
    "segments": {
     "parking": {
@@ -2681,6 +2744,8 @@
    "genrankSlug": "국립해양박물관",
    "answers": 3,
    "questions": [
+    "travel-attractions-best-general-2",
+    "educational-attractions-families-ko",
     "cultural-best-general-8"
    ],
    "segments": {
@@ -2737,13 +2802,13 @@
    "sido": "서울특별시",
    "phone": "02-3701-9500",
    "genrankSlug": "국립현대미술관-서울",
-   "answers": 10,
+   "answers": 11,
    "questions": [
-    "places-best-general",
     "travel-attractions-best-general-2",
-    "cultural-landmarks-must-see-destinations-ko",
+    "travel-attractions-best-general-4",
     "cultural-best-general-8",
-    "cultural-best-general-9"
+    "cultural-best-general-9",
+    "entertainment-best-general-13"
    ],
    "segments": {
     "parking": {
@@ -2799,9 +2864,9 @@
    "sido": "부산광역시",
    "phone": "051-245-7389",
    "genrankSlug": "국제시장-시장",
-   "answers": 2,
+   "answers": 3,
    "questions": [
-    "places-best-general",
+    "travel-best-general",
     "shopping-best-general-4"
    ],
    "segments": {
@@ -2910,129 +2975,13 @@
    "wheelchair": "대여가능(1대,1층)"
   },
   {
-   "id": "2703799",
-   "title": "군위 삼국유사 테마파크",
-   "address": "대구광역시 군위군 의흥면 일연테마로 100",
-   "sido": "대구광역시",
-   "phone": "054-380-3964",
-   "genrankSlug": "삼국유사테마파크",
-   "answers": 1,
-   "questions": [
-    "entertainment-best-general-10"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(삼국유사테마파크주차장 11대)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(삼국유사테마파크주차장 11대)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "대여가능(의무실)",
-   "wheelchair": "대여가능(의무실)"
-  },
-  {
-   "id": "127046",
-   "title": "김녕미로공원",
-   "address": "제주특별자치도 제주시 구좌읍 만장굴길 122",
-   "sido": "제주특별자치도",
-   "phone": "064-782-9266",
-   "genrankSlug": "김녕미로공원",
-   "answers": 1,
-   "questions": [
-    "attractions-families-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음(매표소 앞 2대)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "단차가 없고 경사가 매우 완만함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인용화장실 있음(접근은 가능하나 세면대, 대변기 손잡이가 잘못 설치되어 불편)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음(매표소 앞 2대)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인용화장실 있음(접근은 가능하나 세면대, 대변기 손잡이가 잘못 설치되어 불편)"
-    }
-   },
-   "stroller": "매표소에 유모차 3대 보유",
-   "wheelchair": "대여가능(1대/매표소)"
-  },
-  {
    "id": "129400",
    "title": "김녕해수욕장",
    "address": "제주특별자치도 제주시 구좌읍 구좌해안로 237",
    "sido": "제주특별자치도",
    "phone": "064-728-3988",
    "genrankSlug": "김녕해수욕장",
-   "answers": 2,
+   "answers": 1,
    "questions": [
     "travel-beaches-best-general-2"
    ],
@@ -3096,7 +3045,7 @@
    "sido": "서울특별시",
    "phone": "02-743-7985",
    "genrankSlug": "낙산공원",
-   "answers": 5,
+   "answers": 4,
    "questions": [
     "travel-attractions-best-general-3",
     "travel-attractions-best-general-4"
@@ -3105,8 +3054,12 @@
     "parking": {
      "status": "ok",
      "text": "장애인 주차장 있음(2대)",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "travel-attractions-best-general-4",
+      "text": "대학로(혜화역) 연극 관람이나 맛집 식사 후 가볍게 소화시키며 산책하기 좋으나, 주차 공간이 협소해 대중교통이나 마을버스를 권장합니다."
+     }
     },
     "entrance": {
      "status": "ok",
@@ -3161,10 +3114,9 @@
    "sido": "강원특별자치도",
    "phone": "033-670-2518",
    "genrankSlug": "낙산해수욕장",
-   "answers": 2,
+   "answers": 1,
    "questions": [
-    "beaches-families-ko",
-    "travel-beaches-best-general"
+    "beaches-families-ko"
    ],
    "segments": {
     "parking": {
@@ -3196,9 +3148,9 @@
      "text": "",
      "mentions": 1,
      "quote": {
-      "model": "google/gemini-3.5-flash-lite",
-      "question": "travel-beaches-best-general",
-      "text": "특징: 동해의 푸른 바다와 고운 모래사장을 갖추고 있으며, 최근 서핑과 젊은 감성의 분위기를 선호하는 여행객들에게 큰 사랑을 받고 있습니다."
+      "model": "openai/gpt-6-luna",
+      "question": "beaches-families-ko",
+      "text": "강원 양양 낙산해수욕장 — 백사장이 길고, 수심이 얕은 구간이 있어 가족 여행지로 무난해요."
      }
     }
    },
@@ -3224,319 +3176,12 @@
    "wheelchair": ""
   },
   {
-   "id": "126747",
-   "title": "남산골한옥마을",
-   "address": "서울특별시 중구 퇴계로34길 28 (필동2가)",
-   "sido": "서울특별시",
-   "phone": "02-6358-5533",
-   "genrankSlug": "남산골-한옥마을",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general-4"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인전용 주차구역 있음(1개)장애인 80%할인",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "unknown",
-     "text": "주출입구 무단차주출입구 경사로가 가파름",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "장애인용 엘리베이터 있음(주출입구 좌측)전면활동공간과 내부활동공간 모두 넓은 편임",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(관리사무소 좌측과 국악당 뒷편)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "yes",
-     "text": "기저귀교환대 있음 (관리사무소 좌측)"
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인전용 주차구역 있음(1개)장애인 80%할인"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(관리사무소 좌측과 국악당 뒷편)"
-    }
-   },
-   "stroller": "유모차 대여 가능함 (3대, 안내센터)",
-   "wheelchair": "수동휠체어 대여 가능함(3대)"
-  },
-  {
-   "id": "128776",
-   "title": "남산케이블카",
-   "address": "서울특별시 중구 소파로 83",
-   "sido": "서울특별시",
-   "phone": "02-753-2403",
-   "genrankSlug": "남산-케이블카",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general-4"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 주차 대수 : 1대(남산케이블카민영주차장).관광지 부지 내 주차장 있음.관광지까지의 거리 : 약 60m",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "출입통로 형태 : 버튼식 자동문출입통로가 넓어 휠체어, 전동 스쿠터 사용자 진입 쉬움.경사로 있음.",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 전용 화장실 있음(지하1층,지상1,3층)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 주차 대수 : 1대(남산케이블카민영주차장).관광지 부지 내 주차장 있음.관광지까지의 거리 : 약 60m"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 전용 화장실 있음(지하1층,지상1,3층)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
-   "id": "126079",
-   "title": "다대포해수욕장",
-   "address": "부산광역시 사하구 몰운대1길 14",
-   "sido": "부산광역시",
-   "phone": "051-220-4912",
-   "genrankSlug": "다대포해수욕장",
-   "answers": 2,
-   "questions": [
-    "beaches-families-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "sand": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 2,
-     "quote": {
-      "model": "google/gemini-3.5-flash-lite",
-      "question": "beaches-families-ko",
-      "text": "특징: 낙동강 토사가 쌓여 만들어져 부산의 다른 해수욕장들과 달리 백사장이 매우 넓고 수심이 대단히 얕습니다. 해안에서 한참을 걸어나가도 물이 깊지 않아 아이들과 물놀이하기에 안심입니다."
-     }
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": "휠체어 2대 대여 가능"
-  },
-  {
-   "id": "1842088",
-   "title": "단양 다누리아쿠아리움",
-   "address": "충청북도 단양군 단양읍 수변로 111",
-   "sido": "충청북도",
-   "phone": "043-423-4235",
-   "genrankSlug": "다누리아쿠아리움",
-   "answers": 1,
-   "questions": [
-    "entertainment-best-general-13"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(B1~B2)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "장애인 엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음(매표소 옆)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(B1~B2)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "대여가능(매표소)",
-   "wheelchair": "대여가능(매표소)"
-  },
-  {
-   "id": "2604656",
-   "title": "단양강 잔도",
-   "address": "충청북도 단양군 적성면 애곡리",
-   "sido": "충청북도",
-   "phone": "043-422-1146",
-   "genrankSlug": "단양강-잔도",
-   "answers": 2,
-   "questions": [
-    "travel-best-general",
-    "travel-attractions-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": "대여가능(1대/단양군보건소)"
-  },
-  {
-   "id": "129263",
-   "title": "대관령양떼목장",
-   "address": "강원특별자치도 평창군 대관령면 대관령마루길 483-32",
-   "sido": "강원특별자치도",
-   "phone": "033-335-1966",
-   "genrankSlug": "평창-대관령-양떼목장",
+   "id": "2500687",
+   "title": "다산생태공원",
+   "address": "경기도 남양주시 조안면 다산로 767",
+   "sido": "경기도",
+   "phone": "031-590-8634",
+   "genrankSlug": "다산생태공원",
    "answers": 1,
    "questions": [
     "places-best-general"
@@ -3544,13 +3189,13 @@
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 주차장 있음(5대)",
+     "text": "장애인 전용 주차구역 주차대수 : 3대.주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음.관광지까지의 거리 : 약 300m",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+     "text": "출입통로 형태 : 상시 개방형출입통로가 넓어 휠체어, 전동 스쿠터 사용자 진입 쉬움.",
      "mentions": 0,
      "quote": null
     },
@@ -3562,13 +3207,7 @@
     },
     "restroom": {
      "status": "ok",
-     "text": "장애인 화장실 있음(체험장 옆)",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
+     "text": "장애인 화장실 있음(주차장 앞,경사로)",
      "mentions": 0,
      "quote": null
     }
@@ -3580,15 +3219,15 @@
     },
     "nursing": {
      "state": "yes",
-     "text": "수유실 있음(매점)"
+     "text": "수유실 있음(인포메이션 센터)"
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 주차장 있음(5대)"
+     "text": "장애인 전용 주차구역 주차대수 : 3대.주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음.관광지까지의 거리 : 약 300m"
     },
     "restroom": {
      "state": "yes",
-     "text": "장애인 화장실 있음(체험장 옆)"
+     "text": "장애인 화장실 있음(주차장 앞,경사로)"
     }
    },
    "stroller": "",
@@ -3601,7 +3240,7 @@
    "sido": "대구광역시",
    "phone": "053-247-8899",
    "genrankSlug": "대구-아쿠아리움",
-   "answers": 2,
+   "answers": 1,
    "questions": [
     "entertainment-best-general-13"
    ],
@@ -3717,9 +3356,10 @@
    "sido": "대전광역시",
    "phone": "042-580-4820",
    "genrankSlug": "대전-오월드",
-   "answers": 2,
+   "answers": 3,
    "questions": [
-    "attractions-families-ko"
+    "attractions-families-ko",
+    "entertainment-best-general-14"
    ],
    "segments": {
     "parking": {
@@ -3775,7 +3415,7 @@
    "sido": "서울특별시",
    "phone": "02-3703-9200",
    "genrankSlug": "대한민국역사박물관",
-   "answers": 3,
+   "answers": 2,
    "questions": [
     "cultural-best-general-8"
    ],
@@ -3891,7 +3531,7 @@
    "sido": "충청남도",
    "phone": "041-560-0114",
    "genrankSlug": "독립기념관",
-   "answers": 1,
+   "answers": 2,
    "questions": [
     "educational-attractions-families-ko"
    ],
@@ -4001,76 +3641,15 @@
    "wheelchair": "대여 가능(1대/고객지원센터)"
   },
   {
-   "id": "2679716",
-   "title": "디피랑(DPIRANG)",
-   "address": "경상남도 통영시 남망공원길 29 (동호동)",
-   "sido": "경상남도",
-   "phone": "1544-3303",
-   "genrankSlug": "디피랑",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(4대)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(관리사무소 앞)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(4대)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(관리사무소 앞)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
    "id": "1030763",
    "title": "뚝섬한강공원",
    "address": "서울특별시 광진구 강변북로 2273 (자양동)",
    "sido": "서울특별시",
    "phone": "02-3780-0521",
    "genrankSlug": "서울-뚝섬-한강공원",
-   "answers": 5,
+   "answers": 1,
    "questions": [
-    "places-best-general",
-    "travel-attractions-best-general-4",
-    "sports-best-general-9",
-    "places-water-sports-ko"
+    "places-best-general-2"
    ],
    "segments": {
     "parking": {
@@ -4126,7 +3705,7 @@
    "sido": "강원특별자치도",
    "phone": "033-815-2300",
    "genrankSlug": "레고랜드-코리아-리조트",
-   "answers": 5,
+   "answers": 1,
    "questions": [
     "entertainment-best-general-10"
    ],
@@ -4178,22 +3757,145 @@
    "wheelchair": "대여 가능"
   },
   {
+   "id": "2773288",
+   "title": "롯데뮤지엄",
+   "address": "서울특별시 송파구 올림픽로 300 (신천동)",
+   "sido": "서울특별시",
+   "phone": "1544-7744",
+   "genrankSlug": "롯데뮤지엄",
+   "answers": 1,
+   "questions": [
+    "cultural-best-general-9"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(지하주차장)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(지하주차장)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
+   "id": "130070",
+   "title": "롯데월드 민속박물관",
+   "address": "서울특별시 송파구 올림픽로 240 (잠실동)",
+   "sido": "서울특별시",
+   "phone": "02-411-4764",
+   "genrankSlug": "롯데월드-민속박물관",
+   "answers": 1,
+   "questions": [
+    "cultural-best-general-8"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음(롯데마트,월드 공용)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "blocked",
+     "text": "주출입구는 계단이 있고 내부입구 이용가능",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "장애인 엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음 (삼국시대 전시실 내)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음(롯데마트,월드 공용)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음 (삼국시대 전시실 내)"
+    }
+   },
+   "stroller": "대여가능",
+   "wheelchair": "대여가능"
+  },
+  {
    "id": "2476731",
    "title": "롯데월드 아쿠아리움",
    "address": "서울특별시 송파구 올림픽로 300 (신천동)",
    "sido": "서울특별시",
    "phone": "1661-2000",
    "genrankSlug": "롯데월드-아쿠아리움",
-   "answers": 4,
+   "answers": 8,
    "questions": [
+    "places-best-general",
+    "travel-attractions-best-general-2",
+    "attractions-families-ko",
     "entertainment-best-general-13"
    ],
    "segments": {
     "parking": {
      "status": "ok",
      "text": "장애인 전용 주차구역 있음. 문화시설 건물 내 주차장 있음.",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/naver-ai-overview",
+      "question": "entertainment-best-general-13",
+      "text": "롯데월드 아쿠아리움은 아쿠아리움 이용객에게 4시간 기준 4,800원의 주차 할인이 적용됩니다."
+     }
     },
     "entrance": {
      "status": "ok",
@@ -4295,14 +3997,74 @@
    "wheelchair": "대여가능(무료/정문 안쪽 왼편)"
   },
   {
+   "id": "2994829",
+   "title": "루덴시아",
+   "address": "경기도 여주시 산북면 금품1로 177",
+   "sido": "경기도",
+   "phone": "1359-1025",
+   "genrankSlug": "루덴시아",
+   "answers": 1,
+   "questions": [
+    "entertainment-best-general-10"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(10대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함(자동문)",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(안내데스크 부근 베이비케어하우스) / 수유실 내 침대, 수유쿠션 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(10대)"
+    },
+    "restroom": {
+     "state": "none",
+     "text": ""
+    }
+   },
+   "stroller": "대여 가능(렌탈샵)",
+   "wheelchair": ""
+  },
+  {
    "id": "130525",
    "title": "리움미술관",
    "address": "서울특별시 용산구 이태원로55길 60-16 (한남동)",
    "sido": "서울특별시",
    "phone": "02-2014-6900",
    "genrankSlug": "리움미술관",
-   "answers": 6,
+   "answers": 7,
    "questions": [
+    "places-best-general",
+    "travel-attractions-best-general-2",
     "travel-attractions-best-general-4",
     "cultural-best-general-8",
     "cultural-best-general-9"
@@ -4317,8 +4079,12 @@
     "entrance": {
      "status": "ok",
      "text": "주출입구에 경사로가 완만하게 설치되어 있음",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "cultural-best-general-8",
+      "text": "방문 팁: 쾌적한 관람을 위해 사전 온라인 예약이 필수에 가까우며, 로비의 나선형 계단은 대표적인 포토존입니다."
+     }
     },
     "elevator": {
      "status": "ok",
@@ -4361,9 +4127,8 @@
    "sido": "충청북도",
    "phone": "043-421-0014",
    "genrankSlug": "단양-만천하스카이워크",
-   "answers": 2,
+   "answers": 1,
    "questions": [
-    "travel-attractions-best-general",
     "attractions-families-ko"
    ],
    "segments": {
@@ -4472,6 +4237,64 @@
    "wheelchair": ""
   },
   {
+   "id": "1177225",
+   "title": "목포 자유시장",
+   "address": "전남광주통합특별시 목포시 자유로 122",
+   "sido": "전남광주통합특별시",
+   "phone": "061-245-1615",
+   "genrankSlug": "목포-자유시장",
+   "answers": 1,
+   "questions": [
+    "shopping-best-general-4"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(공영주차장)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(공영주차장)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "129780",
    "title": "목포자연사박물관",
    "address": "전남광주통합특별시 목포시 남농로 135",
@@ -4480,7 +4303,7 @@
    "genrankSlug": "목포자연사박물관",
    "answers": 1,
    "questions": [
-    "educational-attractions-families-ko"
+    "cultural-best-general-8"
    ],
    "segments": {
     "parking": {
@@ -4530,68 +4353,62 @@
    "wheelchair": "대여가능(4대,안내데스크)"
   },
   {
-   "id": "125841",
-   "title": "무창포해수욕장",
-   "address": "충청남도 보령시 웅천읍 열린바다1길 10",
-   "sido": "충청남도",
-   "phone": "041-930-0800",
-   "genrankSlug": "무창포해수욕장",
+   "id": "2820546",
+   "title": "무릉별유천지",
+   "address": "강원특별자치도 동해시 이기로 97 (삼화동)",
+   "sido": "강원특별자치도",
+   "phone": "033-531-2233",
+   "genrankSlug": "동해-무릉별유천지",
    "answers": 1,
    "questions": [
-    "travel-beaches-best-general-2"
+    "travel-attractions-best-general"
    ],
    "segments": {
     "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(해변길 입구까지 차량진입 가능함)",
+     "status": "unknown",
+     "text": "제1주차장(방문자센터), 제2주차장(쇄석장) / 총 11대",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "text": "출입구에 턱이 없음, 자동문, 여닫이문, 상시 개방형 문",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
-     "status": "unknown",
-     "text": "",
+     "status": "ok",
+     "text": "있음",
      "mentions": 0,
      "quote": null
     },
     "restroom": {
      "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "sand": {
-     "status": "unknown",
-     "text": "",
+     "text": "장애인 전용 화장실 있음",
      "mentions": 0,
      "quote": null
     }
    },
    "facilities": {
     "diaper": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "기저귀 교환대 있음"
     },
     "nursing": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "수유실 있음"
     },
     "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(해변길 입구까지 차량진입 가능함)"
+     "state": "unclear",
+     "text": "제1주차장(방문자센터), 제2주차장(쇄석장) / 총 11대"
     },
     "restroom": {
      "state": "yes",
-     "text": "장애인 화장실 있음"
+     "text": "장애인 전용 화장실 있음"
     }
    },
    "stroller": "",
-   "wheelchair": ""
+   "wheelchair": "쇄석장내 사무실에서 수동 휠체어 4대"
   },
   {
    "id": "2633832",
@@ -4600,11 +4417,9 @@
    "sido": "강원특별자치도",
    "phone": "033-730-9000",
    "genrankSlug": "뮤지엄-산",
-   "answers": 5,
+   "answers": 2,
    "questions": [
-    "places-best-general",
     "travel-best-general",
-    "travel-attractions-best-general",
     "cultural-best-general-8"
    ],
    "segments": {
@@ -4655,13 +4470,71 @@
    "wheelchair": "대여가능(4대)"
   },
   {
+   "id": "126799",
+   "title": "민락수변공원",
+   "address": "부산광역시 수영구 민락동",
+   "sido": "부산광역시",
+   "phone": "051-610-6532",
+   "genrankSlug": "민락수변공원",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 경사로 있어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 전용 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "729167",
    "title": "반포대교 달빛무지개분수",
    "address": "서울특별시 서초구 반포동",
    "sido": "서울특별시",
    "phone": "02-3780-0578",
    "genrankSlug": "반포대교달빛무지개분수",
-   "answers": 1,
+   "answers": 2,
    "questions": [
     "travel-attractions-best-general-3"
    ],
@@ -4713,40 +4586,166 @@
    "wheelchair": "대여가능(무료,반포한강공원 안내센터,사전문의)"
   },
   {
-   "id": "130896",
-   "title": "백제군사박물관",
-   "address": "충청남도 논산시 부적면 충곡로 311-54",
-   "sido": "충청남도",
-   "phone": "041-746-8431",
-   "genrankSlug": "백제군사박물관",
+   "id": "631003",
+   "title": "백남준아트센터",
+   "address": "경기도 용인시 기흥구 백남준로 10",
+   "sido": "경기도",
+   "phone": "031-201-8500",
+   "genrankSlug": "백남준아트센터",
    "answers": 1,
    "questions": [
-    "cultural-best-general-8"
+    "educational-attractions-families-ko"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "입구에 장애인주차장 2면",
+     "text": "장애인 주차장 있음(3대/기흥역주차장)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
-     "status": "unknown",
-     "text": "",
+     "status": "ok",
+     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함(회전문)",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
      "status": "ok",
-     "text": "있음",
+     "text": "엘리베이터 있음",
      "mentions": 0,
      "quote": null
     },
     "restroom": {
      "status": "ok",
-     "text": "장애인 화장실 있음",
+     "text": "장애인 화장실 있음(지하 1층 일반화장실 내/미닫이문)",
      "mentions": 0,
      "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "장애인 화장실 내 영유아 거치대, 기저귀 교환대 있음"
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(2층 가족휴게실 /쇼파, 아기침대, 정수기 있음)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(3대/기흥역주차장)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(지하 1층 일반화장실 내/미닫이문)"
+    }
+   },
+   "stroller": "대여 가능(매표소 사전 연락)",
+   "wheelchair": "대여 가능(3대, 매표소 사전 연락)"
+  },
+  {
+   "id": "130668",
+   "title": "벡스코(BEXCO)",
+   "address": "부산광역시 해운대구 APEC로 55",
+   "sido": "부산광역시",
+   "phone": "051-740-7300",
+   "genrankSlug": "벡스코",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general-2"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음(15대 이상/각 건물 지하주차장)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함(자동문)",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음(전시장,컨벤션홀,오디토리움)",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(컨벤션홀, 오디토리움, 제1전시장, 제2전시장)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(제1전시장 1층(사무동 엘리베이터 뒷편), 제2전시실 4A홀) / 제 1전시실 수유실에 아기침대, 세면대, 쇼파, 젖병소독기 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음(15대 이상/각 건물 지하주차장)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(컨벤션홀, 오디토리움, 제1전시장, 제2전시장)"
+    }
+   },
+   "stroller": "1전시장 안내소에 6대, 2전시장 안내소에 4대",
+   "wheelchair": "1전시장 안내소에 4대, 2전시장 안내소에 4대"
+  },
+  {
+   "id": "126287",
+   "title": "변산해수욕장",
+   "address": "전북특별자치도 부안군 변산면 대항리 603",
+   "sido": "전북특별자치도",
+   "phone": "063-581-6292",
+   "genrankSlug": "변산해수욕장",
+   "answers": 3,
+   "questions": [
+    "travel-beaches-best-general-2"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음지상에 2면, 해안산책로와 곧장 이어짐",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 보행로 무단차로 원활한 보행 가능",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음변산해수욕장 화장실 A동, B동",
+     "mentions": 0,
+     "quote": null
+    },
+    "sand": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 1,
+     "quote": {
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "travel-beaches-best-general-2",
+      "text": "부안 변산해수욕장: 넓은 백사장과 완만한 수심을 자랑하며, 해 질 무렵 붉게 물드는 낙조가 매우 아름다운 곳입니다."
+     }
     }
    },
    "facilities": {
@@ -4760,15 +4759,15 @@
     },
     "parking": {
      "state": "yes",
-     "text": "입구에 장애인주차장 2면"
+     "text": "장애인 주차장 있음지상에 2면, 해안산책로와 곧장 이어짐"
     },
     "restroom": {
      "state": "yes",
-     "text": "장애인 화장실 있음"
+     "text": "장애인 화장실 있음변산해수욕장 화장실 A동, B동"
     }
    },
    "stroller": "",
-   "wheelchair": "외부 주차장 입구에 휠체어 1대 대여가능 전시실 내부에 휠체어 1대 대여가능(총 2대)"
+   "wheelchair": ""
   },
   {
    "id": "2507822",
@@ -4777,8 +4776,9 @@
    "sido": "서울특별시",
    "phone": "02-6002-3031",
    "genrankSlug": "별마당-도서관-starfield-library",
-   "answers": 5,
+   "answers": 7,
    "questions": [
+    "places-best-general-2",
     "travel-attractions-best-general-2",
     "travel-attractions-best-general-4"
    ],
@@ -4830,44 +4830,38 @@
    "wheelchair": "대여 가능(3대/코엑스몰 메가박스 옆)"
   },
   {
-   "id": "125906",
-   "title": "보은 법주사",
-   "address": "충청북도 보은군 속리산면 법주사로 405",
-   "sido": "충청북도",
-   "phone": "043-543-3615",
-   "genrankSlug": "법주사",
+   "id": "127740",
+   "title": "별마로천문대",
+   "address": "강원특별자치도 영월군 영월읍 천문대길 397",
+   "sido": "강원특별자치도",
+   "phone": "033-372-8445",
+   "genrankSlug": "영월-별마로-천문대",
    "answers": 1,
    "questions": [
-    "travel-unesco-best-general"
+    "travel-attractions-best-general-3"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 전용 주차구역 10면 있음",
+     "text": "장애인 전용주차장(1대)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "법주사 주출입구인 사천왕문은 계단으로 되어 있지만 계단 좌우로 휠체어가 출입할 수 있는 턱 없는 입구가 있어서 이용할 수 있음",
+     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
-     "status": "unknown",
-     "text": "",
+     "status": "ok",
+     "text": "엘리베이터 있음",
      "mentions": 0,
      "quote": null
     },
     "restroom": {
      "status": "ok",
-     "text": "장애인 화장실 있음(내부가 좁음)",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
+     "text": "장애인 전용 화장실 있음",
      "mentions": 0,
      "quote": null
     }
@@ -4883,11 +4877,127 @@
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 전용 주차구역 10면 있음"
+     "text": "장애인 전용주차장(1대)"
     },
     "restroom": {
      "state": "yes",
-     "text": "장애인 화장실 있음(내부가 좁음)"
+     "text": "장애인 전용 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
+   "id": "1608633",
+   "title": "보수동책방골목",
+   "address": "부산광역시 중구 대청로 67-1",
+   "sido": "부산광역시",
+   "phone": "051-600-6376",
+   "genrankSlug": "보수동-책방골목",
+   "answers": 1,
+   "questions": [
+    "travel-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 경사로 있어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 전용 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
+   "id": "2704108",
+   "title": "봉무공원",
+   "address": "대구광역시 동구 팔공로50길 66 (봉무동)",
+   "sido": "대구광역시",
+   "phone": "053-662-3545",
+   "genrankSlug": "봉무공원",
+   "answers": 1,
+   "questions": [
+    "destinations-sports-recreation-ko"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(나비누리관)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(나비누리관)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(나비누리관)"
     }
    },
    "stroller": "",
@@ -4900,13 +5010,11 @@
    "sido": "부산광역시",
    "phone": "051-204-1444",
    "genrankSlug": "감천문화마을",
-   "answers": 6,
+   "answers": 5,
    "questions": [
     "places-best-general",
-    "travel-best-general",
     "travel-attractions-best-general",
-    "cultural-landmarks-must-see-destinations-ko",
-    "landmarks-must-see-travelers-ko"
+    "cultural-landmarks-must-see-destinations-ko"
    ],
    "segments": {
     "parking": {
@@ -4961,11 +5069,9 @@
    "address": "부산광역시 중구 자갈치해안로 52",
    "sido": "부산광역시",
    "phone": "051-713-8000",
-   "genrankSlug": "자갈치시장",
-   "answers": 3,
+   "genrankSlug": "부산자갈치시장",
+   "answers": 1,
    "questions": [
-    "places-best-general",
-    "travel-attractions-best-general",
     "shopping-best-general-4"
    ],
    "segments": {
@@ -5016,33 +5122,32 @@
    "wheelchair": ""
   },
   {
-   "id": "2668973",
-   "title": "부산엑스더스카이",
-   "address": "부산광역시 해운대구 달맞이길 30",
+   "id": "129783",
+   "title": "부산박물관",
+   "address": "부산광역시 남구 유엔평화로 63",
    "sido": "부산광역시",
-   "phone": "051-731-0099",
-   "genrankSlug": "부산-엑스-더-스카이",
-   "answers": 3,
+   "phone": "051-610-7111",
+   "genrankSlug": "부산박물관",
+   "answers": 1,
    "questions": [
-    "travel-attractions-best-general-2",
-    "travel-attractions-best-general-3"
+    "cultural-best-general-8"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 주차장 있음",
+     "text": "장애인 주차장 있음(부산박물관주차장,UN기념공원주차장)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함(자동문)",
+     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함(본관 회전문,수동문/문화체험관 자동문)",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
      "status": "ok",
-     "text": "엘리베이터 있음",
+     "text": "장애인용 엘리베이터 있음",
      "mentions": 0,
      "quote": null
     },
@@ -5060,19 +5165,19 @@
     },
     "nursing": {
      "state": "yes",
-     "text": "수유실 있음(98층/여성휴게실)"
+     "text": "수유실 있음(동래관 1층)"
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 주차장 있음"
+     "text": "장애인 주차장 있음(부산박물관주차장,UN기념공원주차장)"
     },
     "restroom": {
      "state": "yes",
      "text": "장애인 화장실 있음"
     }
    },
-   "stroller": "대여가능(1층)",
-   "wheelchair": "대여가능(1층)"
+   "stroller": "유모차 무료 대여(3대)",
+   "wheelchair": "휠체어 무료 대여(3대)"
   },
   {
    "id": "2605688",
@@ -5133,6 +5238,128 @@
    "wheelchair": "대여가능(3대/안내데스크)"
   },
   {
+   "id": "407030",
+   "title": "부천식물원",
+   "address": "경기도 부천시 원미구 길주로 660 (춘의동)",
+   "sido": "경기도",
+   "phone": "032-320-3000",
+   "genrankSlug": "부천식물원",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(5대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(매표소 옆/테이블, 아기의자, 쇼파 있음)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(5대)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "대여 가능(3대/매표소, 신분증 필요)",
+   "wheelchair": "대여 가능(3대/매표소 옆/신분증 필요)"
+  },
+  {
+   "id": "3075271",
+   "title": "부천호수식물원 수피아",
+   "address": "경기도 부천시 조마루로 15 (상동)",
+   "sido": "경기도",
+   "phone": "032-327-5777",
+   "genrankSlug": "부천호수식물원-수피아",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "단차 없음주출입구 자동문",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "기저귀 교환대 있음"
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "126838",
    "title": "뿌리공원",
    "address": "대전광역시 중구 뿌리공원로 79 뿌리공원",
@@ -5189,122 +5416,6 @@
    },
    "stroller": "대여 가능(3대/다리 건너서 1층 안내데스크)",
    "wheelchair": "대여 가능(4대/다리 건너서 1층 안내데스크)"
-  },
-  {
-   "id": "604009",
-   "title": "쁘띠프랑스",
-   "address": "경기도 가평군 청평면 호반로 1063",
-   "sido": "경기도",
-   "phone": "031-584-8200",
-   "genrankSlug": "쁘띠프랑스",
-   "answers": 1,
-   "questions": [
-    "places-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "단차는 없으나 구간에 따라 경사가 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(이벤트홀)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음(매표소 2층)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(이벤트홀)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": "매표소에서 대여가능(3대)"
-  },
-  {
-   "id": "2606216",
-   "title": "사천바다 케이블카",
-   "address": "경상남도 사천시 사천대로 18 (대방동)",
-   "sido": "경상남도",
-   "phone": "055-831-7300",
-   "genrankSlug": "사천-바다케이블카",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(14대, 대방정류장주차장)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음(대방정류장 2층)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(14대, 대방정류장주차장)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": "대여가능(2대)"
   },
   {
    "id": "2463772",
@@ -5373,7 +5484,7 @@
    "genrankSlug": "삼양해수욕장",
    "answers": 1,
    "questions": [
-    "beaches-families-ko"
+    "travel-beaches-best-general"
    ],
    "segments": {
     "parking": {
@@ -5435,7 +5546,7 @@
    "sido": "경상남도",
    "phone": "055-860-3073",
    "genrankSlug": "상주은모래비치",
-   "answers": 5,
+   "answers": 3,
    "questions": [
     "beaches-families-ko",
     "travel-beaches-best-general",
@@ -5471,9 +5582,9 @@
      "text": "",
      "mentions": 3,
      "quote": {
-      "model": "anthropic/claude-haiku-5.5",
-      "question": "travel-beaches-best-general",
-      "text": "경남 남해 상주은모래비치: 고운 모래와 에메랄드빛 바다가 특징이며, 부산이나 제주에 비해 물가 부담이 적다고 알려져 있습니다."
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "beaches-families-ko",
+      "text": "특징: 반달 모양의 아늑한 백사장과 뒤편의 울창한 송림(소나무 숲)이 조화를 이루는 아름다운 해변입니다."
      }
     }
    },
@@ -5489,6 +5600,64 @@
     "parking": {
      "state": "yes",
      "text": "장애인전용 주차구역 있음장애인주차요금 무료"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
+   "id": "879234",
+   "title": "새연교",
+   "address": "제주특별자치도 서귀포시 남성중로 40 (서홍동)",
+   "sido": "제주특별자치도",
+   "phone": "064-760-3471",
+   "genrankSlug": "새연교",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general-3"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(2대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(2대)"
     },
     "restroom": {
      "state": "yes",
@@ -5558,71 +5727,13 @@
    "wheelchair": "안내데스크에서 성인용 2대, 어린이용 1대 대여가능"
   },
   {
-   "id": "2765202",
-   "title": "서소문성지역사박물관",
-   "address": "서울특별시 중구 칠패로 5 (의주로2가)",
-   "sido": "서울특별시",
-   "phone": "02-3147-2401",
-   "genrankSlug": "서소문성지역사박물관",
-   "answers": 1,
-   "questions": [
-    "cultural-best-general-8"
-   ],
-   "segments": {
-    "parking": {
-     "status": "unknown",
-     "text": "지하1층에 5면 있음지하3층에 3면 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "unknown",
-     "text": "주 출입구 자동문, 수동문",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "unknown",
-     "text": "지하1층과 지하3층에 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "yes",
-     "text": "장애인 화장실 내 기저귀 교환대 있음"
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "unclear",
-     "text": "지하1층에 5면 있음지하3층에 3면 있음"
-    },
-    "restroom": {
-     "state": "unclear",
-     "text": "지하1층과 지하3층에 있음"
-    }
-   },
-   "stroller": "유아차 대여 가능(1층 안내데스크)",
-   "wheelchair": "휠체어 대여 가능(1층 안내데스크)"
-  },
-  {
    "id": "126712",
    "title": "서울대공원",
    "address": "경기도 과천시 대공원광장로 102 (막계동)",
    "sido": "경기도",
    "phone": "02-500-7335",
    "genrankSlug": "서울대공원",
-   "answers": 1,
+   "answers": 2,
    "questions": [
     "entertainment-best-general-14"
    ],
@@ -5680,7 +5791,7 @@
    "sido": "경기도",
    "phone": "02-509-6000",
    "genrankSlug": "서울랜드",
-   "answers": 6,
+   "answers": 4,
    "questions": [
     "entertainment-best-general-10"
    ],
@@ -5694,8 +5805,12 @@
     "entrance": {
      "status": "ok",
      "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "anthropic/claude-haiku-5.5",
+      "question": "entertainment-best-general-10",
+      "text": "서울랜드(경기 과천): 놀이기구 외에 코끼리열차와 리프트로 입구까지 편하게 이동할 수 있다는 점이 장점입니다."
+     }
     },
     "elevator": {
      "status": "unknown",
@@ -5732,64 +5847,6 @@
    "wheelchair": "대여가능(유모차안내소나 중앙대여소)"
   },
   {
-   "id": "2495561",
-   "title": "서울로 7017",
-   "address": "서울특별시 중구 청파로 432 (봉래동2가)",
-   "sido": "서울특별시",
-   "phone": "02-313-7017",
-   "genrankSlug": "서울로-7017",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general-4"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(하이파킹 서울역2 주차장, 아마노 서울로타워 주차장)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음(지하1층~지상2층)",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(서울로테라스, 서울역 2층, 서울로 종합상황실)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음(서울로관리사무소, 서울역, 서울로테라스, 호텔마누, 회현역에 위치)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(하이파킹 서울역2 주차장, 아마노 서울로타워 주차장)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(서울로테라스, 서울역 2층, 서울로 종합상황실)"
-    }
-   },
-   "stroller": "대여 가능(종합상황실 사전 문의, 02-313-7017)",
-   "wheelchair": "대여 가능(종합상황실 사전 문의, 02-313-7017)"
-  },
-  {
    "id": "1897833",
    "title": "서울상상나라",
    "address": "서울특별시 광진구 능동로 216 (능동)",
@@ -5798,6 +5855,7 @@
    "genrankSlug": "서울상상나라",
    "answers": 2,
    "questions": [
+    "travel-attractions-best-general-2",
     "educational-attractions-families-ko"
    ],
    "segments": {
@@ -5858,7 +5916,8 @@
    "questions": [
     "places-best-general-2",
     "travel-attractions-best-general-2",
-    "travel-attractions-best-general-4"
+    "travel-attractions-best-general-4",
+    "attractions-families-ko"
    ],
    "segments": {
     "parking": {
@@ -5912,6 +5971,65 @@
    },
    "stroller": "대여가능",
    "wheelchair": "대여가능"
+  },
+  {
+   "id": "126490",
+   "title": "서울어린이대공원",
+   "address": "서울특별시 광진구 능동로 216 (능동)",
+   "sido": "서울특별시",
+   "phone": "02-450-9311",
+   "genrankSlug": "서울어린이대공원",
+   "answers": 5,
+   "questions": [
+    "attractions-families-ko",
+    "entertainment-best-general-14"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차 구역 있음(30대,후문,능동문,서울상상나라,구의문주차장)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "정문과 후문의 단차가 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "꿈마루사무실에 엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인용 : 능동숲속의무대 옆,열대동물관 뒷편,운동장 근처,능동문화장실 점자블록 : 새싹마루 근처,숲속화장실,능동숲속의 무대 뒷편,방정환 동상 뒷편,구의문 화장실 경사로 : 숲속화장실,광진경찰서 옆,구의문화장실",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(분수대 화장실 내,동물공연장 화장실 내)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차 구역 있음(30대,후문,능동문,서울상상나라,구의문주차장)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인용 : 능동숲속의무대 옆,열대동물관 뒷편,운동장 근처,능동문화장실 점자블록 : 새싹마루 근처,숲속화장실,능동숲속의 무대 뒷편,방정환 동상 뒷편,구의문 화장실 경사로 : 숲속화장실,광진경찰서 옆,구의문화장실"
+    }
+   },
+   "stroller": "유모차 유료대여 가능함(대여료 1회 3,000원, 문의 02-444-3535,유모차대여소)",
+   "wheelchair": "정문에 휠체어 7대 보유, 후문에 휠체어 4대 보유"
   },
   {
    "id": "130361",
@@ -6030,122 +6148,6 @@
    "wheelchair": "대여가능"
   },
   {
-   "id": "1754832",
-   "title": "서울풍물시장",
-   "address": "서울특별시 동대문구 천호대로4길 21 (신설동)",
-   "sido": "서울특별시",
-   "phone": "02-2238-2600",
-   "genrankSlug": "동대문-서울풍물시장",
-   "answers": 1,
-   "questions": [
-    "places-best-general-2"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(시장 내 초록동 화장실)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(시장 내 초록동 화장실)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
-   "id": "2783512",
-   "title": "석파정 서울미술관",
-   "address": "서울특별시 종로구 창의문로11길 4-1 (부암동)",
-   "sido": "서울특별시",
-   "phone": "1446-0100",
-   "genrankSlug": "석파정-서울미술관",
-   "answers": 1,
-   "questions": [
-    "cultural-best-general-9"
-   ],
-   "segments": {
-    "parking": {
-     "status": "unknown",
-     "text": "지하에 2면 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "unknown",
-     "text": "여닫이문",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "yes",
-     "text": "기저귀교환대 있음"
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "unclear",
-     "text": "지하에 2면 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
    "id": "2022531",
    "title": "선유도해수욕장",
    "address": "전북특별자치도 군산시 옥도면",
@@ -6210,6 +6212,64 @@
    "wheelchair": ""
   },
   {
+   "id": "125798",
+   "title": "설악산 권금성",
+   "address": "강원특별자치도 속초시 설악산로 1085-3 (설악동)",
+   "sido": "강원특별자치도",
+   "phone": "033-801-0900",
+   "genrankSlug": "속초-설악산-권금성",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인전용 주차구역 있음 (인근 공영주차장 내부)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구 무단차 통로 출입 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인전용 주차구역 있음 (인근 공영주차장 내부)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "휠체어 무료대여 가능"
+  },
+  {
    "id": "407051",
    "title": "세미원",
    "address": "경기도 양평군 양서면 양수로 93",
@@ -6218,7 +6278,7 @@
    "genrankSlug": "세미원",
    "answers": 1,
    "questions": [
-    "attractions-families-ko"
+    "educational-attractions-families-ko"
    ],
    "segments": {
     "parking": {
@@ -6248,12 +6308,8 @@
     "trail": {
      "status": "unknown",
      "text": "",
-     "mentions": 1,
-     "quote": {
-      "model": "serpapi/naver-ai-overview",
-      "question": "attractions-families-ko",
-      "text": "자연/힐링 | 세미원, 양평 두물머리 | 물과 꽃의 정원, 산책로가 잘 조성되어 있어 편안한 휴식이 가능합니다."
-     }
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -6284,9 +6340,10 @@
    "sido": "서울특별시",
    "phone": "1566-3433",
    "genrankSlug": "세빛섬",
-   "answers": 1,
+   "answers": 2,
    "questions": [
-    "travel-attractions-best-general-3"
+    "travel-attractions-best-general-3",
+    "travel-attractions-best-general-4"
    ],
    "segments": {
     "parking": {
@@ -6336,14 +6393,131 @@
    "wheelchair": ""
   },
   {
+   "id": "129735",
+   "title": "세종문화회관",
+   "address": "서울특별시 종로구 세종대로 175 (세종로)",
+   "sido": "서울특별시",
+   "phone": "02-399-1000",
+   "genrankSlug": "세종문화회관",
+   "answers": 1,
+   "questions": [
+    "entertainment-best-general-13"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음(7대,장애인표지판)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 단차가 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음(가로조작반, 버튼점자, 점자블록, 음성안내, 점멸등 설치)-대극장 좌우측과 사무국, 세종뜨락, 세종 미술관 본관, 세종홀을 연결",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인용 화장실 있음(출입문 폭 0.8m이상)(점자블록,대변기,수평수직 손잡이와 회전식 손잡이)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "있음(기저귀 교환대, 세면대)"
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음(7대,장애인표지판)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인용 화장실 있음(출입문 폭 0.8m이상)(점자블록,대변기,수평수직 손잡이와 회전식 손잡이)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "공연장은 대여불가하며 미술관에 1대 구비(미술관 이용시에만 가능)"
+  },
+  {
+   "id": "130640",
+   "title": "세화미술관",
+   "address": "서울특별시 종로구 새문안로 68 (신문로1가)",
+   "sido": "서울특별시",
+   "phone": "02-2002-7789",
+   "genrankSlug": "세화미술관",
+   "answers": 1,
+   "questions": [
+    "cultural-best-general-9"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "125707",
    "title": "속초해수욕장",
    "address": "강원특별자치도 속초시 해오름로 186",
    "sido": "강원특별자치도",
    "phone": "033-631-6055",
-   "genrankSlug": "강원-속초해수욕장",
-   "answers": 2,
+   "genrankSlug": "속초-해수욕장",
+   "answers": 5,
    "questions": [
+    "travel-attractions-best-general",
     "beaches-families-ko",
     "travel-beaches-best-general"
    ],
@@ -6378,8 +6552,8 @@
      "mentions": 1,
      "quote": {
       "model": "google/gemini-3.5-flash-lite",
-      "question": "beaches-families-ko",
-      "text": "백사장 뒤로 산책로가 잘 정비되어 있고 편의시설과 맛집이 밀집해 있어 여행하기 가장 편리한 곳 중 하나입니다."
+      "question": "travel-beaches-best-general",
+      "text": "특징: 동해안의 대표주자로, 탁 트인 푸른 바다와 곱디고운 백사장, 그리고 뒤편으로 우거진 소나무 숲이 장관입니다."
      }
     }
    },
@@ -6411,11 +6585,10 @@
    "sido": "인천광역시",
    "phone": "032-456-2860",
    "genrankSlug": "송도-센트럴파크",
-   "answers": 3,
+   "answers": 2,
    "questions": [
     "places-best-general",
-    "travel-attractions-best-general-3",
-    "sports-best-general-9"
+    "travel-attractions-best-general-3"
    ],
    "segments": {
     "parking": {
@@ -6473,7 +6646,7 @@
    "genrankSlug": "송파책박물관",
    "answers": 1,
    "questions": [
-    "cultural-best-general-8"
+    "travel-attractions-best-general-2"
    ],
    "segments": {
     "parking": {
@@ -6531,11 +6704,12 @@
    "genrankSlug": "수원화성",
    "answers": 11,
    "questions": [
-    "places-best-general",
     "places-best-general-2",
-    "attractions-families-ko",
+    "travel-attractions-best-general",
+    "travel-attractions-best-general-3",
     "cultural-landmarks-must-see-destinations-ko",
     "travel-unesco-best-general",
+    "travel-unesco-best-general-2",
     "unesco-world-heritage-sites-visit-ko"
    ],
    "segments": {
@@ -6566,8 +6740,12 @@
     "trail": {
      "status": "unknown",
      "text": "",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "travel-unesco-best-general",
+      "text": "수원 화성: 정조의 개혁 정신이 담긴 성곽으로, 성벽을 따라 걷는 산책로와 밤에 켜지는 야간 조명이 아름답습니다."
+     }
     }
    },
    "facilities": {
@@ -6600,7 +6778,7 @@
    "genrankSlug": "순천만국가정원",
    "answers": 1,
    "questions": [
-    "educational-attractions-families-ko"
+    "cultural-landmarks-must-see-destinations-ko"
    ],
    "segments": {
     "parking": {
@@ -6662,10 +6840,10 @@
    "sido": "전남광주통합특별시",
    "phone": "061-749-3114",
    "genrankSlug": "순천만-습지",
-   "answers": 2,
+   "answers": 3,
    "questions": [
-    "educational-attractions-families-ko",
-    "national-parks-wildlife-ko"
+    "travel-attractions-best-general",
+    "cultural-landmarks-must-see-destinations-ko"
    ],
    "segments": {
     "parking": {
@@ -6721,6 +6899,122 @@
    "wheelchair": "대여가능(수동휠체어 2대)"
   },
   {
+   "id": "2714222",
+   "title": "스누피가든",
+   "address": "제주특별자치도 제주시 구좌읍 금백조로 930",
+   "sido": "제주특별자치도",
+   "phone": "064-805-1118",
+   "genrankSlug": "스누피가든",
+   "answers": 1,
+   "questions": [
+    "attractions-families-ko"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함(자동문)",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "대여가능",
+   "wheelchair": "대여가능"
+  },
+  {
+   "id": "3335600",
+   "title": "스타필드 수원",
+   "address": "경기도 수원시 장안구 수성로 175 (정자동)",
+   "sido": "경기도",
+   "phone": "1833-9001",
+   "genrankSlug": "스타필드-수원",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general-2"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "자동문 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "층마다 1개씩 장애인 화장실 있음화장실 출입문은 자동문임손잡이, 등받이, 자동물내림, 비상 호출벨, 영유아 거치대",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "층마다 1개씩 장애인 화장실 있음화장실 출입문은 자동문임손잡이, 등받이, 자동물내림, 비상 호출벨, 영유아 거치대"
+    }
+   },
+   "stroller": "1층 유아차 대여 서비스 있음",
+   "wheelchair": "휠체어 대여 서비스 있음"
+  },
+  {
    "id": "1984944",
    "title": "스타필드 코엑스몰",
    "address": "서울특별시 강남구 영동대로 513 (삼성동)",
@@ -6729,7 +7023,7 @@
    "genrankSlug": "스타필드-코엑스몰",
    "answers": 2,
    "questions": [
-    "travel-attractions-best-general-4"
+    "travel-attractions-best-general-2"
    ],
    "segments": {
     "parking": {
@@ -6843,9 +7137,10 @@
    "sido": "충청남도",
    "phone": "041-330-8000",
    "genrankSlug": "스플라스-리솜",
-   "answers": 3,
+   "answers": 4,
    "questions": [
-    "entertainment-best-general-12"
+    "entertainment-best-general-12",
+    "destinations-sports-recreation-ko"
    ],
    "segments": {
     "parking": {
@@ -6857,8 +7152,12 @@
     "entrance": {
      "status": "ok",
      "text": "주출입구 무단차(시설물까지 이동하는 데 주차장으로 이동해야 함)",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "destinations-sports-recreation-ko",
+      "text": "스키보다는 따뜻한 물놀이와 힐링 위주의 레저를 선호하는 가족 단위나 커플에게 알맞으며, 서울 센트럴시티·남부터미널에서 리조트 입구까지 직행 시외버스가 운행되어 뚜벅이 여행으로도 편리합니다."
+     }
     },
     "elevator": {
      "status": "ok",
@@ -6959,7 +7258,7 @@
    "sido": "인천광역시",
    "phone": "032-764-0415",
    "genrankSlug": "인천-신포국제시장",
-   "answers": 2,
+   "answers": 1,
    "questions": [
     "shopping-best-general-4"
    ],
@@ -7011,14 +7310,305 @@
    "wheelchair": ""
   },
   {
+   "id": "2804197",
+   "title": "아르떼뮤지엄 강릉",
+   "address": "강원특별자치도 강릉시 난설헌로 131",
+   "sido": "강원특별자치도",
+   "phone": "1899-5008",
+   "genrankSlug": "아르떼뮤지엄-강릉",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general-2"
+   ],
+   "segments": {
+    "parking": {
+     "status": "unknown",
+     "text": "위치 : 지상주차장, 개수 : 4대",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "경사로 있음, 출입구에 턱이 없음, 여닫이문",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음"
+    },
+    "parking": {
+     "state": "unclear",
+     "text": "위치 : 지상주차장, 개수 : 4대"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "대여위치 : 매표소",
+   "wheelchair": "대여위치 : 매표소, 휠체어 종류 : 수동 휠체어, 개수 : 3대"
+  },
+  {
+   "id": "3410658",
+   "title": "아르떼뮤지엄 부산",
+   "address": "부산광역시 영도구 해양로247번길 29 (동삼동)",
+   "sido": "부산광역시",
+   "phone": "1899-5008",
+   "genrankSlug": "아르떼뮤지엄-부산",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general-2"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(4면)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "여닫이문",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "가족화장실 및 기저귀 교환대 있음"
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "1층에 수유실 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(4면)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "유모차 있음",
+   "wheelchair": "휠체어 대여 가능"
+  },
+  {
+   "id": "2736360",
+   "title": "아르떼뮤지엄 여수",
+   "address": "전남광주통합특별시 여수시 박람회길 1 (덕충동)",
+   "sido": "전남광주통합특별시",
+   "phone": "1899-5008",
+   "genrankSlug": "아르떼뮤지엄-여수",
+   "answers": 1,
+   "questions": [
+    "attractions-families-ko"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "대여가능(2대/매표소)",
+   "wheelchair": "대여가능(2대/매표소)"
+  },
+  {
+   "id": "2714241",
+   "title": "아르떼뮤지엄 제주",
+   "address": "제주특별자치도 제주시 애월읍 어림비로 478",
+   "sido": "제주특별자치도",
+   "phone": "1899-5008",
+   "genrankSlug": "아르떼뮤지엄-제주",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general-2"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(3대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함(수동문)",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(전시장 내부 화장실 옆)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(3대)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "대여 가능(안내데스크 문의)",
+   "wheelchair": "대여 가능(안내데스크 문의)"
+  },
+  {
+   "id": "251738",
+   "title": "아바이마을",
+   "address": "강원특별자치도 속초시 청호로 122-1",
+   "sido": "강원특별자치도",
+   "phone": "033-633-3171",
+   "genrankSlug": "아바이마을",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(2대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(2대)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "129552",
    "title": "아차산",
    "address": "서울특별시 광진구 긴고랑로 213 (중곡동)",
    "sido": "서울특별시",
    "phone": "02-450-1655",
    "genrankSlug": "아차산",
-   "answers": 9,
+   "answers": 11,
    "questions": [
+    "places-best-general",
     "mountains-hiking-ko",
     "mountain-trails-beginners-ko"
    ],
@@ -7050,11 +7640,11 @@
     "trail": {
      "status": "unknown",
      "text": "무장애 숲길 있음",
-     "mentions": 3,
+     "mentions": 4,
      "quote": {
-      "model": "anthropic/claude-haiku-5.5",
-      "question": "mountain-trails-beginners-ko",
-      "text": "아차산 (약 50분 코스): 한 블로그는 아차산역 1번 출구에서 시작해 기원정사 앞 등산로를 타고 해맞이광장까지 올라가는 루트를 가장 가벼운 코스로 소개합니다."
+      "model": "google/gemini-3.5-flash-lite",
+      "question": "mountains-hiking-ko",
+      "text": "서울/수도권: 북한산 둘레길, 인왕산, 아차산 (가볍게 오를 수 있으면서도 전망이 뛰어납니다.)"
      }
     }
    },
@@ -7144,9 +7734,10 @@
    "sido": "경기도",
    "phone": "1544-6703",
    "genrankSlug": "가평-아침고요수목원",
-   "answers": 1,
+   "answers": 4,
    "questions": [
-    "places-best-general"
+    "places-best-general",
+    "places-best-general-2"
    ],
    "segments": {
     "parking": {
@@ -7208,7 +7799,7 @@
    "sido": "경기도",
    "phone": "1833-7001",
    "genrankSlug": "아쿠아플라넷-광교",
-   "answers": 2,
+   "answers": 3,
    "questions": [
     "entertainment-best-general-13"
    ],
@@ -7266,7 +7857,7 @@
    "sido": "전남광주통합특별시",
    "phone": "1833-7001",
    "genrankSlug": "아쿠아플라넷-여수",
-   "answers": 3,
+   "answers": 4,
    "questions": [
     "entertainment-best-general-13"
    ],
@@ -7324,12 +7915,11 @@
    "sido": "경기도",
    "phone": "1833-7001",
    "genrankSlug": "아쿠아플라넷-일산",
-   "answers": 5,
+   "answers": 4,
    "questions": [
     "travel-attractions-best-general-2",
     "attractions-families-ko",
-    "entertainment-best-general-13",
-    "entertainment-best-general-14"
+    "entertainment-best-general-13"
    ],
    "segments": {
     "parking": {
@@ -7385,10 +7975,11 @@
    "sido": "제주특별자치도",
    "phone": "1833-7001",
    "genrankSlug": "아쿠아플라넷-제주",
-   "answers": 6,
+   "answers": 8,
    "questions": [
     "attractions-families-ko",
-    "entertainment-best-general-13"
+    "entertainment-best-general-13",
+    "entertainment-best-general-14"
    ],
    "segments": {
     "parking": {
@@ -7438,6 +8029,64 @@
    "wheelchair": "대여가능"
   },
   {
+   "id": "2589655",
+   "title": "아쿠아필드 고양",
+   "address": "경기도 고양시 덕양구 고양대로 1955 (동산동)",
+   "sido": "경기도",
+   "phone": "031-5173-4500",
+   "genrankSlug": "아쿠아필드-고양",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "대여 가능(1대)"
+  },
+  {
    "id": "2648177",
    "title": "아쿠아필드 하남",
    "address": "경기도 하남시 미사대로 750 (신장동)",
@@ -7446,14 +8095,18 @@
    "genrankSlug": "아쿠아필드-하남",
    "answers": 1,
    "questions": [
-    "travel-attractions-best-general-2"
+    "entertainment-best-general-12"
    ],
    "segments": {
     "parking": {
      "status": "ok",
      "text": "장애인 주차장 있음(11면)",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "entertainment-best-general-12",
+      "text": "스타필드 하남 내부에 있어 서울·수도권에서 이동과 주차(무료)가 매우 편리합니다."
+     }
     },
     "entrance": {
      "status": "unknown",
@@ -7502,11 +8155,10 @@
    "sido": "경상북도",
    "phone": "054-840-3801",
    "genrankSlug": "안동-하회마을",
-   "answers": 7,
+   "answers": 5,
    "questions": [
-    "attractions-families-ko",
-    "cultural-landmarks-must-see-destinations-ko",
-    "travel-unesco-best-general"
+    "travel-attractions-best-general",
+    "cultural-landmarks-must-see-destinations-ko"
    ],
    "segments": {
     "parking": {
@@ -7556,15 +8208,80 @@
    "wheelchair": "대여 가능(사무실에 5대, 휠체어 보관함에 3대)"
   },
   {
+   "id": "125448",
+   "title": "안면도자연휴양림",
+   "address": "충청남도 태안군 안면읍 안면대로 3195-6",
+   "sido": "충청남도",
+   "phone": "1446-5038",
+   "genrankSlug": "안면도자연휴양림",
+   "answers": 1,
+   "questions": [
+    "sports-best-general-9"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "평평함, 내부에 보행 전용로가 설치되어 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "대여가능(3대/매표소)"
+  },
+  {
    "id": "127722",
    "title": "안목해변",
    "address": "강원특별자치도 강릉시 창해로14번길 20-1",
    "sido": "강원특별자치도",
    "phone": "033-660-3887",
    "genrankSlug": "안목해변",
-   "answers": 3,
+   "answers": 5,
    "questions": [
-    "travel-attractions-best-general-4",
+    "travel-attractions-best-general",
+    "beaches-families-ko",
     "travel-beaches-best-general"
    ],
    "segments": {
@@ -7595,12 +8312,8 @@
     "sand": {
      "status": "unknown",
      "text": "",
-     "mentions": 1,
-     "quote": {
-      "model": "google/gemini-3.5-flash-lite",
-      "question": "travel-beaches-best-general",
-      "text": "특징: 동해안 최대 규모의 해수욕장으로 넓은 백사장과 시원한 소나무숲이 인상적입니다."
-     }
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -7625,18 +8338,80 @@
    "wheelchair": ""
   },
   {
+   "id": "127196",
+   "title": "안산식물원",
+   "address": "경기도 안산시 상록구 성호로 113 (이동)",
+   "sido": "경기도",
+   "phone": "031-481-3168",
+   "genrankSlug": "안산식물원",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(6대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(관리사무소와 전시관 이어진 건물)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "화장실 내 기져귀 교환대 있음"
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(6대)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(관리사무소와 전시관 이어진 건물)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "127797",
    "title": "에버랜드",
    "address": "경기도 용인시 처인구 포곡읍 에버랜드로 199",
    "sido": "경기도",
    "phone": "031-320-5000",
    "genrankSlug": "에버랜드",
-   "answers": 10,
+   "answers": 7,
    "questions": [
     "attractions-families-ko",
-    "entertainment-best-general-10",
-    "entertainment-best-general-12",
-    "entertainment-best-general-14"
+    "entertainment-best-general-10"
    ],
    "segments": {
     "parking": {
@@ -7692,9 +8467,10 @@
    "sido": "전남광주통합특별시",
    "phone": "061-664-7301",
    "genrankSlug": "여수해상케이블카",
-   "answers": 1,
+   "answers": 2,
    "questions": [
-    "travel-attractions-best-general-3"
+    "travel-attractions-best-general",
+    "attractions-families-ko"
    ],
    "segments": {
     "parking": {
@@ -7744,16 +8520,72 @@
    "wheelchair": "대여가능(매표소/2대)"
   },
   {
+   "id": "1054888",
+   "title": "여의도 둘레길(여의도 자전거도로)",
+   "address": "서울특별시 영등포구 여의동로 330",
+   "sido": "서울특별시",
+   "phone": "02-3780-0763",
+   "genrankSlug": "여의도-둘레길",
+   "answers": 2,
+   "questions": [
+    "sports-best-general-9"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 단차가 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 전용 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "1059479",
    "title": "여의도한강공원",
    "address": "서울특별시 영등포구 여의동로 330 (여의도동)",
    "sido": "서울특별시",
    "phone": "02-3780-0561",
    "genrankSlug": "여의도-한강공원",
-   "answers": 3,
+   "answers": 2,
    "questions": [
-    "places-best-general",
-    "travel-attractions-best-general",
     "sports-best-general-9"
    ],
    "segments": {
@@ -7812,7 +8644,7 @@
    "genrankSlug": "영일대-해수욕장",
    "answers": 1,
    "questions": [
-    "travel-beaches-best-general"
+    "beaches-families-ko"
    ],
    "segments": {
     "parking": {
@@ -7842,8 +8674,12 @@
     "sand": {
      "status": "unknown",
      "text": "",
-     "mentions": 0,
-     "quote": null
+     "mentions": 1,
+     "quote": {
+      "model": "serpapi/google-ai-overview",
+      "question": "beaches-families-ko",
+      "text": "영일대해수욕장: 1,750m의 고운 백사장과 완만한 수심을 갖춘 도심형 해변입니다."
+     }
     }
    },
    "facilities": {
@@ -7926,6 +8762,122 @@
    "wheelchair": ""
   },
   {
+   "id": "131878",
+   "title": "오크밸리스키장",
+   "address": "강원특별자치도 원주시 지정면 오크밸리2길 58",
+   "sido": "강원특별자치도",
+   "phone": "1332-7072",
+   "genrankSlug": "오크밸리-스키장",
+   "answers": 1,
+   "questions": [
+    "sports-best-general-7"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음 장애인주차요금 무료",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구 무단차 2m 이상의 이동통로 폭을 확보하고 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음(승강기 내부에 수평손잡이는 있으나, 낮은 높이의 조작버튼이 없어 휠체어 이용자가 사용하기 불편함)",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(80cm의 출입문, 1mx1m의 활동공간, 좌변기 측면 공간 부족으로 인해 휠체어 사용자가 이용하기 불편함)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음 장애인주차요금 무료"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(80cm의 출입문, 1mx1m의 활동공간, 좌변기 측면 공간 부족으로 인해 휠체어 사용자가 이용하기 불편함)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
+   "id": "2734950",
+   "title": "용인중앙시장",
+   "address": "경기도 용인시 처인구 금령로107번길 13 (김량장동)",
+   "sido": "경기도",
+   "phone": "031-336-1110",
+   "genrankSlug": "용인중앙시장",
+   "answers": 1,
+   "questions": [
+    "shopping-best-general-4"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(10면)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "공영주자창 내 엘레베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "미닫이 문휠체어가 충분히 들어갈 수 있는 공간대변기, 세면대 손잡이 있음유아용 보호의자 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(10면)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "미닫이 문휠체어가 충분히 들어갈 수 있는 공간대변기, 세면대 손잡이 있음유아용 보호의자 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "2372228",
    "title": "우리옛돌박물관",
    "address": "서울특별시 성북구 대사관로13길 66 (성북동)",
@@ -7982,6 +8934,64 @@
    },
    "stroller": "",
    "wheelchair": "휠체어 무료 대여(1대,안내데스크)"
+  },
+  {
+   "id": "127644",
+   "title": "울산대공원",
+   "address": "울산광역시 남구 대공원로 94 (옥동)",
+   "sido": "울산광역시",
+   "phone": "052-271-8816",
+   "genrankSlug": "울산대공원",
+   "answers": 1,
+   "questions": [
+    "entertainment-best-general-14"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인전용 주차구역 있음장애인주차요금 50% 할인(1시간 무료)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구 무단차원활한 이동 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(공원 내부)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인전용 주차구역 있음장애인주차요금 50% 할인(1시간 무료)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 전용 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "휠체어 대여 가능함(도움안내실)"
   },
   {
    "id": "2002486",
@@ -8042,73 +9052,16 @@
    "wheelchair": "휠체어 대여 가능(6대/남문 쪽 청경실)"
   },
   {
-   "id": "2714724",
-   "title": "울진아쿠아리움",
-   "address": "경상북도 울진군 근남면 왕피천공원길 1",
-   "sido": "경상북도",
-   "phone": "054-789-5530",
-   "genrankSlug": "울진-아쿠아리움",
-   "answers": 1,
-   "questions": [
-    "entertainment-best-general-13"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(울산왕피천공원주차장 6대)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함(수동문)",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(울산왕피천공원주차장 6대)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
    "id": "558819",
    "title": "웅진플레이도시",
    "address": "경기도 부천시 원미구 조마루로 2 (상동)",
    "sido": "경기도",
    "phone": "1577-5773",
    "genrankSlug": "웅진플레이도시",
-   "answers": 2,
+   "answers": 4,
    "questions": [
-    "entertainment-best-general-12"
+    "entertainment-best-general-12",
+    "destinations-sports-recreation-ko"
    ],
    "segments": {
     "parking": {
@@ -8164,9 +9117,8 @@
    "sido": "강원특별자치도",
    "phone": "033-463-0044",
    "genrankSlug": "강원-인제-원대리-자작나무-숲",
-   "answers": 2,
+   "answers": 1,
    "questions": [
-    "attractions-families-ko",
     "hiking-destinations-breathtaking-ko"
    ],
    "segments": {
@@ -8281,132 +9233,17 @@
    "wheelchair": ""
   },
   {
-   "id": "130330",
-   "title": "원주시역사박물관",
-   "address": "강원특별자치도 원주시 봉산로 134 (봉산동)",
-   "sido": "강원특별자치도",
-   "phone": "033-737-4371",
-   "genrankSlug": "원주시역사박물관",
-   "answers": 1,
-   "questions": [
-    "places-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음(2대,장애인표지판)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함(수동문,경사로표시)",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "장애인용 엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 전용 화장실 있음(1,2,3층)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음(2대,장애인표지판)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 전용 화장실 있음(1,2,3층)"
-    }
-   },
-   "stroller": "대여가능",
-   "wheelchair": "대여가능(2대/1층)"
-  },
-  {
-   "id": "988449",
-   "title": "월영교",
-   "address": "경상북도 안동시 상아동 569",
-   "sido": "경상북도",
-   "phone": "054-821-0649",
-   "genrankSlug": "월영교",
-   "answers": 2,
-   "questions": [
-    "travel-attractions-best-general-4",
-    "cultural-landmarks-must-see-destinations-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": "대여가능(수동휠체어 2대)"
-  },
-  {
    "id": "2603509",
    "title": "월정교",
    "address": "경상북도 경주시 교동 274",
    "sido": "경상북도",
    "phone": "054-772-9289",
    "genrankSlug": "월정교",
-   "answers": 1,
+   "answers": 3,
    "questions": [
-    "travel-attractions-best-general-3"
+    "travel-best-general",
+    "travel-attractions-best-general-3",
+    "attractions-families-ko"
    ],
    "segments": {
     "parking": {
@@ -8456,64 +9293,6 @@
    "wheelchair": ""
   },
   {
-   "id": "2514045",
-   "title": "윤봉길의사기념관",
-   "address": "충청남도 예산군 덕산면 덕산온천로 183-5",
-   "sido": "충청남도",
-   "phone": "041-339-8238",
-   "genrankSlug": "윤봉길의사기념관",
-   "answers": 1,
-   "questions": [
-    "cultural-landmarks-must-see-destinations-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(6대)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(6대)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": "대여 가능(1대)"
-  },
-  {
    "id": "128767",
    "title": "을왕리해수욕장",
    "address": "인천광역시 영종구 용유서로302번길 16-15 (을왕동)",
@@ -8522,7 +9301,6 @@
    "genrankSlug": "인천-을왕리해수욕장",
    "answers": 4,
    "questions": [
-    "attractions-families-ko",
     "beaches-families-ko",
     "travel-beaches-best-general"
    ],
@@ -8554,11 +9332,11 @@
     "sand": {
      "status": "unknown",
      "text": "",
-     "mentions": 2,
+     "mentions": 1,
      "quote": {
-      "model": "anthropic/claude-haiku-5.5",
-      "question": "attractions-families-ko",
-      "text": "백사장 길이 약 700m, 평균 수심 1.5m로 아이와 함께 물놀이하기에 크게 위험하지 않은 편이라고 소개되어 있어요."
+      "model": "serpapi/naver-ai-overview",
+      "question": "beaches-families-ko",
+      "text": "을왕리 해수욕장 | 인천공항 근처에 위치, 모래 해변 | 서울 근교에서 편리하게 방문하고 싶은 가족"
      }
     }
    },
@@ -8590,7 +9368,7 @@
    "sido": "대구광역시",
    "phone": "070-7549-8112",
    "genrankSlug": "대구-이월드",
-   "answers": 4,
+   "answers": 3,
    "questions": [
     "entertainment-best-general-10"
    ],
@@ -8640,64 +9418,6 @@
    },
    "stroller": "대여가능(신분증 지참)",
    "wheelchair": "대여가능(신분증 지참)"
-  },
-  {
-   "id": "590097",
-   "title": "이응노 미술관",
-   "address": "대전광역시 서구 둔산대로 157 (만년동)",
-   "sido": "대전광역시",
-   "phone": "1490-9801",
-   "genrankSlug": "대전-이응노-미술관",
-   "answers": 1,
-   "questions": [
-    "cultural-best-general-9"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함(수동문)",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "대여가능(4대)",
-   "wheelchair": "대여가능(사전문의)"
   },
   {
    "id": "126448",
@@ -8771,11 +9491,9 @@
    "sido": "서울특별시",
    "phone": "02-737-7890",
    "genrankSlug": "인사동",
-   "answers": 4,
+   "answers": 1,
    "questions": [
-    "travel-attractions-best-general-4",
-    "cultural-landmarks-must-see-destinations-ko",
-    "shopping-districts-popular-visitors-ko"
+    "cultural-landmarks-must-see-destinations-ko"
    ],
    "segments": {
     "parking": {
@@ -8883,20 +9601,20 @@
    "wheelchair": "대여가능"
   },
   {
-   "id": "1437418",
-   "title": "자라섬",
-   "address": "경기도 가평군 가평읍 자라섬로 60",
-   "sido": "경기도",
-   "phone": "031-8078-8028",
-   "genrankSlug": "자라섬",
+   "id": "130950",
+   "title": "인천어린이박물관",
+   "address": "인천광역시 미추홀구 매소홀로 618 문학경기장",
+   "sido": "인천광역시",
+   "phone": "032-432-5600",
+   "genrankSlug": "인천어린이박물관",
    "answers": 1,
    "questions": [
-    "travel-best-general"
+    "cultural-best-general-8"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 전용 주차구역 있음",
+     "text": "장애인 전용 주차구역 있음(N구역)",
      "mentions": 0,
      "quote": null
     },
@@ -8914,13 +9632,7 @@
     },
     "restroom": {
      "status": "ok",
-     "text": "장애인 전용 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
+     "text": "장애인 전용 화장실 있음(N구역 양쪽)",
      "mentions": 0,
      "quote": null
     }
@@ -8936,11 +9648,255 @@
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 전용 주차구역 있음"
+     "text": "장애인 전용 주차구역 있음(N구역)"
     },
     "restroom": {
      "state": "yes",
-     "text": "장애인 전용 화장실 있음"
+     "text": "장애인 전용 화장실 있음(N구역 양쪽)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
+   "id": "127197",
+   "title": "일산호수공원",
+   "address": "경기도 고양시 일산동구 호수로 595 (장항동)",
+   "sido": "경기도",
+   "phone": "031-8075-4347",
+   "genrankSlug": "일산-호수공원",
+   "answers": 1,
+   "questions": [
+    "sports-best-general-9"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(제2주차장,장애인표지판)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(호반화장실)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(제2주차장,장애인표지판)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(호반화장실)"
+    }
+   },
+   "stroller": "유모차 3대 보유",
+   "wheelchair": "휠체어 8대 보유"
+  },
+  {
+   "id": "3076051",
+   "title": "일월수목원",
+   "address": "경기도 수원시 장안구 일월로 61 (천천동)",
+   "sido": "경기도",
+   "phone": "031-369-2380",
+   "genrankSlug": "일월수목원",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음(5대)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "수목원 내 단차가 거의 없고, 폭이 넓게 조성되어 있어 휠체어 접근 용이",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(방문자센터 1층, 전시온실/남녀구분, 자동문버튼, 영유아거치대, 대변기손잡이, 세면대손잡이)",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "수유실 있음(방문자센터 1층/기저귀 교환대, 아기의자, 전자레인지, 정수기 있음)"
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(방문자센터 1층/기저귀 교환대, 아기의자, 전자레인지, 정수기 있음)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음(5대)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(방문자센터 1층, 전시온실/남녀구분, 자동문버튼, 영유아거치대, 대변기손잡이, 세면대손잡이)"
+    }
+   },
+   "stroller": "유아차 대여 가능(10대)",
+   "wheelchair": "휠체어 대여 가능(10대)"
+  },
+  {
+   "id": "2718832",
+   "title": "임실치즈테마파크",
+   "address": "전북특별자치도 임실군 성수면 도인2길 50",
+   "sido": "전북특별자치도",
+   "phone": "063-643-2300",
+   "genrankSlug": "임실치즈테마파크",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(푸드코트 옆)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "none",
+     "text": ""
+    }
+   },
+   "stroller": "대여 가능",
+   "wheelchair": "대여 가능"
+  },
+  {
+   "id": "129438",
+   "title": "장태산자연휴양림",
+   "address": "대전광역시 서구 장안로 461",
+   "sido": "대전광역시",
+   "phone": "042-270-7885",
+   "genrankSlug": "장태산-자연휴양림",
+   "answers": 1,
+   "questions": [
+    "travel-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음(휴양관주차장에 3면, 2주차장에 2면, 5주차장에 5면)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "무장애 공간이 있으며 무장애 목재 데크가 있는 구간에는 연속손잡이가 설치되어 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "trail": {
+     "status": "unknown",
+     "text": "무장애 공간이 있으며 무장애 목재 데크가 있는 구간에는 연속손잡이가 설치되어 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음(휴양관주차장에 3면, 2주차장에 2면, 5주차장에 5면)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실있음"
     }
    },
    "stroller": "",
@@ -8953,12 +9909,10 @@
    "sido": "전북특별자치도",
    "phone": "063-282-1330",
    "genrankSlug": "전주-한옥마을",
-   "answers": 10,
+   "answers": 12,
    "questions": [
     "places-best-general",
-    "places-best-general-2",
     "travel-attractions-best-general",
-    "travel-attractions-best-general-4",
     "attractions-families-ko",
     "cultural-landmarks-must-see-destinations-ko"
    ],
@@ -9016,9 +9970,10 @@
    "sido": "서울특별시",
    "phone": "02-709-3114",
    "genrankSlug": "전쟁기념관",
-   "answers": 1,
+   "answers": 3,
    "questions": [
-    "cultural-best-general-8"
+    "cultural-best-general-8",
+    "entertainment-best-general-13"
    ],
    "segments": {
     "parking": {
@@ -9074,9 +10029,11 @@
    "sido": "전북특별자치도",
    "phone": "063-281-2788",
    "genrankSlug": "전주-경기전",
-   "answers": 1,
+   "answers": 3,
    "questions": [
-    "cultural-landmarks-must-see-destinations-ko"
+    "places-best-general",
+    "travel-attractions-best-general",
+    "attractions-families-ko"
    ],
    "segments": {
     "parking": {
@@ -9126,132 +10083,15 @@
    "wheelchair": "대여 가능(2대/경기전 여행자라운지)"
   },
   {
-   "id": "132326",
-   "title": "전주 남부시장",
-   "address": "전북특별자치도 전주시 완산구 풍남문1길 19-3",
-   "sido": "전북특별자치도",
-   "phone": "063-284-1344",
-   "genrankSlug": "전주-남부시장",
-   "answers": 1,
-   "questions": [
-    "shopping-best-general-4"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
-   "id": "2015800",
-   "title": "정동전망대",
-   "address": "서울특별시 중구 덕수궁길 15 (서소문동)",
-   "sido": "서울특별시",
-   "phone": "",
-   "genrankSlug": "정동전망대",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general-3"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음(서울시청 민원인주차장)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 전용 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음(서울시청 민원인주차장)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 전용 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
-   "id": "3545967",
-   "title": "정동진",
-   "address": "강원특별자치도 강릉시 강동면 정동역길 17",
+   "id": "2494745",
+   "title": "정동심곡 바다부채길",
+   "address": "강원특별자치도 강릉시 강동면 심곡리",
    "sido": "강원특별자치도",
-   "phone": "033-640-4536",
-   "genrankSlug": "정동진",
-   "answers": 2,
+   "phone": "033-641-9445",
+   "genrankSlug": "정동심곡-바다부채길",
+   "answers": 1,
    "questions": [
-    "travel-beaches-best-general",
-    "travel-beaches-best-general-2"
+    "travel-attractions-best-general"
    ],
    "segments": {
     "parking": {
@@ -9262,7 +10102,7 @@
     },
     "entrance": {
      "status": "ok",
-     "text": "출입구에 턱이 없음, 자동문",
+     "text": "경사로 있음",
      "mentions": 0,
      "quote": null
     },
@@ -9277,12 +10117,6 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
-    },
-    "sand": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
     }
    },
    "facilities": {
@@ -9291,8 +10125,8 @@
      "text": ""
     },
     "nursing": {
-     "state": "yes",
-     "text": "수유실 있음"
+     "state": "none",
+     "text": ""
     },
     "parking": {
      "state": "unclear",
@@ -9307,13 +10141,71 @@
    "wheelchair": ""
   },
   {
+   "id": "126806",
+   "title": "정약용유적지(남양주)",
+   "address": "경기도 남양주시 조안면 다산로747번길 11",
+   "sido": "경기도",
+   "phone": "031-590-4242",
+   "genrankSlug": "정약용유적지",
+   "answers": 1,
+   "questions": [
+    "places-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구 경사로설치됨",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인전용 화장실 있음(출입문이 주름문(자바라)으로 되어 있음)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인전용 주차구역 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인전용 화장실 있음(출입문이 주름문(자바라)으로 되어 있음)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "수동휠체어 3대 무료 대여 가능함(입구 관리사무소)"
+  },
+  {
    "id": "125503",
    "title": "제부도",
    "address": "경기도 화성시 만세구 서신면 해안길 421-12",
    "sido": "경기도",
    "phone": "031-355-3924",
    "genrankSlug": "제부도",
-   "answers": 3,
+   "answers": 1,
    "questions": [
     "travel-islands-best-general"
    ],
@@ -9371,255 +10263,16 @@
    "wheelchair": ""
   },
   {
-   "id": "1607565",
-   "title": "제이드가든",
-   "address": "강원특별자치도 춘천시 남산면 햇골길 80",
-   "sido": "강원특별자치도",
-   "phone": "033-260-8300",
-   "genrankSlug": "제이드가든",
-   "answers": 1,
-   "questions": [
-    "places-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 2칸 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "blocked",
-     "text": "대부분 무단차로 접근 가능하나 일부구간은 불가",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 2칸 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "대여가능(2,000원/36개월 미만/매표소/신분증보관)",
-   "wheelchair": "대여가능(3대/매표소/신분증보관/무료대여)"
-  },
-  {
-   "id": "130474",
-   "title": "제주민속촌",
-   "address": "제주특별자치도 서귀포시 표선면 민속해안로 631-34",
-   "sido": "제주특별자치도",
-   "phone": "1457-4502",
-   "genrankSlug": "제주민속촌",
-   "answers": 1,
-   "questions": [
-    "attractions-families-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 4칸 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 4칸 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "대여가능",
-   "wheelchair": "대여가능(10대 이내/정문 왼쪽에서 무료대여)"
-  },
-  {
-   "id": "128144",
-   "title": "조계사(서울)",
-   "address": "서울특별시 종로구 우정국로 55 (견지동)",
-   "sido": "서울특별시",
-   "phone": "02-768-8600",
-   "genrankSlug": "서울-조계사",
-   "answers": 1,
-   "questions": [
-    "cultural-landmarks-must-see-destinations-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 1칸 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 설치되어 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "불교중앙박물관,불교역사문화기념관 엘리베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 1칸 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
-   "id": "130742",
-   "title": "조명박물관",
-   "address": "경기도 양주시 광적면 광적로 235-48",
-   "sido": "경기도",
-   "phone": "070-7780-8911",
-   "genrankSlug": "조명박물관",
-   "answers": 1,
-   "questions": [
-    "cultural-best-general-8"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘레베이터 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 전용 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 전용 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
    "id": "126510",
    "title": "종묘",
    "address": "서울특별시 종로구 종로 157 (훈정동)",
    "sido": "서울특별시",
    "phone": "02-765-0195",
    "genrankSlug": "종묘",
-   "answers": 4,
+   "answers": 5,
    "questions": [
-    "places-best-general",
-    "educational-attractions-families-ko",
-    "travel-unesco-best-general"
+    "travel-unesco-best-general",
+    "unesco-world-heritage-sites-visit-ko"
    ],
    "segments": {
     "parking": {
@@ -9675,7 +10328,7 @@
    "sido": "경상북도",
    "phone": "1387-3776",
    "genrankSlug": "죽도시장",
-   "answers": 1,
+   "answers": 2,
    "questions": [
     "shopping-best-general-4"
    ],
@@ -9727,32 +10380,32 @@
    "wheelchair": ""
   },
   {
-   "id": "126833",
-   "title": "진주성",
-   "address": "경상남도 진주시 남강로 626",
-   "sido": "경상남도",
-   "phone": "055-749-5171",
-   "genrankSlug": "진주성",
+   "id": "2609320",
+   "title": "지혜의 숲",
+   "address": "경기도 파주시 회동길 145 (문발동)",
+   "sido": "경기도",
+   "phone": "1335-0144",
+   "genrankSlug": "지혜의-숲",
    "answers": 1,
    "questions": [
-    "travel-attractions-best-general-3"
+    "places-best-general"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 주차장 있음(주차요금 50% 할인)",
+     "text": "장애인 주차장 있음(2대)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
-     "status": "unknown",
-     "text": "",
+     "status": "ok",
+     "text": "엘리베이터 있음",
      "mentions": 0,
      "quote": null
     },
@@ -9765,8 +10418,8 @@
    },
    "facilities": {
     "diaper": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "화장실 내 기저귀 교환대 있음"
     },
     "nursing": {
      "state": "none",
@@ -9774,106 +10427,37 @@
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 주차장 있음(주차요금 50% 할인)"
+     "text": "장애인 주차장 있음(2대)"
     },
     "restroom": {
      "state": "yes",
      "text": "장애인 화장실 있음"
     }
    },
-   "stroller": "매표소에서 유모차 3대 대여 가능함",
-   "wheelchair": "매표소에서 휠체어 3대 대여가능"
-  },
-  {
-   "id": "126096",
-   "title": "진하해수욕장",
-   "address": "울산광역시 울주군 서생면 진하해변길 77",
-   "sido": "울산광역시",
-   "phone": "052-237-3471",
-   "genrankSlug": "진하-해수욕장",
-   "answers": 2,
-   "questions": [
-    "beaches-families-ko",
-    "travel-beaches-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 1,
-     "quote": {
-      "model": "serpapi/google-ai-overview",
-      "question": "beaches-families-ko",
-      "text": "진하해수욕장: 여름 개장 기간 동안 주차장, 파라솔, 튜브, 구명조끼, 샤워장, 어린이 물놀이장까지 무료로 제공되어 가족 단위 가성비가 가장 뛰어납니다."
-     }
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음(명선교 양편)",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(명선교 아래 화장실)",
-     "mentions": 0,
-     "quote": null
-    },
-    "sand": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(명선교 아래 화장실)"
-    }
-   },
    "stroller": "",
    "wheelchair": ""
   },
   {
-   "id": "128585",
-   "title": "창녕 교동과 송현동 고분군",
-   "address": "경상남도 창녕군 창녕읍 창밀로 34",
-   "sido": "경상남도",
-   "phone": "055-530-1471",
-   "genrankSlug": "창녕-교동과-송현동-고분군",
+   "id": "126511",
+   "title": "창경궁",
+   "address": "서울특별시 종로구 창경궁로 185 (와룡동)",
+   "sido": "서울특별시",
+   "phone": "02-762-4868",
+   "genrankSlug": "창경궁",
    "answers": 1,
    "questions": [
-    "travel-unesco-best-general"
+    "educational-attractions-families-ko"
    ],
    "segments": {
     "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 주차 가능 : 1대(창녕박물관 아래), 2대(창녕박물관 안쪽)주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음관광지 주출입구와의 거리 : 약 100m",
+     "status": "unknown",
+     "text": "주차장이 공사 중(2027년까지)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
-     "status": "unknown",
-     "text": "경사로 설치되어 있으나, 고분 사잇길 출입통로 폭 매우 협소.",
+     "status": "ok",
+     "text": "주출입구 무단차관람동선 내 전각 입구마다 경사로 설치되어 있음",
      "mentions": 0,
      "quote": null
     },
@@ -9885,27 +10469,143 @@
     },
     "restroom": {
      "status": "ok",
-     "text": "장애인 화장실 위치 : 창녕박물관 내부",
+     "text": "남·녀 장애인 화장실 있음(홍화문 좌측과 관천대 뒷편, 대온실 뒷편)남녀공용 장애인 화장실 있음(관리사무소 우측)",
      "mentions": 0,
      "quote": null
     }
    },
    "facilities": {
     "diaper": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "수유실 있음(홍화문 우측, 평소에 잠겨 있어서 이용시 안내소에 요청해야 함)기저귀 교환대, 아기침대, 소파 등이 구비되어 있음 / 기저귀교환대 있음(수유실과 홍화문, 관천대, 대온실 옆 여자 화장실 내부)"
     },
     "nursing": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "수유실 있음(홍화문 우측, 평소에 잠겨 있어서 이용시 안내소에 요청해야 함)기저귀 교환대, 아기침대, 소파 등이 구비되어 있음 / 기저귀교환대 있음(수유실과 홍화문, 관천대, 대온실 옆 여자 화장실 내부)"
     },
     "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 주차 가능 : 1대(창녕박물관 아래), 2대(창녕박물관 안쪽)주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음관광지 주출입구와의 거리 : 약 100m"
+     "state": "unclear",
+     "text": "주차장이 공사 중(2027년까지)"
     },
     "restroom": {
      "state": "yes",
-     "text": "장애인 화장실 위치 : 창녕박물관 내부"
+     "text": "남·녀 장애인 화장실 있음(홍화문 좌측과 관천대 뒷편, 대온실 뒷편)남녀공용 장애인 화장실 있음(관리사무소 우측)"
+    }
+   },
+   "stroller": "유모차 대여 가능함(4대, 홍화문 좌측 안내부스)",
+   "wheelchair": "휠체어 대여 가능함(안내부스, 3대)"
+  },
+  {
+   "id": "127642",
+   "title": "창덕궁과 후원",
+   "address": "서울특별시 종로구 율곡로 99 (와룡동)",
+   "sido": "서울특별시",
+   "phone": "02-3668-2300",
+   "genrankSlug": "창덕궁과-후원",
+   "answers": 1,
+   "questions": [
+    "travel-unesco-best-general-2"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인전용 주차구역 있음(돈화문 좌측, 2개)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주출입구 무단차관람동선 내 전각마다 경사로가 설치되어 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음(돈화문, 낙선재, 부용정 옆)3개소 모두 긴급통보장치가 설치되어 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "기저귀교환대 있음(수유실과 돈화문 옆 여자화장실, 낙선재 화장실 내부)"
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(낙선재 맞은편 화장실)기저기교환대와 세면대, 전자레인지, 정수기, 소파 구비되어 있음 / 기저귀교환대 있음(수유실과 돈화문 옆 여자화장실, 낙선재 화장실 내부)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인전용 주차구역 있음(돈화문 좌측, 2개)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음(돈화문, 낙선재, 부용정 옆)3개소 모두 긴급통보장치가 설치되어 있음"
+    }
+   },
+   "stroller": "유모차 대여 가능함(10대, 돈화문 좌측 안내부스)",
+   "wheelchair": "휠체어 대여 가능함(안내부스, 6대)"
+  },
+  {
+   "id": "1904774",
+   "title": "창원과학체험관",
+   "address": "경상남도 창원시 성산구 충혼로72번길 16 (중앙동)",
+   "sido": "경상남도",
+   "phone": "055-267-2676",
+   "genrankSlug": "창원과학체험관",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general-4"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인전용주차구역 있음 (4개)",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "경사로를 이용하여 휠체어로 건물진입 가능",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인전용화장실 있음 (1층)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "yes",
+     "text": "기저귀교환대 있음"
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음 (2층 전시장에 위치)"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인전용주차구역 있음 (4개)"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인전용화장실 있음 (1층)"
     }
    },
    "stroller": "",
@@ -9918,10 +10618,12 @@
    "sido": "서울특별시",
    "phone": "02-2290-6114",
    "genrankSlug": "청계천",
-   "answers": 3,
+   "answers": 4,
    "questions": [
-    "places-best-general-2",
-    "travel-attractions-best-general-4"
+    "travel-best-general",
+    "travel-attractions-best-general-3",
+    "travel-attractions-best-general-4",
+    "sports-best-general-9"
    ],
    "segments": {
     "parking": {
@@ -9971,78 +10673,20 @@
    "wheelchair": ""
   },
   {
-   "id": "129602",
-   "title": "청사포",
-   "address": "부산광역시 해운대구 중동",
-   "sido": "부산광역시",
-   "phone": "051-749-4000",
-   "genrankSlug": "부산-청사포",
-   "answers": 1,
-   "questions": [
-    "places-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
-   "id": "753414",
-   "title": "청주동물원",
-   "address": "충청북도 청주시 상당구 명암로 224 (명암동)",
+   "id": "2606296",
+   "title": "청풍호반케이블카",
+   "address": "충청북도 제천시 청풍면 문화재길 166",
    "sido": "충청북도",
-   "phone": "043-201-4880",
-   "genrankSlug": "청주동물원",
+   "phone": "043-643-7301",
+   "genrankSlug": "제천-청풍호반-케이블카",
    "answers": 1,
    "questions": [
-    "entertainment-best-general-14"
+    "attractions-families-ko"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 전용 주차구역 있음",
+     "text": "장애인 주차장 있음",
      "mentions": 0,
      "quote": null
     },
@@ -10053,66 +10697,8 @@
      "quote": null
     },
     "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
      "status": "ok",
-     "text": "장애인 전용 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실있음(기후변화체험교육관, 청주동물원 매점)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 전용 화장실 있음"
-    }
-   },
-   "stroller": "대여가능(기후변화체험교육관)",
-   "wheelchair": "대여 가능(4대/방문자센터)"
-  },
-  {
-   "id": "126217",
-   "title": "촉석루",
-   "address": "경상남도 진주시 남강로 626",
-   "sido": "경상남도",
-   "phone": "055-749-5171",
-   "genrankSlug": "촉석루",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general-3"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용주차구역 1개 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "출입구 경사로 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
+     "text": "엘리베이터 있음",
      "mentions": 0,
      "quote": null
     },
@@ -10129,66 +10715,8 @@
      "text": ""
     },
     "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
      "state": "yes",
-     "text": "장애인 전용주차구역 1개 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "유모차 3대 무료대여 가능함",
-   "wheelchair": "진주성 매표소에서 휠체어 3대 대여 가능함(무료)"
-  },
-  {
-   "id": "2519182",
-   "title": "춘향테마파크",
-   "address": "전북특별자치도 남원시 양림길 14-9 (어현동)",
-   "sido": "전북특별자치도",
-   "phone": "063-620-5799",
-   "genrankSlug": "춘향테마파크",
-   "answers": 1,
-   "questions": [
-    "cultural-landmarks-must-see-destinations-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함(보조출입구, 매표소문의)",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
+     "text": "수유실 있음(하부 2층)"
     },
     "parking": {
      "state": "yes",
@@ -10200,35 +10728,35 @@
     }
    },
    "stroller": "",
-   "wheelchair": ""
+   "wheelchair": "대여가능"
   },
   {
-   "id": "741109",
-   "title": "카멜리아힐",
-   "address": "제주특별자치도 서귀포시 안덕면 병악로 166",
-   "sido": "제주특별자치도",
-   "phone": "064-759-0088",
-   "genrankSlug": "카멜리아힐",
+   "id": "2814588",
+   "title": "춘천 삼악산 호수케이블카",
+   "address": "강원특별자치도 춘천시 스포츠타운길 245",
+   "sido": "강원특별자치도",
+   "phone": "1588-4888",
+   "genrankSlug": "춘천-삼악산-호수케이블카",
    "answers": 1,
    "questions": [
-    "travel-attractions-best-general"
+    "attractions-families-ko"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 주차장 있음",
+     "text": "장애인 주차장 있음(8대)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함(자동문)",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
-     "status": "unknown",
-     "text": "",
+     "status": "ok",
+     "text": "휠체어 리프트있음(B1층 삼악산 산책길, 1층 삼악산 정차장)엘리베이터 있음(1층)",
      "mentions": 0,
      "quote": null
     },
@@ -10237,18 +10765,12 @@
      "text": "장애인 화장실 있음",
      "mentions": 0,
      "quote": null
-    },
-    "trail": {
-     "status": "ok",
-     "text": "출입구까지 턱이 없어 휠체어 접근 가능함(산책로 내 포토존 제외한 길 휠체어 이동 용이)",
-     "mentions": 0,
-     "quote": null
     }
    },
    "facilities": {
     "diaper": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "화장실 내 기저귀 교환대 있음"
     },
     "nursing": {
      "state": "yes",
@@ -10256,15 +10778,15 @@
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 주차장 있음"
+     "text": "장애인 주차장 있음(8대)"
     },
     "restroom": {
      "state": "yes",
      "text": "장애인 화장실 있음"
     }
    },
-   "stroller": "대여가능",
-   "wheelchair": "대여가능"
+   "stroller": "",
+   "wheelchair": "대여 가능(4대/1층 매표소)"
   },
   {
    "id": "127889",
@@ -10273,11 +10795,9 @@
    "sido": "경기도",
    "phone": "031-320-5000",
    "genrankSlug": "캐리비안베이",
-   "answers": 7,
+   "answers": 5,
    "questions": [
-    "attractions-families-ko",
-    "entertainment-best-general-12",
-    "places-water-sports-ko"
+    "entertainment-best-general-12"
    ],
    "segments": {
     "parking": {
@@ -10333,7 +10853,7 @@
    "sido": "서울특별시",
    "phone": "02-6000-0114",
    "genrankSlug": "코엑스-쇼핑몰",
-   "answers": 2,
+   "answers": 1,
    "questions": [
     "travel-attractions-best-general-2"
    ],
@@ -10391,14 +10911,12 @@
    "sido": "서울특별시",
    "phone": "02-700-7200",
    "genrankSlug": "코엑스-아쿠아리움",
-   "answers": 14,
+   "answers": 13,
    "questions": [
     "places-best-general",
     "places-best-general-2",
     "travel-attractions-best-general-2",
-    "travel-attractions-best-general-4",
-    "entertainment-best-general-13",
-    "entertainment-best-general-14"
+    "entertainment-best-general-13"
    ],
    "segments": {
     "parking": {
@@ -10448,15 +10966,72 @@
    "wheelchair": "대여 가능(3대/코엑스몰 메가박스 옆)"
   },
   {
+   "id": "533874",
+   "title": "통영케이블카",
+   "address": "경상남도 통영시 발개로 205 (도남동)",
+   "sido": "경상남도",
+   "phone": "1544-3303",
+   "genrankSlug": "통영-케이블카",
+   "answers": 1,
+   "questions": [
+    "travel-attractions-best-general"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 주차장 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "ok",
+     "text": "주 출입구는 경사로가 있어 휠체어 접근 가능함",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음(전망대 상하층 이동 가능)",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 화장실 있음",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "none",
+     "text": ""
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 주차장 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 화장실 있음"
+    }
+   },
+   "stroller": "",
+   "wheelchair": "대여 가능"
+  },
+  {
    "id": "1590323",
    "title": "통인시장",
    "address": "서울특별시 종로구 자하문로15길 18 (통인동)",
    "sido": "서울특별시",
    "phone": "1378-0940",
    "genrankSlug": "통인시장",
-   "answers": 5,
+   "answers": 4,
    "questions": [
-    "travel-attractions-best-general-4",
     "shopping-best-general-4"
    ],
    "segments": {
@@ -10573,7 +11148,7 @@
    "genrankSlug": "산정호수",
    "answers": 1,
    "questions": [
-    "places-best-general"
+    "travel-best-general"
    ],
    "segments": {
     "parking": {
@@ -10629,6 +11204,64 @@
    "wheelchair": "대여가능(2대)"
   },
   {
+   "id": "2032127",
+   "title": "포천 어메이징파크",
+   "address": "경기도 포천시 신북면 탑신로 860",
+   "sido": "경기도",
+   "phone": "031-532-1881",
+   "genrankSlug": "어메이징파크",
+   "answers": 1,
+   "questions": [
+    "attractions-families-ko"
+   ],
+   "segments": {
+    "parking": {
+     "status": "ok",
+     "text": "장애인 전용 주차구역 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "entrance": {
+     "status": "unknown",
+     "text": "",
+     "mentions": 0,
+     "quote": null
+    },
+    "elevator": {
+     "status": "ok",
+     "text": "엘리베이터 있음",
+     "mentions": 0,
+     "quote": null
+    },
+    "restroom": {
+     "status": "ok",
+     "text": "장애인 전용 화장실 있음(층마다)",
+     "mentions": 0,
+     "quote": null
+    }
+   },
+   "facilities": {
+    "diaper": {
+     "state": "none",
+     "text": ""
+    },
+    "nursing": {
+     "state": "yes",
+     "text": "수유실 있음(본관 지하1층"
+    },
+    "parking": {
+     "state": "yes",
+     "text": "장애인 전용 주차구역 있음"
+    },
+    "restroom": {
+     "state": "yes",
+     "text": "장애인 전용 화장실 있음(층마다)"
+    }
+   },
+   "stroller": "",
+   "wheelchair": ""
+  },
+  {
    "id": "2464201",
    "title": "포천아트밸리 (한탄강 유네스코 세계지질공원)",
    "address": "경기도 포천시 신북면 아트밸리로 234",
@@ -10637,7 +11270,7 @@
    "genrankSlug": "포천아트밸리",
    "answers": 1,
    "questions": [
-    "places-best-general"
+    "travel-best-general"
    ],
    "segments": {
     "parking": {
@@ -10687,20 +11320,20 @@
    "wheelchair": "대여가능(2대)"
   },
   {
-   "id": "2612863",
-   "title": "하멜등대",
-   "address": "전남광주통합특별시 여수시 종화동 458-7",
-   "sido": "전남광주통합특별시",
-   "phone": "061-659-5706",
-   "genrankSlug": "하멜등대",
+   "id": "2654607",
+   "title": "하늘공원",
+   "address": "서울특별시 마포구 하늘공원로 95",
+   "sido": "서울특별시",
+   "phone": "02-300-5500",
+   "genrankSlug": "하늘공원",
    "answers": 1,
    "questions": [
-    "travel-attractions-best-general-3"
+    "places-best-general"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 주차장 있음(2대/하멜전시관 앞)",
+     "text": "장애인 주차장 있음",
      "mentions": 0,
      "quote": null
     },
@@ -10734,7 +11367,7 @@
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 주차장 있음(2대/하멜전시관 앞)"
+     "text": "장애인 주차장 있음"
     },
     "restroom": {
      "state": "yes",
@@ -10751,9 +11384,8 @@
    "sido": "서울특별시",
    "phone": "02-729-9497",
    "genrankSlug": "하이커-그라운드",
-   "answers": 2,
+   "answers": 1,
    "questions": [
-    "travel-attractions-best-general-2",
     "travel-attractions-best-general-4"
    ],
    "segments": {
@@ -10809,7 +11441,7 @@
    "address": "강원특별자치도 양양군 현북면 하조대해안길 35",
    "sido": "강원특별자치도",
    "phone": "033-672-5647",
-   "genrankSlug": "하조대해수욕장",
+   "genrankSlug": "하조대-해변",
    "answers": 1,
    "questions": [
     "beaches-families-ko"
@@ -10868,77 +11500,17 @@
    "wheelchair": ""
   },
   {
-   "id": "125578",
-   "title": "한국민속촌",
-   "address": "경기도 용인시 기흥구 민속촌로 90 (보라동)",
-   "sido": "경기도",
-   "phone": "031-288-0000",
-   "genrankSlug": "한국민속촌",
-   "answers": 3,
-   "questions": [
-    "attractions-families-ko",
-    "educational-attractions-families-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(한국민속촌 정문)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(6개/주차기념품매장, 카페 다락방 옆, 한약방 근처, 장터 등)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "yes",
-     "text": "화장실 내 기저귀 교환대 있음"
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음(유아휴게실)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(한국민속촌 정문)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(6개/주차기념품매장, 카페 다락방 옆, 한약방 근처, 장터 등)"
-    }
-   },
-   "stroller": "대여 가능(의무실, 안내데스크/대여료 2,000원/보증금 10,000원)",
-   "wheelchair": "대여 가능(의무실 안내데스크/보증금 10,000원)"
-  },
-  {
    "id": "127635",
    "title": "한라산",
    "address": "제주특별자치도 서귀포시 토평동",
    "sido": "제주특별자치도",
    "phone": "064-713-9950",
    "genrankSlug": "한라산",
-   "answers": 13,
+   "answers": 10,
    "questions": [
-    "travel-unesco-best-general",
+    "educational-attractions-families-ko",
     "destinations-sports-recreation-ko",
     "mountains-hiking-ko",
-    "hiking-destinations-breathtaking-ko",
     "travel-mountains-best-general",
     "travel-mountains-best-general-2",
     "national-parks-have-stunning-scenery-ko"
@@ -10971,12 +11543,8 @@
     "trail": {
      "status": "unknown",
      "text": "",
-     "mentions": 1,
-     "quote": {
-      "model": "google/gemini-3.5-flash-lite",
-      "question": "mountains-hiking-ko",
-      "text": "등산 초보자라면: 북한산 둘레길, 한라산 윗세오름, 덕유산(곤돌라 이용 코스)"
-     }
+     "mentions": 0,
+     "quote": null
     }
    },
    "facilities": {
@@ -11001,97 +11569,32 @@
    "wheelchair": ""
   },
   {
-   "id": "741658",
-   "title": "한밭수목원",
-   "address": "대전광역시 서구 둔산대로 169",
-   "sido": "대전광역시",
-   "phone": "042-270-8452",
-   "genrankSlug": "한밭수목원",
-   "answers": 2,
-   "questions": [
-    "places-best-general",
-    "sports-best-general-9"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "ok",
-     "text": "엘리베이터 있음(연구관리동)",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(연구관리동)",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "yes",
-     "text": "수유실 있음(방문자 안내센터)"
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(연구관리동)"
-    }
-   },
-   "stroller": "대여가능",
-   "wheelchair": "대여가능"
-  },
-  {
-   "id": "1916296",
-   "title": "한성백제박물관",
-   "address": "서울특별시 송파구 위례성대로 71 (방이동)",
-   "sido": "서울특별시",
-   "phone": "02-2152-5800",
-   "genrankSlug": "한성백제박물관",
+   "id": "250467",
+   "title": "해남공룡박물관",
+   "address": "전남광주통합특별시 해남군 황산면 공룡박물관길 234",
+   "sido": "전남광주통합특별시",
+   "phone": "061-530-5949",
+   "genrankSlug": "해남공룡박물관",
    "answers": 1,
    "questions": [
-    "educational-attractions-families-ko"
+    "cultural-best-general-8"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 주차장 있음",
+     "text": "장애인 주차장 있음(8대 이상)",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
+     "text": "주 출입구는 턱이 없어 휠체어 접근 가능함",
      "mentions": 0,
      "quote": null
     },
     "elevator": {
      "status": "ok",
-     "text": "장애인용 엘리베이터 있음",
+     "text": "엘리베이터 있음",
      "mentions": 0,
      "quote": null
     },
@@ -11108,42 +11611,42 @@
      "text": ""
     },
     "nursing": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "수유실 있음"
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 주차장 있음"
+     "text": "장애인 주차장 있음(8대 이상)"
     },
     "restroom": {
      "state": "yes",
      "text": "장애인 화장실 있음"
     }
    },
-   "stroller": "대여가능",
-   "wheelchair": ""
+   "stroller": "대여 가능(3대)",
+   "wheelchair": "대여 가능(3대)"
   },
   {
-   "id": "126674",
-   "title": "해운대 달맞이길",
-   "address": "부산광역시 해운대구 달맞이길 190",
+   "id": "995455",
+   "title": "해운대시장",
+   "address": "부산광역시 해운대구 중동1로 42-16 (중동)",
    "sido": "부산광역시",
-   "phone": "051-749-5700",
-   "genrankSlug": "부산-달맞이길",
+   "phone": "051-746-3001",
+   "genrankSlug": "해운대시장",
    "answers": 1,
    "questions": [
-    "travel-attractions-best-general-4"
+    "shopping-best-general-4"
    ],
    "segments": {
     "parking": {
      "status": "ok",
-     "text": "장애인 전용 주차구역 있음",
+     "text": "장애인 주차장 있음",
      "mentions": 0,
      "quote": null
     },
     "entrance": {
      "status": "ok",
-     "text": "주출입구는 단차가 없어 휠체어 접근 가능함",
+     "text": "주출입구는 턱이 없어 휠체어 접근 가능함",
      "mentions": 0,
      "quote": null
     },
@@ -11155,13 +11658,7 @@
     },
     "restroom": {
      "status": "ok",
-     "text": "장애인 전용 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "출입구까지 단차가 없어 휠체어 접근 가능함(산책로 경사로 구간 있음)",
+     "text": "장애인 화장실 있음(공용화장실)",
      "mentions": 0,
      "quote": null
     }
@@ -11172,16 +11669,16 @@
      "text": ""
     },
     "nursing": {
-     "state": "none",
-     "text": ""
+     "state": "yes",
+     "text": "수유실 있음(고객지원센터)"
     },
     "parking": {
      "state": "yes",
-     "text": "장애인 전용 주차구역 있음"
+     "text": "장애인 주차장 있음"
     },
     "restroom": {
      "state": "yes",
-     "text": "장애인 전용 화장실 있음"
+     "text": "장애인 화장실 있음(공용화장실)"
     }
    },
    "stroller": "",
@@ -11194,11 +11691,9 @@
    "sido": "부산광역시",
    "phone": "051-749-5700",
    "genrankSlug": "부산-해운대해수욕장",
-   "answers": 8,
+   "answers": 7,
    "questions": [
-    "places-best-general",
-    "places-best-general-2",
-    "cultural-landmarks-must-see-destinations-ko",
+    "beaches-families-ko",
     "travel-beaches-best-general"
    ],
    "segments": {
@@ -11229,11 +11724,11 @@
     "sand": {
      "status": "unknown",
      "text": "",
-     "mentions": 1,
+     "mentions": 2,
      "quote": {
-      "model": "serpapi/google-ai-overview",
+      "model": "anthropic/claude-haiku-5.5",
       "question": "travel-beaches-best-general",
-      "text": "해운대해수욕장: 국내 최대 규모로 백사장, 숙소, 맛집, 해변열차 등 인프라가 가장 탄탄해요."
+      "text": "부산 해운대해수욕장: 길게 이어지는 넓은 백사장과 시원하게 펼쳐진 바다 풍경으로 사계절 사랑받는 곳이며, 국내 최대 규모입니다."
      }
     }
    },
@@ -11257,70 +11752,6 @@
    },
    "stroller": "",
    "wheelchair": "대여 가능(1층 관광안내소,신분증제출)"
-  },
-  {
-   "id": "126175",
-   "title": "해인사(합천)",
-   "address": "경상남도 합천군 가야면 해인사길 122",
-   "sido": "경상남도",
-   "phone": "055-934-3000",
-   "genrankSlug": "해인사",
-   "answers": 1,
-   "questions": [
-    "travel-unesco-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "공용주차장에 장애인 주차장 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "공용주차장에 장애인 주차장 있음"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
   },
   {
    "id": "128168",
@@ -11390,7 +11821,7 @@
    "answers": 2,
    "questions": [
     "places-best-general",
-    "entertainment-best-general-14"
+    "travel-best-general"
    ],
    "segments": {
     "parking": {
@@ -11446,79 +11877,16 @@
    "wheelchair": "대여 가능(5대/3,000원)"
   },
   {
-   "id": "125706",
-   "title": "화진포(강원평화지역 국가지질공원)",
-   "address": "강원특별자치도 고성군 거진읍 현내면",
-   "sido": "강원특별자치도",
-   "phone": "033-680-3677",
-   "genrankSlug": "화진포",
-   "answers": 1,
-   "questions": [
-    "travel-beaches-best-general"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 주차 대수 : 7대(화진포해양박물관 주차장).주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음.관광지까지의 거리 : 약 150m",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "출입통로 형태 : 상시 오픈형출입통로가 넓어 휠체어, 전동 스쿠터 사용자 진입 쉬움.",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(남녀공용, 1개)",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 주차 대수 : 7대(화진포해양박물관 주차장).주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음.관광지까지의 거리 : 약 150m"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(남녀공용, 1개)"
-    }
-   },
-   "stroller": "대여 가능(2대/안내소 내)",
-   "wheelchair": "대여 가능(2대/안내소 내)"
-  },
-  {
    "id": "128143",
    "title": "휘닉스 파크",
    "address": "강원특별자치도 평창군 봉평면 태기로 174",
    "sido": "강원특별자치도",
    "phone": "1577-0069",
    "genrankSlug": "휘닉스-파크",
-   "answers": 3,
+   "answers": 2,
    "questions": [
-    "sports-best-general-7"
+    "sports-best-general-7",
+    "destinations-sports-recreation-ko"
    ],
    "segments": {
     "parking": {
@@ -11566,128 +11934,6 @@
    },
    "stroller": "무료대여(5대)",
    "wheelchair": "무료대여(5대)"
-  },
-  {
-   "id": "2353577",
-   "title": "DMZ 생태평화공원",
-   "address": "강원특별자치도 철원군 김화읍 생창길 481-1",
-   "sido": "강원특별자치도",
-   "phone": "033-458-3633",
-   "genrankSlug": "철원-dmz-생태평화공원",
-   "answers": 1,
-   "questions": [
-    "national-parks-wildlife-ko"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 주차장 있음(1대,방문자센터)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "방문자센터 주출입구는 경사로가 있어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 전용 화장실 있음(1층,남녀분리)",
-     "mentions": 0,
-     "quote": null
-    },
-    "trail": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 주차장 있음(1대,방문자센터)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 전용 화장실 있음(1층,남녀분리)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
-  },
-  {
-   "id": "2456767",
-   "title": "F1963",
-   "address": "부산광역시 수영구 구락로123번길 20",
-   "sido": "부산광역시",
-   "phone": "051-756-1963",
-   "genrankSlug": "f1963",
-   "answers": 1,
-   "questions": [
-    "travel-attractions-best-general-2"
-   ],
-   "segments": {
-    "parking": {
-     "status": "ok",
-     "text": "장애인 전용 주차구역 있음(제1주차장 3대, 제2주차장 2대)",
-     "mentions": 0,
-     "quote": null
-    },
-    "entrance": {
-     "status": "ok",
-     "text": "주출입구는 단차가 없어 휠체어 접근 가능함",
-     "mentions": 0,
-     "quote": null
-    },
-    "elevator": {
-     "status": "unknown",
-     "text": "",
-     "mentions": 0,
-     "quote": null
-    },
-    "restroom": {
-     "status": "ok",
-     "text": "장애인 화장실 있음(1층 테라로사 카페 화장실)",
-     "mentions": 0,
-     "quote": null
-    }
-   },
-   "facilities": {
-    "diaper": {
-     "state": "none",
-     "text": ""
-    },
-    "nursing": {
-     "state": "none",
-     "text": ""
-    },
-    "parking": {
-     "state": "yes",
-     "text": "장애인 전용 주차구역 있음(제1주차장 3대, 제2주차장 2대)"
-    },
-    "restroom": {
-     "state": "yes",
-     "text": "장애인 화장실 있음(1층 테라로사 카페 화장실)"
-    }
-   },
-   "stroller": "",
-   "wheelchair": ""
   }
  ]
 }
